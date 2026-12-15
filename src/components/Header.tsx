@@ -210,8 +210,8 @@ export function Header({ locale = 'sv' }: { locale?: 'sv' | 'en' }) {
           </Link>
           {/* Language selector */}
           <div className="ml-2 flex items-center gap-0.5 rounded-full border border-white/15 px-1 py-0.5 text-xs font-medium">
-            <Link href={svHref} hrefLang="sv" className={`rounded-full px-2 py-1 transition-colors ${!isEn ? 'bg-white/15 text-white' : 'text-white/50 hover:text-white'}`}>SV</Link>
-            <Link href={enHref} hrefLang="en" className={`rounded-full px-2 py-1 transition-colors ${isEn ? 'bg-white/15 text-white' : 'text-white/50 hover:text-white'}`}>EN</Link>
+            <Link href={svHref} hrefLang="sv" className={`rounded-full px-2 py-1 transition-colors ${!isEn ? 'bg-white/15 text-white' : 'text-white/80 hover:text-white'}`}>SV</Link>
+            <Link href={enHref} hrefLang="en" className={`rounded-full px-2 py-1 transition-colors ${isEn ? 'bg-white/15 text-white' : 'text-white/80 hover:text-white'}`}>EN</Link>
           </div>
           <Link href={isEn ? '/en/contact' : '/kontakt'} className="btn-primary ml-3">
             {isEn ? 'Get a Quote' : 'Begär offert'}
@@ -287,8 +287,8 @@ export function Header({ locale = 'sv' }: { locale?: 'sv' | 'en' }) {
           </div>
           <div className="flex items-center justify-center gap-3 pt-4">
             <div className="flex items-center gap-0.5 rounded-full border border-white/15 px-1 py-0.5 text-sm font-medium">
-              <Link href={svHref} hrefLang="sv" className={`rounded-full px-3 py-1 transition-colors ${!isEn ? 'bg-white/15 text-white' : 'text-white/50 hover:text-white'}`} onClick={() => setMobileMenuOpen(false)}>SV</Link>
-              <Link href={enHref} hrefLang="en" className={`rounded-full px-3 py-1 transition-colors ${isEn ? 'bg-white/15 text-white' : 'text-white/50 hover:text-white'}`} onClick={() => setMobileMenuOpen(false)}>EN</Link>
+              <Link href={svHref} hrefLang="sv" className={`rounded-full px-3 py-1 transition-colors ${!isEn ? 'bg-white/15 text-white' : 'text-white/80 hover:text-white'}`} onClick={() => setMobileMenuOpen(false)}>SV</Link>
+              <Link href={enHref} hrefLang="en" className={`rounded-full px-3 py-1 transition-colors ${isEn ? 'bg-white/15 text-white' : 'text-white/80 hover:text-white'}`} onClick={() => setMobileMenuOpen(false)}>EN</Link>
             </div>
           </div>
           <div className="pt-3">

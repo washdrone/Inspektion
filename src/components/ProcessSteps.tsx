@@ -30,7 +30,7 @@ export function ProcessSteps({ id, headline, steps }: ProcessStepsProps) {
                 <div className="absolute top-5 left-[calc(50%+24px)] right-0 hidden h-px bg-gradient-to-r from-brand-500/40 to-transparent lg:block" aria-hidden="true" />
               )}
               <div className="text-center">
-                <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-brand-500/15 text-sm font-bold text-brand-400 ring-1 ring-brand-500/30">
+                <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-brand-500/15 text-sm font-bold text-brand-200 ring-1 ring-brand-500/30">
                   {String(step.number).padStart(2, '0')}
                 </div>
                 <h3 className="mt-5 text-lg font-semibold text-white">{step.title}</h3>

@@ -16,17 +16,17 @@ export function Footer() {
               </div>
               <span className="text-lg font-bold text-white">SurveyDrone</span>
             </Link>
-            <p className="mt-4 text-sm leading-relaxed text-dark-400">
+            <p className="mt-4 text-sm leading-relaxed text-dark-300">
               Drönarinspektion, inmätning och 3D-underlag i hela Sverige. EASA-certifierade piloter och metoder anpassade efter uppdraget.
             </p>
-            <div className="mt-4 text-sm text-dark-400">
+            <div className="mt-4 text-sm text-dark-300">
               <a href={`mailto:${CONTACT.email}`} className="transition-colors hover:text-accent-400">{CONTACT.email}</a>
             </div>
           </div>
 
           {/* Tjänster */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-400">Tjänster</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-300">Tjänster</h3>
             <ul className="mt-4 space-y-2.5">
               {SERVICE_LINKS.map((link) => (
                 <li key={link.href}>
@@ -38,7 +38,7 @@ export function Footer() {
 
           {/* Branscher */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-400">Branscher</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-300">Branscher</h3>
             <ul className="mt-4 space-y-2.5">
               {INDUSTRY_LINKS.map((link) => (
                 <li key={link.href}>
@@ -50,7 +50,7 @@ export function Footer() {
 
           {/* Företag */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-400">Företag</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-300">Företag</h3>
             <ul className="mt-4 space-y-2.5">
               {COMPANY_LINKS.map((link) => (
                 <li key={link.href}>
@@ -62,7 +62,7 @@ export function Footer() {
 
           {/* Regioner — wide right */}
           <div className="sm:col-span-2 lg:col-span-3">
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-400">Regioner</h3>
+            <h3 className="text-xs font-semibold uppercase tracking-widest text-dark-300">Regioner</h3>
             <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5">
               {REGION_LINKS.map((link) => (
                 <li key={link.href}>
@@ -73,8 +73,8 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
-          <p className="text-xs text-dark-500">&copy; {new Date().getFullYear()} SurveyDrone. Alla rättigheter förbehållna.</p>
-          <div className="flex items-center gap-1.5 text-xs text-dark-500">
+          <p className="text-xs text-dark-300">&copy; {new Date().getFullYear()} SurveyDrone. Alla rättigheter förbehållna.</p>
+          <div className="flex items-center gap-1.5 text-xs text-dark-300">
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent-400" />
             EASA-certifierade fjärrpiloter &amp; ansvarsförsäkrade
           </div>

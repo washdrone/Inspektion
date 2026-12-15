@@ -3,6 +3,7 @@
 type EventName =
   | 'click_email'
   | 'form_start'
+  | 'generate_lead'
   | 'form_submit'
   | 'cta_click'
   | 'faq_toggle'
@@ -14,6 +15,8 @@ interface EventParams {
 
 export function trackEvent(event: EventName, params?: EventParams) {
   if (typeof window !== 'undefined' && 'gtag' in window) {
-    ;(window as any).gtag('event', event, params)
+    try {
+      if (localStorage.getItem('cookie_consent') === 'accepted') (window as any).gtag('event', event, params)
+    } catch { /* Analytics must never interrupt a form. */ }
   }
 }

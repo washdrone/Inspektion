@@ -15,17 +15,6 @@
       ],
       "destination": "https://www.surveydrone.se/:path*",
       "permanent": true
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "surveydrone.se"
-        }
-      ],
-      "destination": "https://www.surveydrone.se/:path*",
-      "permanent": true
     }
   ],
   "headers": [

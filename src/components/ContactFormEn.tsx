@@ -42,9 +42,9 @@ export function ContactFormEn({ headline, subtitle, serviceContext }: ContactFor
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
       })
-      if (res.ok) {
+      if (res.ok && (await res.json()).ok === true) {
         setFormState('success')
-        trackEvent('form_submit', { form: 'contact', service: data.service })
+        if (!data.website) trackEvent('generate_lead', { form_name: 'contact', service: data.service || 'general' })
       } else {
         setFormState('error')
       }

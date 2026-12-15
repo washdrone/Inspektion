@@ -6,9 +6,9 @@ function updateConsent(granted: boolean) {
   if (typeof window !== 'undefined' && 'gtag' in window) {
     const value = granted ? 'granted' : 'denied'
     ;(window as any).gtag('consent', 'update', {
-      ad_storage: value,
-      ad_user_data: value,
-      ad_personalization: value,
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
       analytics_storage: value,
     })
   }
@@ -18,7 +18,8 @@ export function CookieBanner() {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
-    const consent = localStorage.getItem('cookie_consent')
+    let consent: string | null = null
+    try { consent = localStorage.getItem('cookie_consent') } catch { /* session only */ }
     if (!consent) {
       setVisible(true)
     } else if (consent === 'accepted') {
@@ -27,18 +28,18 @@ export function CookieBanner() {
   }, [])
 
   function accept() {
-    localStorage.setItem('cookie_consent', 'accepted')
+    try { localStorage.setItem('cookie_consent', 'accepted') } catch { /* session only */ }
     updateConsent(true)
     setVisible(false)
   }
 
   function decline() {
-    localStorage.setItem('cookie_consent', 'declined')
+    try { localStorage.setItem('cookie_consent', 'declined') } catch { /* session only */ }
     updateConsent(false)
     setVisible(false)
   }
 
-  if (!visible) return null
+  if (!visible) return <div className="text-center py-2"><button type="button" className="underline text-sm p-2" onClick={() => setVisible(true)}>Cookieinställningar</button></div>
 
   return (
     <div
@@ -46,10 +47,7 @@ export function CookieBanner() {
       role="dialog"
       aria-label="Cookiemedgivande"
     >
-      <p className="text-body-sm text-dark-600">
-        Vi använder cookies för att förbättra din upplevelse och analysera trafik.
-        Inga personuppgifter delas med tredje part.
-      </p>
+      <p className="text-body-sm text-dark-600">Vill du tillåta cookies från Google Analytics för att mäta besök och förfrågningar? Annonsfunktioner förblir avstängda. Du kan ändra ditt val längst ned på sidan.</p>
       <div className="mt-4 flex gap-3">
         <button onClick={accept} className="btn-primary text-sm">
           Acceptera

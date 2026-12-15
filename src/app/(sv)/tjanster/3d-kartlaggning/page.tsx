@@ -226,10 +226,9 @@ export default function KartlaggningPage() {
       <RelatedServices
         services={[
           {
-            title: 'Takinspektion',
-            href: '/tjanster/takinspektion',
-            description:
-              'Kombinera kartläggning med takinspektion för en komplett dokumentation av fastigheten.',
+            title: 'Fotogrammetri och 3D-modell',
+            href: '/tjanster/fotogrammetri-3d-modell',
+            description: 'Behöver du studera en byggnad i tre dimensioner? Se hur punktmoln och texturerade modeller skiljer sig från ett ortofoto.',
           },
           {
             title: 'Industriinspektion',

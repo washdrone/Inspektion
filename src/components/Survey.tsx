@@ -1,4 +1,5 @@
 'use client'
+import Image from 'next/image'
 import {useEffect,useRef} from 'react'
 import {usePathname} from 'next/navigation'
 import {portfolio,buildCompare,roofSwitch} from './gallery'
@@ -20,7 +21,10 @@ export function SurveyPhoto({path,name,id,home}:{path:string,name:string,id:stri
  if(id==='sectordamage')el.append(roofSwitch(el.querySelector('img'),src,urls,en))
  return ()=>el.querySelectorAll('.roofSwitch,.progressPhoto').forEach(x=>x.remove())
  },[id,src,en])
- if(home)return <div className="coverPhoto" style={{backgroundImage:'url('+src+')'}}/>
+ if(home)return <div className="coverPhoto" aria-hidden="true">
+   <Image src={src} alt="" fill priority fetchPriority="high" quality={74} sizes="100vw"
+     style={{objectFit:'cover',objectPosition:'var(--sd-cover-position)'}}/>
+ </div>
  if(id==='sectorconstruction')return <div ref={ref} className="buildSlot"/>
  const button=<button className="imageView" type="button" onClick={e=>{
  const d=document.createElement('dialog');d.className='largePhoto'

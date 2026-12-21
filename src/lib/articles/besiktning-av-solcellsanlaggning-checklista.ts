@@ -2,17 +2,21 @@ import type { Article } from './types'
 
 export const besiktningSolcellsanlaggning: Article = {
   slug: 'besiktning-av-solcellsanlaggning-checklista',
-  title: 'Besiktning av solcellsanläggning — checklista för ägare',
-  metaTitle: 'Besiktning av solcellsanläggning — checklista',
-  metaDescription: 'Checklista för besiktning av solcellsanläggning. Se vad du som ägare eller förvaltare bör kontrollera och dokumentera vid låg produktion.',
+  title: 'Producerar solcellerna mindre än väntat?',
+  metaTitle: 'Solceller producerar för lite – checklista',
+  metaDescription: 'Jämför produktionen över tid och ringa in problemet. Se när värmebilder kan hjälpa till att lokalisera en avvikande panel.',
   description:
     'Checklista för dig som äger eller förvaltar en solcellsanläggning: vad som bör kontrolleras visuellt, elektriskt och termiskt, hur ofta — och när termisk drönarinspektion gör störst nytta.',
   category: 'Solceller & energi',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-21',
   intro:
-    'En solcellsanläggning är en investering som ska producera i decennier — men fel som cellskador, kontaktfel och nedsmutsning smyger sig in utan att synas från marken. En strukturerad kontroll omfattar tre delar: visuell kontroll, genomgång av produktionsdata och termisk inspektion. Checklistan nedan hjälper dig som äger eller förvaltar en anläggning att fånga problemen i tid.',
+    'Har produktionen sjunkit i hela anläggningen eller bara i en del? Jämför perioder med liknande väder och notera vad övervakningssystemet visar. Använd checklistan för att förbereda nästa kontroll.',
   sections: [
+    {
+      heading: 'Vilket underlag behöver den som ska felsöka?',
+      blocks: [{ type: 'p', text: 'Spara produktionskurvan för perioden, tidpunkten då tappet började och eventuella felmeddelanden. Om en del av anläggningen fortsätter att avvika kan värmebilder från drönare hjälpa till att lokalisera paneler för närmare kontroll. Be att få avvikelserna markerade på en översiktsbild så att teknikern hittar rätt panel.' }],
+    },
     {
       heading: 'Checklista: löpande egenkontroll',
       blocks: [

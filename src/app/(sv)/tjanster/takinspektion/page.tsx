@@ -13,9 +13,9 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Takinspektion med drönare – rapport och offert",
+  title: "Takinspektion för BRF – rapport och pris",
   description:
-    "Dokumentera takets skick med drönare. Få bilder, markerade avvikelser och underlag för fortsatt underhåll. Beskriv fastigheten och begär offert.",
+    'Planerar ni takunderhåll? Se vad en takinspektion med drönare visar, hur rapporten används och vad som påverkar priset.',
   path: '/tjanster/takinspektion',
 })
 
@@ -81,8 +81,8 @@ export default function TakinspektionPage() {
       />
 
       <Hero
-        headline="Takinspektion med drönare – underlag för nästa underhållsbeslut"
-        subheadline="Få en dokumenterad överblick över takets synliga skick och områden som behöver undersökas närmare. Vi samlar in högupplösta bilder och, när uppdrag och förhållanden medger det, termiska data. Ni får en rapport med markerade avvikelser och rekommendationer för fortsatt uppföljning."
+        headline="Takinspektion för BRF och fastighetsägare"
+        subheadline="Planerar ni takunderhåll eller följer ni upp en stormskada? Med drönare dokumenterar vi synliga skador. Ni får en rapport med markerade avvikelser och förslag på vad som behöver undersökas närmare."
         ctaPrimary={{ label: "Begär offert på takinspektion", href: '/kontakt?service=takinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

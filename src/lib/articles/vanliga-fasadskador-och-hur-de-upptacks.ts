@@ -2,17 +2,21 @@ import type { Article } from './types'
 
 export const vanligaFasadskador: Article = {
   slug: 'vanliga-fasadskador-och-hur-de-upptacks',
-  title: 'Vanliga fasadskador — och hur de upptäcks i tid',
-  metaTitle: 'Vanliga fasadskador och hur de upptäcks',
-  metaDescription: 'Så upptäcker du vanliga fasadskador som sprickor, putssläpp, frostsprängning och fogskador. Läs om orsaker och tecken i olika material.',
+  title: 'Sprickor i fasaden – så dokumenterar ni skador',
+  metaTitle: 'Sprickor i fasaden och andra fasadskador',
+  metaDescription: 'Se hur en BRF kan följa sprickor och putssläpp inför underhåll. Läs vad bilder visar och när en närmare undersökning behövs.',
   description:
     'Sprickor, putssläpp, frostsprängning, armeringskorrosion och fogskador — guide till de vanligaste fasadskadorna per material, varför de uppstår och hur de upptäcks innan de blir dyra.',
   category: 'Tak & fastighet',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-21',
   intro:
-    'Fasadskador börjar nästan alltid smått — en spricka, en fuktfläck, en vittrande fog — och utvecklas långsamt tills de plötsligt blir akuta och dyra. De flesta skadetyper följer dessutom kända mönster per fasadmaterial. Den här guiden går igenom de vanligaste skadorna på puts-, tegel-, betong- och plåtfasader, varför de uppstår och hur de upptäcks i tid.',
+    'När putsen släpper eller en spricka växer behöver styrelsen veta var skadan sitter och hur den har förändrats. En daterad bildserie ger ett underlag inför nästa kontroll eller renovering.',
   sections: [
+    {
+      heading: 'Hur dokumenterar man sprickor i en fasad?',
+      blocks: [{ type: 'p', text: 'Börja med en översiktsbild och markera var sprickan sitter, till exempel ovanför tredje fönstret på våning fyra. Ge skadan ett nummer och använd samma nummer på detaljbilden. Anteckna datum och fotografera från samma vinkel vid nästa kontroll. En drönare kan ge bilder av högt belägna partier. För att avgöra orsaken eller mäta små förändringar i sprickbredd kan det behövas en undersökning på plats.' }],
+    },
     {
       heading: 'Putsfasader',
       blocks: [

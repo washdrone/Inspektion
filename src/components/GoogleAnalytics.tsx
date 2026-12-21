@@ -1,24 +1,28 @@
 'use client'
 
-import Script from 'next/script'
+import { useEffect } from 'react'
+import { hasAnalyticsConsent } from '@/lib/analytics'
 
 const GA_ID = 'G-509KW798YF'
 
 export function GoogleAnalytics() {
-  return (
-    <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-        strategy="afterInteractive"
-      />
-      <Script id="ga-config" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${GA_ID}');
-        `}
-      </Script>
-    </>
-  )
+  useEffect(() => {
+    const load = () => {
+      if (!hasAnalyticsConsent() || document.getElementById('sd-ga4')) return
+      const tag = (window as Window & {gtag?: (...args: unknown[]) => void}).gtag
+      if (!tag) return
+      tag('consent', 'update', { analytics_storage: 'granted' })
+      tag('js', new Date())
+      tag('config', GA_ID)
+      const script = document.createElement('script')
+      script.async = true
+      script.id = 'sd-ga4'
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID
+      document.head.appendChild(script)
+    }
+    window.addEventListener('sd-consent', load)
+    load()
+    return () => window.removeEventListener('sd-consent', load)
+  }, [])
+  return null
 }

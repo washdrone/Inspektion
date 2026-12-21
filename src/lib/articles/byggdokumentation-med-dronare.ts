@@ -2,17 +2,21 @@ import type { Article } from './types'
 
 export const byggdokumentationMedDronare: Article = {
   slug: 'byggdokumentation-med-dronare',
-  title: 'Byggdokumentation med drönare — följ projektet från luften',
-  metaTitle: 'Byggdokumentation med drönare — guide',
-  metaDescription: 'Följ ett byggprojekt med drönare. Läs hur ortofoton och återkommande flygningar dokumenterar framsteg och gör det möjligt att jämföra olika datum.',
+  title: 'Fotodokumentation av byggprojekt – före och efter markarbete',
+  metaTitle: 'Fotodokumentation av byggprojekt',
+  metaDescription: 'Planera bilder före återfyllning. Se hur ni kopplar datum, plats och arbetsmoment till ett underlag som beställaren kan följa.',
   description:
     'Drönare dokumenterar byggprojekt med återkommande flygningar: ortofoton, 3D-modeller och lägesbilder för planering, mängdavstämning, kommunikation och tvistunderlag. Så fungerar arbetssättet.',
   category: 'Mätning & 3D',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-21',
   intro:
-    'Byggdokumentation med drönare innebär att en byggarbetsplats fotograferas och mäts in från luften med regelbundna intervall — ofta veckovis eller månadsvis. Varje flygning ger aktuella ortofoton, lägesbilder och vid behov 3D-modeller som visar exakt hur långt projektet kommit. Resultatet används för planering, samordning, mängdavstämning, beställarkommunikation och som daterat bevismaterial om tvister uppstår.',
+    'När schaktet väl är igenfyllt går det inte längre att se vad som låg där. Bestäm före byggstart vilka arbetsmoment beställaren behöver kunna följa och när de ska fotograferas.',
   sections: [
+    {
+      heading: 'Så dokumenterar ni markarbeten före återfyllning',
+      blocks: [{ type: 'p', text: 'Ta en översiktsbild med drönare medan schaktet är öppet. Komplettera med närbilder från marken och märk bilderna med datum, delområde och arbetsmoment. Upprepa översikten från samma vinkel efter återfyllning. Om beställaren behöver exakta lägen och höjder ska ni också planera för inmätning innan arbetet täcks över.' }],
+    },
     {
       heading: 'Vad dokumentationen används till',
       blocks: [

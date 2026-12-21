@@ -32,6 +32,7 @@ export function CookieBannerEn() {
   function accept() {
     try { localStorage.setItem('cookie_consent_sd2', 'accepted') } catch { /* session only */ }
     updateConsent(true)
+    window.dispatchEvent(new Event('sd-consent'))
     setVisible(false)
   }
 

@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'Termisk inspektion med drönare — IR och infraröd',
   description:
-    'Termisk inspektion med drönare och infraröd kamera. Fullradiometrisk datainsamling för byggnader och industri. EASA-certifierade piloter i hela Sverige.',
+    'Varför är vissa rum kallare? Se hur termografi kan visa avvikelser i fasad och tak och vilket underlag som behövs för en offert.',
   path: '/tjanster/termisk-inspektion',
 })
 
@@ -94,7 +94,7 @@ export default function TermiskInspektionPage() {
 
       <Hero
         headline="Termisk inspektion med drönare och infraröd kamera"
-        subheadline="Avslöja dolda problem med fullradiometrisk infraröd datainsamling. Våra EASA-certifierade piloter utför termisk inspektion av byggnader, anläggningar och infrastruktur — från energiläckage till elektriska fel."
+        subheadline="Är hörnlägenheterna kalla trots att värmen är på? Vi jämför värmebilder av fasad och tak med de platser där ni märkt problem. Bilderna visar temperaturskillnader som kan behöva följas upp inifrån."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=termisk-inspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

@@ -13,10 +13,15 @@ interface EventParams {
   [key: string]: string | number | boolean
 }
 
+export function hasAnalyticsConsent() {
+  try { return window.localStorage.getItem('cookie_consent_sd2') === 'accepted' }
+  catch { return false }
+}
+
 export function trackEvent(event: EventName, params?: EventParams) {
   if (typeof window !== 'undefined' && 'gtag' in window) {
     try {
-      if (localStorage.getItem('cookie_consent_sd2') === 'accepted') (window as any).gtag('event', event, params)
+      if (hasAnalyticsConsent()) (window as any).gtag('event', event, params)
     } catch { /* Analytics must never interrupt a form. */ }
   }
 }

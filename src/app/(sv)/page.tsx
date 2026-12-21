@@ -1,3 +1,4 @@
+import { Gallery } from '@/components/Survey'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { createMetadata } from '@/lib/metadata'
@@ -41,7 +42,7 @@ export default function HomePage() {
     <TrustBar items={['EASA-certifierade fjärrpiloter', 'Ansvarsförsäkrade', 'Visuell och termisk inspektion', 'Inmätning och 3D-underlag']} />
     <section id="tjanster" className="section-padding">
       <div className="container-content">
-        <h2 className="text-heading-lg sm:text-display">Vad behöver ni få svar på?</h2>
+        <h2 className="text-heading-lg sm:text-display">Vad behöver ni få svar på?</h2><Gallery />
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
           {[
             { title: 'Inspektion', intro: 'För fastighetsägare, förvaltare och driftansvariga som behöver dokumentera skick och prioritera fortsatt undersökning eller underhåll.', result: 'Bilder, markerade avvikelser och en rapport att använda vid uppföljning.', links: inspection },

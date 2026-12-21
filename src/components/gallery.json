@@ -1,0 +1,231 @@
+{
+  "urls": {
+    "16": "/survey/16.webp",
+    "24": "/survey/24.webp",
+    "/icon.svg": "/icon.svg",
+    "/images/tjanster/dronarinmatning.webp": "/images/tjanster/dronarinmatning.webp",
+    "/images/tjanster/volymberakning.webp": "/images/tjanster/volymberakning.webp",
+    "/images/tjanster/fotogrammetri-3d-modell.webp": "/images/tjanster/fotogrammetri-3d-modell.webp",
+    "/images/tjanster/takinspektion.webp": "/images/tjanster/takinspektion.webp",
+    "/images/tjanster/fasadinspektion.webp": "/images/tjanster/fasadinspektion.webp",
+    "/images/tjanster/solcellsinspektion.webp": "/images/tjanster/solcellsinspektion.webp",
+    "/images/tjanster/termisk-inspektion.webp": "/images/tjanster/termisk-inspektion.webp",
+    "/images/tjanster/fuktinspektion.webp": "/images/tjanster/fuktinspektion.webp",
+    "/images/tjanster/industriinspektion.webp": "/images/tjanster/industriinspektion.webp",
+    "/images/tjanster/vindkraftinspektion.webp": "/images/tjanster/vindkraftinspektion.webp",
+    "/images/tjanster/3d-kartlaggning.webp": "/images/tjanster/3d-kartlaggning.webp",
+    "/images/tjanster/lidar-skanning.webp": "/images/tjanster/lidar-skanning.webp",
+    "/images/tjanster/bim-underlag.webp": "/images/tjanster/bim-underlag.webp",
+    "/images/tjanster/digital-tvilling.webp": "/images/tjanster/digital-tvilling.webp",
+    "/images/tjanster/markmodellering.webp": "/images/tjanster/markmodellering.webp",
+    "commercial": "/survey/commercial.webp",
+    "irB": "/survey/irB.webp",
+    "volume": "/survey/volume.webp",
+    "roofplant": "/survey/roofplant.webp",
+    "facade": "/survey/facade.webp",
+    "sun": "/survey/sun.webp",
+    "sector27": "/survey/sector27.webp",
+    "sectorenergy": "/survey/sectorenergy.webp",
+    "sectorsilos": "/survey/sectorsilos.webp",
+    "sectorschool": "/survey/sectorschool.webp",
+    "sectordamage": "/survey/sectordamage.webp",
+    "sectorconstruction": "/survey/sectorconstruction.webp",
+    "week4": "/survey/week4.webp",
+    "detail": "/survey/detail.webp"
+  },
+  "routes": {
+    "/": "24",
+    "/takinspektion-med-dronare": "commercial",
+    "/termisk-inspektion": "irB",
+    "/fasadinspektion": "16",
+    "/solcellsinspektion": "sun",
+    "/tjanster/dronarinmatning": "/images/tjanster/dronarinmatning.webp",
+    "/tjanster/volymberakning": "volume",
+    "/tjanster/fotogrammetri-3d-modell": "/images/tjanster/fotogrammetri-3d-modell.webp",
+    "/tjanster/takinspektion": "roofplant",
+    "/tjanster/fasadinspektion": "facade",
+    "/tjanster/solcellsinspektion": "/images/tjanster/solcellsinspektion.webp",
+    "/tjanster/termisk-inspektion": "/images/tjanster/termisk-inspektion.webp",
+    "/tjanster/fuktinspektion": "/images/tjanster/fuktinspektion.webp",
+    "/tjanster/industriinspektion": "/images/tjanster/industriinspektion.webp",
+    "/tjanster/vindkraftinspektion": "/images/tjanster/vindkraftinspektion.webp",
+    "/tjanster/3d-kartlaggning": "/images/tjanster/3d-kartlaggning.webp",
+    "/tjanster/lidar-skanning": "/images/tjanster/lidar-skanning.webp",
+    "/tjanster/bim-underlag": "/images/tjanster/bim-underlag.webp",
+    "/tjanster/digital-tvilling": "/images/tjanster/digital-tvilling.webp",
+    "/tjanster/markmodellering": "/images/tjanster/markmodellering.webp",
+    "/branscher/fastighet": "sector27",
+    "/branscher/energi": "sectorenergy",
+    "/branscher/industri": "sectorsilos",
+    "/branscher/kommuner": "sectorschool",
+    "/branscher/forsakring": "sectordamage",
+    "/branscher/bygg": "sectorconstruction",
+    "/en": "24",
+    "/en/services/roof-inspection": "roofplant",
+    "/en/services/facade-inspection": "facade",
+    "/en/services/solar-panel-inspection": "/images/tjanster/solcellsinspektion.webp",
+    "/en/services/thermal-inspection": "/images/tjanster/termisk-inspektion.webp",
+    "/en/services/moisture-inspection": "/images/tjanster/fuktinspektion.webp",
+    "/en/services/industrial-inspection": "/images/tjanster/industriinspektion.webp",
+    "/en/services/wind-turbine-inspection": "/images/tjanster/vindkraftinspektion.webp",
+    "/en/services/3d-mapping": "/images/tjanster/3d-kartlaggning.webp",
+    "/en/industries/property": "sector27",
+    "/en/industries/energy": "sectorenergy",
+    "/en/industries/industrial": "sectorsilos",
+    "/en/industries/municipalities": "sectorschool",
+    "/en/industries/insurance": "sectordamage",
+    "/en/industries/construction": "sectorconstruction"
+  },
+  "sets": [
+    {
+      "title": "Inspektion",
+      "info": [
+        "För fastighetsägare, förvaltare och driftansvariga som behöver dokumentera skick och prioritera fortsatt undersökning eller underhåll.",
+        "Bilder, markerade avvikelser och en rapport att använda vid uppföljning."
+      ],
+      "list": [
+        {
+          "name": "Takinspektion",
+          "desc": "Få en dokumenterad överblick över takets synliga skick och områden som behöver undersökas närmare.",
+          "key": "roofplant",
+          "href": "/tjanster/takinspektion"
+        },
+        {
+          "name": "Fasadinspektion",
+          "desc": "Upptäck sprickor, putssläpp, fuktskador och köldbryggor på byggnaders fasader.",
+          "key": "facade",
+          "href": "/tjanster/fasadinspektion"
+        },
+        {
+          "name": "Solcellsinspektion",
+          "desc": "Vi kombinerar termiska och visuella bilder för att dokumentera temperaturavvikelser och synliga brister i solcellsanläggningar.",
+          "key": "/images/tjanster/solcellsinspektion.webp",
+          "href": "/tjanster/solcellsinspektion"
+        },
+        {
+          "name": "Termisk inspektion",
+          "desc": "Avslöja dolda problem med fullradiometrisk infraröd datainsamling.",
+          "key": "/images/tjanster/termisk-inspektion.webp",
+          "href": "/tjanster/termisk-inspektion"
+        },
+        {
+          "name": "Fuktinspektion",
+          "desc": "Lokalisera fuktinträngning, läckor och vattenansamlingar i tak och fasad med termisk kamera.",
+          "key": "/images/tjanster/fuktinspektion.webp",
+          "href": "/tjanster/fuktinspektion"
+        },
+        {
+          "name": "Industriinspektion",
+          "desc": "Inspektera skorstenar, cisterner, rörledningar och andra svåråtkomliga industriella objekt utan ställning, klättrare eller produktionsstopp.",
+          "key": "/images/tjanster/industriinspektion.webp",
+          "href": "/tjanster/industriinspektion"
+        },
+        {
+          "name": "Vindkraftinspektion",
+          "desc": "Inspektera rotorblad, torn och nacelle utan reparbete eller klättring.",
+          "key": "/images/tjanster/vindkraftinspektion.webp",
+          "href": "/tjanster/vindkraftinspektion"
+        }
+      ]
+    },
+    {
+      "title": "Inmätning och 3D",
+      "info": [
+        "För entreprenörer, projektörer och upplagsansvariga som behöver aktuella mätdata för planering, beräkning eller jämförelse.",
+        "Mätunderlag, volymrapport eller modell i överenskommet format."
+      ],
+      "list": [
+        {
+          "name": "Drönarinmätning",
+          "desc": "Drönarinmätning ger ett heltäckande mätunderlag på centimeternivå med RTK/GNSS och markstödpunkter.",
+          "key": "/images/tjanster/dronarinmatning.webp",
+          "href": "/tjanster/dronarinmatning"
+        },
+        {
+          "name": "Volymberäkning",
+          "desc": "Få volymer redovisade i kubikmeter utifrån drönarmätning av den synliga ytan.",
+          "key": "volume",
+          "href": "/tjanster/volymberakning"
+        },
+        {
+          "name": "Fotogrammetri & 3D-modell",
+          "desc": "Fotogrammetri med drönare omvandlar överlappande flygbilder till mätbara 3D-modeller och punktmoln av byggnader och områden.",
+          "key": "/images/tjanster/fotogrammetri-3d-modell.webp",
+          "href": "/tjanster/fotogrammetri-3d-modell"
+        },
+        {
+          "name": "3D-kartläggning",
+          "desc": "Skapa mätbara 3D-modeller, ortofoto och punktmoln med RTK/GNSS-positionering med centimeternoggrannhet.",
+          "key": "/images/tjanster/3d-kartlaggning.webp",
+          "href": "/tjanster/3d-kartlaggning"
+        },
+        {
+          "name": "LiDAR-skanning",
+          "desc": "Vi laserskannar mark och anläggningar från luften med DJI Zenmuse L2.",
+          "key": "/images/tjanster/lidar-skanning.webp",
+          "href": "/tjanster/lidar-skanning"
+        },
+        {
+          "name": "BIM-underlag",
+          "desc": "Vi mäter in verkligheten från luften och levererar georefererade punktmoln, mesh-modeller, ortofoto och terrängmodeller som era projektörer kan läsa in direkt i CAD- och BIM-miljö.",
+          "key": "/images/tjanster/bim-underlag.webp",
+          "href": "/tjanster/bim-underlag"
+        },
+        {
+          "name": "Digital tvilling",
+          "desc": "En digital tvilling är en måttriktig kopia av ert objekt som byggs om vid återkommande flygningar och därmed speglar nuläget.",
+          "key": "/images/tjanster/digital-tvilling.webp",
+          "href": "/tjanster/digital-tvilling"
+        },
+        {
+          "name": "Markmodellering",
+          "desc": "Vi tar fram digital terrängmodell (DTM) över den rena marken och digital ytmodell (DSM) med vegetation och byggnader, ur fotogrammetri eller LiDAR beroende på markförhållandena.",
+          "key": "/images/tjanster/markmodellering.webp",
+          "href": "/tjanster/markmodellering"
+        }
+      ]
+    },
+    {
+      "title": "Branscher",
+      "info": [],
+      "list": [
+        {
+          "name": "Fastighet",
+          "desc": "Termisk och visuell inspektion av hela takytan. Vi identifierar fuktinträngning, skadade tätskikt, köldbryggor och mekaniska skador — utan att beträda taket.",
+          "key": "sector27",
+          "href": "/branscher/fastighet"
+        },
+        {
+          "name": "Energi",
+          "desc": "Termisk inspektion av solcellsparker och takförlagda anläggningar. Vi identifierar hotspots, defekta celler, PID-effekter och anslutningsproblem med fullradiometrisk datainsamling.",
+          "key": "sectorenergy",
+          "href": "/branscher/energi"
+        },
+        {
+          "name": "Industri",
+          "desc": "Visuell och termisk inspektion av utvändiga ytor på cisterner och tankar. Identifiera korrosion, deformation, isoleringsbrister och läckageindikationer.",
+          "key": "sectorsilos",
+          "href": "/branscher/industri"
+        },
+        {
+          "name": "Kommuner",
+          "desc": "Inspektion av tak och fasader på skolfastigheter. Termisk kamera identifierar fuktskador och köldbryggor som påverkar inomhusklimatet. Genomförs utan att störa undervisningen.",
+          "key": "sectorschool",
+          "href": "/branscher/kommuner"
+        },
+        {
+          "name": "Försäkring",
+          "desc": "Snabb kartläggning av tak- och fasadskador efter storm. Drönaren når alla ytor och ger er en komplett bild utan att personal behöver klättra.",
+          "key": "sectordamage",
+          "href": "/branscher/forsakring"
+        },
+        {
+          "name": "Bygg",
+          "desc": "Regelbundna flygbilder och ortofoto som visar byggprojektets framdrift. Materialet kan användas för intern uppföljning, beställarrapporter och som juridisk dokumentation.",
+          "key": "sectorconstruction",
+          "href": "/branscher/bygg"
+        }
+      ]
+    }
+  ]
+}

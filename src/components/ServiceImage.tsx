@@ -1,8 +1,12 @@
+'use client'
+import {usePathname} from 'next/navigation'
+import {photoKey} from './Survey'
 import Image from 'next/image'
 import { serviceImages, type ServiceImageKey } from '@/lib/service-images'
 
 export function ServiceImage({ service }: { service: ServiceImageKey }) {
   const image = serviceImages[service]
+  if(photoKey(usePathname())===image.src)return null
 
   return (
     <figure className="mt-8 sm:mt-10">
@@ -13,7 +17,7 @@ export function ServiceImage({ service }: { service: ServiceImageKey }) {
         aria-label={`${image.title} – öppna bilden i full storlek i en ny flik`}
         className="group block overflow-hidden rounded-2xl border border-dark-200 bg-white shadow-sm outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-600"
       >
-        <Image
+        <Image unoptimized
           src={image.src}
           alt={image.alt}
           width={image.width}

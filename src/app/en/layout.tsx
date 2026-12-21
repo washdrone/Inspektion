@@ -1,4 +1,6 @@
 import '@/styles/globals.css'
+import '@/styles/survey.css'
+import { Tables } from '@/components/Survey'
 import { inter } from '@/lib/fonts'
 import { Header } from '@/components/Header'
 import { FooterEn } from '@/components/FooterEn'
@@ -72,7 +74,7 @@ export default function EnglishLayout({
           }}
         />
         <Header locale="en" />
-        <main className="flex-1 pt-20">{children}</main>
+        <main className="flex-1 pt-20">{children}<Tables /></main>
         <FooterEn />
         <CookieBannerEn />
         <GoogleAnalytics />

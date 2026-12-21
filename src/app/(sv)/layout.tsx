@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import '@/styles/globals.css'
+import '@/styles/survey.css'
+import { Tables } from '@/components/Survey'
 import { inter } from '@/lib/fonts'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
@@ -64,7 +66,7 @@ export default function SwedishLayout({
           }}
         />
         <Header locale="sv" />
-        <main className="flex-1 pt-20">{children}</main>
+        <main className="flex-1 pt-20">{children}<Tables /></main>
         <Footer />
         <CookieBanner />
         <GoogleAnalytics />

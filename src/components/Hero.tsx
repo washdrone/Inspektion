@@ -1,5 +1,7 @@
 'use client'
 
+import {usePathname} from 'next/navigation'
+import {SurveyPhoto, photoKey} from './Survey'
 import Link from 'next/link'
 import { trackEvent } from '@/lib/analytics'
 import { useReveal } from '@/hooks/useReveal'
@@ -46,10 +48,14 @@ export function Hero({
   ctaSecondary,
   stats,
 }: HeroProps) {
+  const path=usePathname()
+  const key=photoKey(path)
+  const home=path==="/"||path==="/en"
   const { ref, visible } = useReveal({ threshold: 0.1 })
 
   return (
-    <section ref={ref} className="relative -mt-20 min-h-[60vh] min-h-[60dvh] flex items-center overflow-hidden bg-dark-950">
+    <section ref={ref} data-pic={key} className={(key?(home?"front photographic ":"photographic pictureHero "):"")+"relative -mt-20 min-h-[60vh] min-h-[60dvh] flex items-center overflow-hidden bg-dark-950"}>
+      {key && <SurveyPhoto path={path} name={headline} id={key} home={home}/>}
       {/* Animated background gradient layers */}
       <div className="absolute inset-0 bg-gradient-to-b from-dark-950 via-dark-900 to-dark-800" aria-hidden="true" />
       <div className="absolute inset-0 hero-glow-1" aria-hidden="true" />

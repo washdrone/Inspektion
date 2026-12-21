@@ -4,6 +4,7 @@ export const droneInspectionInAtexZones: Article = {
   slug: 'drone-inspection-in-atex-zones',
   title: 'Drone inspection in ATEX zones — how the risks are managed',
   metaTitle: 'Drone inspection in ATEX zones',
+  metaDescription: 'What does drone inspection in ATEX zones involve? Learn how site hazards affect risk assessment, coordination and flight planning.',
   description:
     'ATEX-classified zones place special demands on inspection work. How drone inspections are planned at facilities with potentially explosive atmospheres: risk assessment, work permits and zone management.',
   category: 'Rules & safety',

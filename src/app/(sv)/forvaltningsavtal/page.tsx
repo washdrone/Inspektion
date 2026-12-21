@@ -10,7 +10,7 @@ import { faqSchema } from '@/lib/schema'
 export const metadata: Metadata = createMetadata({
   title: 'Förvaltningsavtal — Löpande drönarinspektion',
   description:
-    'Avvikelser syns bäst över tid. Med förvaltningsavtal från SurveyDrone får ni förbokade inspektioner, historisk jämförelse och fast pris. Perfekt för BRF och fastighetsbolag.',
+    'Med förvaltningsavtal från SurveyDrone får BRF:er och fastighetsbolag förbokade inspektioner till fast pris och kan jämföra skador över tid.',
   path: '/forvaltningsavtal',
 })
 

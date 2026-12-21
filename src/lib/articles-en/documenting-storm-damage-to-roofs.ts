@@ -4,6 +4,7 @@ export const documentingStormDamage: Article = {
   slug: 'documenting-storm-damage-to-roofs',
   title: 'Storm damage to roofs — how to document it quickly and safely',
   metaTitle: 'Storm damage to roofs — drone documentation',
+  metaDescription: 'How to document storm damage to a roof. Learn which overview images and close-ups help insurers assess the damage and plan repairs.',
   description:
     'After a storm, roof damage needs to be documented quickly — for the insurance claim and to stop consequential damage. How drones are used for safe damage assessment without anyone going up on the roof.',
   category: 'Roofs & property',

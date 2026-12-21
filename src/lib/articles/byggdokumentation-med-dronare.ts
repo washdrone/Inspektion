@@ -4,6 +4,7 @@ export const byggdokumentationMedDronare: Article = {
   slug: 'byggdokumentation-med-dronare',
   title: 'Byggdokumentation med drönare — följ projektet från luften',
   metaTitle: 'Byggdokumentation med drönare — guide',
+  metaDescription: 'Följ ett byggprojekt med drönare. Läs hur ortofoton och återkommande flygningar dokumenterar framsteg och gör det möjligt att jämföra olika datum.',
   description:
     'Drönare dokumenterar byggprojekt med återkommande flygningar: ortofoton, 3D-modeller och lägesbilder för planering, mängdavstämning, kommunikation och tvistunderlag. Så fungerar arbetssättet.',
   category: 'Mätning & 3D',

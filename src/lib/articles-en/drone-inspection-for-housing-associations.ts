@@ -4,6 +4,7 @@ export const droneInspectionForHousingAssociations: Article = {
   slug: 'drone-inspection-for-housing-associations',
   title: 'Drone inspection for housing associations — a practical guide',
   metaTitle: 'Drone inspection for housing associations',
+  metaDescription: 'A guide to drone inspection for Swedish housing associations. Learn how boards can use roof and facade surveys to plan maintenance.',
   description:
     'Guide for boards of Swedish housing associations (bostadsrättsföreningar): how to use drone inspection for roofs and facades, how the results strengthen the maintenance plan and what to consider when ordering.',
   category: 'Roofs & property',

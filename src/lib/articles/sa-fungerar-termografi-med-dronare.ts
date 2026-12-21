@@ -4,6 +4,7 @@ export const saFungerarTermografi: Article = {
   slug: 'sa-fungerar-termografi-med-dronare',
   title: 'Så fungerar termografi med drönare',
   metaTitle: 'Termografi med drönare — så fungerar tekniken',
+  metaDescription: 'Så fungerar termografi med drönare. Läs hur en värmekamera mäter infraröd strålning och vilka förhållanden som påverkar resultatet.',
   description:
     'Termografi med drönare använder en värmekamera som mäter infraröd strålning och visar temperaturskillnader på ytor. Guide till tekniken, radiometrisk data och vad metoden kan avslöja.',
   category: 'Termografi & fukt',

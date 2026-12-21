@@ -9,7 +9,7 @@ import { faqSchema } from '@/lib/schema'
 export const metadata: Metadata = createMetadata({
   title: 'Pricing Guide — Drone Inspection',
   description:
-    'What does drone inspection cost? The price depends on the object area, number of storeys, inspection type and deliverables. See our pricing model and request a free quote.',
+    'What does drone inspection cost? See how area, storeys, inspection type and deliverables affect pricing and request a free quote.',
   path: '/en/pricing',
   locale: 'en',
   alternateLocalePath: '/priser',

@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'Markmodellering med drönare — digital terrängmodell och ytmodell',
   description:
-    'Markmodellering med drönare ger DTM och DSM ur fotogrammetri eller LiDAR, med höjdkurvor, sektioner samt lutnings- och avrinningsanalys som underlag för projektering och markplanering.',
+    'Markmodellering med drönare för projektering. Få DTM, DSM, höjdkurvor och sektioner från LiDAR eller fotogrammetri för analys av lutning och avrinning.',
   path: '/tjanster/markmodellering',
 })
 

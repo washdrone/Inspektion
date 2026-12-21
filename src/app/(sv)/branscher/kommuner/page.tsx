@@ -210,6 +210,12 @@ export default function KommunerPage() {
         items={faqItems}
       />
 
+      <p className="container-content py-5 text-center">
+        <Link href="/kunskapsbank/dronare-i-kommunal-fastighetsforvaltning" className="link-inline">
+          Så används drönare i kommunal fastighetsförvaltning
+        </Link>
+      </p>
+
       <CtaBand
         headline="Behöver ni inspektera kommunala fastigheter?"
         description="Kontakta oss för en kostnadsfri offert. Vi hjälper er att kartlägga underhållsbehov i hela ert bestånd."

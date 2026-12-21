@@ -4,6 +4,7 @@ export const droneInspectionInWinter: Article = {
   slug: 'drone-inspection-in-winter',
   title: 'Drone inspection in winter — what works and what needs planning?',
   metaTitle: 'Drone inspection in winter — how it works',
+  metaDescription: 'Can drones inspect buildings in winter? Learn when cold weather improves thermal imaging and how snow and wind can limit a survey.',
   description:
     'Is drone inspection possible in winter? Yes — thermography of building envelopes often works best during the heating season. How cold, snow and light affect different types of inspections.',
   category: 'Rules & safety',

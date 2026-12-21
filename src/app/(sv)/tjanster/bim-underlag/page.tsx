@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'BIM-underlag från drönardata — inmätt verklighet för projektering',
   description:
-    'Vi levererar inmätt verklighet som underlag för projektering och BIM: georefererade punktmoln, mesh, ortofoto och terrängmodeller i vanliga utbytesformat. Rikstäckande i hela Sverige.',
+    'Beställ BIM-underlag för projektering i hela Sverige. Få georefererade punktmoln, mesh, ortofoton och terrängmodeller i vanliga utbytesformat.',
   path: '/tjanster/bim-underlag',
 })
 

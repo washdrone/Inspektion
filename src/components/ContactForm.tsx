@@ -13,6 +13,7 @@ interface ContactFormProps {
 const inputClasses = 'mt-1.5 block w-full rounded-xl border border-dark-200 bg-white px-4 py-3 text-base text-dark-900 shadow-sm transition-all placeholder:text-dark-500 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20'
 
 export function ContactForm({ headline, subtitle, serviceContext }: ContactFormProps) {
+  const [choice,choose]=useState(serviceContext || "")
   const [formState, setFormState] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle')
   const [hasStarted, setHasStarted] = useState(false)
 
@@ -92,10 +93,10 @@ export function ContactForm({ headline, subtitle, serviceContext }: ContactFormP
         </div>
         <div>
           <label htmlFor="service" className="block text-sm font-medium text-dark-700">Tjänst</label>
-          <select id="service" name="service" defaultValue={validService(serviceContext) ? serviceContext : ''} onFocus={handleFocus} className={inputClasses}>
+          <select onChange={e=>choose(e.target.value)} id="service" name="service" defaultValue={validService(serviceContext) ? serviceContext : ''} onFocus={handleFocus} className={inputClasses}>
             <option value="">Välj tjänst...</option>
             {CONTACT_SERVICES.map(item => <option key={item.sv} value={item.sv}>{item.labelSv}</option>)}
-          </select>
+          </select>{tips[choice] && <p id="sdHint" aria-live="polite">{tips[choice]}</p>}
         </div>
         <div>
           <label htmlFor="message" className="block text-sm font-medium text-dark-700">Beskriv ert behov</label>
@@ -112,3 +113,5 @@ export function ContactForm({ headline, subtitle, serviceContext }: ContactFormP
     </div>
   )
 }
+
+const tips:Record<string,string>={"termisk-inspektion":"Ange byggnadstyp och vilka delar som känns kalla.","fotogrammetri-3d-modell":"Ange ort, ungefärlig yta och vad punktmolnet ska användas till. Ta gärna med önskat filformat och krav på noggrannhet.","fasadinspektion":"Beskriv fasadmaterial och skadans läge.","volymberakning":"Ange antal upplag och om tidigare mätning finns.","solcellsinspektion":"Ange anläggningens storlek och vilket produktionsbortfall ni sett.","takinspektion":"Beskriv taktyp och när skadan upptäcktes.","fuktinspektion":"Markera var läckaget har synts.","industriinspektion":"Beskriv höjd och tillträdeskrav.","dronarinmatning":"Skicka mätkrav och områdesgräns.","3d-kartlaggning":"Beskriv etapper och önskade leveransdatum.","lidar-skanning":"Ange skogstyp och önskad detaljnivå.","markmodellering":"Ange användning och höjdsystem.","bim-underlag":"Beskriv vilka byggnadsdelar som behövs.","digital-tvilling":"Ange när modellen ska användas.","vindkraftinspektion":"Ange antal verk och tillgänglig tidigare dokumentation."}

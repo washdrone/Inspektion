@@ -8,7 +8,7 @@ import { CtaBand } from '@/components/CtaBand'
 export const metadata: Metadata = createMetadata({
   title: 'Om SurveyDrone — Drönarinspektion i hela Sverige',
   description:
-    'SurveyDrone erbjuder professionell visuell och termisk drönarinspektion i hela Sverige. EASA-certifierade fjärrpiloter, ansvarsförsäkrade och erfarenhet av ex-klassade zoner.',
+    'Möt SurveyDrone. Våra försäkrade, EASA-certifierade piloter utför visuell och termisk drönarinspektion i hela Sverige, även i ex-klassade miljöer.',
   path: '/om-oss',
 })
 

@@ -12,7 +12,7 @@ import Link from 'next/link'
 export const metadata: Metadata = createMetadata({
   title: 'Drönarinspektion för industri | SurveyDrone',
   description:
-    'Industriell drönarinspektion av tankar, torn, rörledningar och svåråtkomliga anläggningar. Minimera driftstopp. EASA-certifierade piloter med ex-klasserfarenhet.',
+    'Industriell drönarinspektion av tankar, torn och rörledningar. Planera arbetet med piloter som har erfarenhet av ex-klassade miljöer.',
   path: '/branscher/industri',
 })
 

@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
@@ -242,6 +243,12 @@ export default function SolcellsinspektionPage() {
           'sa-fungerar-termografi-med-dronare',
         ]}
       />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/solcellsinspektion" className="link-inline">
+          Guide till solcellsinspektion och vanliga fel på paneler
+        </Link>
+      </p>
 
       <CtaBand
         headline="Lokalisera avvikelser och planera nästa steg"

@@ -4,7 +4,7 @@ import { CONTACT } from './constants'
 export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
+    '@type': 'Organization',
     '@id': `${BASE_URL}/#organization`,
     name: 'SurveyDrone',
     url: BASE_URL,
@@ -48,7 +48,7 @@ export function websiteSchema() {
     name: 'SurveyDrone',
     url: BASE_URL,
     publisher: {
-      '@type': 'ProfessionalService',
+      '@type': 'Organization',
       '@id': `${BASE_URL}/#organization`,
     },
   }
@@ -71,7 +71,7 @@ export function serviceSchema({
     name,
     description,
     provider: {
-      '@type': 'ProfessionalService',
+      '@type': 'Organization',
       '@id': `${BASE_URL}/#organization`,
       name: 'SurveyDrone',
       url: BASE_URL,
@@ -82,10 +82,6 @@ export function serviceSchema({
       name: 'Sverige',
     },
     serviceType,
-    offers: {
-      '@type': 'Offer',
-      priceCurrency: 'SEK',
-    },
   }
 }
 
@@ -183,7 +179,7 @@ export function regionalServiceSchemaSv({
     url: `${BASE_URL}${url}`,
     serviceType: 'Drönare-inspektion',
     provider: {
-      '@type': 'ProfessionalService',
+      '@type': 'Organization',
       '@id': `${BASE_URL}/#organization`,
       name: 'SurveyDrone',
       url: BASE_URL,

@@ -1,4 +1,4 @@
-import { Metadata } from 'next'
+import type { Metadata } from 'next'
 import { languagePairFor } from './i18n'
 
 const SITE_NAME = 'SurveyDrone'
@@ -23,6 +23,14 @@ export function createMetadata({
   const fullTitle = /\bSurveyDrone\b/i.test(cleanTitle) ? cleanTitle : `${cleanTitle} | ${SITE_NAME}`
   const url = `${BASE_URL}${path}`
   const ogLocale = locale === 'en' ? 'en_US' : 'sv_SE'
+  const image = {
+    url: `${BASE_URL}/social/surveydrone-${locale}.png`,
+    width: 1200,
+    height: 630,
+    alt: locale === 'en'
+      ? 'SurveyDrone – Drone inspection and surveying in Sweden'
+      : 'SurveyDrone – Drönarinspektion och inmätning i Sverige',
+  }
   const pair = languagePairFor(path)
   const inferredAlternatePath = locale === 'en' ? pair?.sv : pair?.en
   const resolvedAlternatePath = alternateLocalePath ?? inferredAlternatePath
@@ -52,9 +60,11 @@ export function createMetadata({
       siteName: SITE_NAME,
       locale: ogLocale,
       type: 'website',
+      images: [image],
     },
     twitter: {
       card: 'summary_large_image',
+      images: [image],
       title: fullTitle,
       description,
     },

@@ -104,13 +104,13 @@
 
 /* Hero animated gradient glows */
 .hero-glow-1 {
-  background: radial-gradient(ellipse at 70% 20%, rgba(27,58,107,0.18) 0%, transparent 60%);
+  background: radial-gradient(ellipse at 70% 20%, rgba(16,38,57,0.18) 0%, transparent 60%);
   animation: glow-drift-1 8s ease-in-out infinite alternate;
   will-change: transform;
 }
 
 .hero-glow-2 {
-  background: radial-gradient(ellipse at 30% 80%, rgba(46,125,159,0.10) 0%, transparent 60%);
+  background: radial-gradient(ellipse at 30% 80%, rgba(40,83,96,0.10) 0%, transparent 60%);
   animation: glow-drift-2 10s ease-in-out infinite alternate;
   will-change: transform;
 }

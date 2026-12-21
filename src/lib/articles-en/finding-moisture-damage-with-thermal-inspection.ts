@@ -4,6 +4,7 @@ export const findingMoistureDamage: Article = {
   slug: 'finding-moisture-damage-with-thermal-inspection',
   title: 'Finding moisture damage with thermal inspection — how it works',
   metaTitle: 'Finding moisture damage with thermal inspection',
+  metaDescription: 'How thermal imaging can reveal signs of moisture in roofs and facades. Learn what temperature patterns mean and when to confirm them on site.',
   description:
     'Thermal inspection can reveal moisture in roofs and facades through temperature patterns — without opening up the structure. How the method works, when it is reliable and how findings are verified.',
   category: 'Thermography & moisture',

@@ -10,7 +10,7 @@ import { faqSchema } from '@/lib/schema'
 export const metadata: Metadata = createMetadata({
   title: 'Maintenance Agreements — Recurring Drone Inspection',
   description:
-    'Deviations are best detected over time. With a maintenance agreement from SurveyDrone you get pre-booked inspections, historical comparison and fixed pricing. Ideal for housing associations and property companies.',
+    'Compare inspection results over time. SurveyDrone offers fixed-price maintenance agreements for housing associations and property companies.',
   path: '/en/maintenance-agreements',
   locale: 'en',
   alternateLocalePath: '/forvaltningsavtal',

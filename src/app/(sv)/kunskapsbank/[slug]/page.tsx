@@ -22,7 +22,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!article) return {}
   return createMetadata({
     title: article.metaTitle,
-    description: article.description,
+    description: article.metaDescription ?? article.description,
     path: `/kunskapsbank/${article.slug}`,
   })
 }
@@ -98,6 +98,7 @@ export default function ArticlePage({ params }: PageProps) {
             <p className="mt-6 text-lg leading-relaxed text-dark-600">{renderInline(article.intro)}</p>
           </header>
 
+          {article.slug==='besiktning-av-solcellsanlaggning-checklista' && <div className="sdSolar"><h2>Varför producerar solcellerna mindre el än väntat?</h2><p>Jämför produktionen under dagar med liknande solinstrålning och kontrollera om växelriktaren visar larm. Se om tappet gäller hela anläggningen eller bara en del. Anteckna när det började och spara produktionskurvan.</p><p>Om avvikelsen kvarstår kan en <a href="/tjanster/solcellsinspektion">termisk inspektion av solpanelerna</a> visa vilka paneler som skiljer sig i temperatur. För att fastställa orsaken kan en elteknisk kontroll behövas.</p></div>}
           <ArticleBody sections={article.sections} />
 
           {related.length > 0 && (

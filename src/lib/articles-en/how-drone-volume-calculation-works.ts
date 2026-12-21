@@ -4,6 +4,7 @@ export const howDroneVolumeCalculationWorks: Article = {
   slug: 'how-drone-volume-calculation-works',
   title: 'How drone volume calculation works',
   metaTitle: 'Drone volume calculation — how it works',
+  metaDescription: 'How drones measure stockpile, quarry and excavation volumes. See how the choice of reference surface affects the result in cubic metres.',
   description:
     'Drone volume calculation measures stockpiles, quarries and excavations by creating a 3D surface model from aerial images and comparing it against a reference plane. How the measurement works and what affects accuracy.',
   category: 'Surveying & 3D',

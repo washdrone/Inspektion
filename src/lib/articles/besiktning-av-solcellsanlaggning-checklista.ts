@@ -4,6 +4,7 @@ export const besiktningSolcellsanlaggning: Article = {
   slug: 'besiktning-av-solcellsanlaggning-checklista',
   title: 'Besiktning av solcellsanläggning — checklista för ägare',
   metaTitle: 'Besiktning av solcellsanläggning — checklista',
+  metaDescription: 'Checklista för besiktning av solcellsanläggning. Se vad du som ägare eller förvaltare bör kontrollera och dokumentera vid låg produktion.',
   description:
     'Checklista för dig som äger eller förvaltar en solcellsanläggning: vad som bör kontrolleras visuellt, elektriskt och termiskt, hur ofta — och när termisk drönarinspektion gör störst nytta.',
   category: 'Solceller & energi',

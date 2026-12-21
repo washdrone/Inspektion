@@ -4,6 +4,7 @@ export const dronarinspektionExMiljoer: Article = {
   slug: 'dronarinspektion-i-ex-klassade-miljoer',
   title: 'Drönarinspektion i Ex-klassade miljöer — så hanteras riskerna',
   metaTitle: 'Drönarinspektion i Ex-klassade miljöer',
+  metaDescription: 'Vad krävs för drönarinspektion i ex-klassade miljöer? Läs om risker, planering och samordning med anläggningen inför flygningen.',
   description:
     'Ex-klassade zoner ställer särskilda krav på inspektionsarbete. Så planeras drönarinspektion vid anläggningar med explosionsfarlig atmosfär: riskbedömning, arbetstillstånd och zonhantering.',
   category: 'Regler & säkerhet',

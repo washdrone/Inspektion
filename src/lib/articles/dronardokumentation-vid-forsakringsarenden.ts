@@ -4,6 +4,7 @@ export const dronardokumentationForsakring: Article = {
   slug: 'dronardokumentation-vid-forsakringsarenden',
   title: 'Drönardokumentation vid försäkringsärenden — så stärker du ditt ärende',
   metaTitle: 'Drönardokumentation vid försäkringsärenden',
+  metaDescription: 'Så dokumenterar du skador på tak och fasad med drönare. Se vilka bilder och uppgifter som hjälper försäkringsbolaget att bedöma ärendet.',
   description:
     'Vid skador på tak och fasad avgör dokumentationen hur smidigt försäkringsärendet löper. Så används drönarbilder före och efter skada, och det här bör du tänka på som fastighetsägare.',
   category: 'Tak & fastighet',

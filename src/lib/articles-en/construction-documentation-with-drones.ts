@@ -4,6 +4,7 @@ export const constructionDocumentationWithDrones: Article = {
   slug: 'construction-documentation-with-drones',
   title: 'Construction documentation with drones — follow the project from the air',
   metaTitle: 'Construction documentation with drones — guide',
+  metaDescription: 'Document construction with drones. Compare orthophotos and site surveys from different dates to track progress and record changes.',
   description:
     'Drones document construction projects with recurring flights: orthophotos, 3D models and progress images for planning, quantity verification, communication and dispute evidence. How the approach works.',
   category: 'Surveying & 3D',

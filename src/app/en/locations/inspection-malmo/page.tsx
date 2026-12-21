@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection Malmö | Roof & Facade | SurveyDrone',
   description:
-    'Drone inspection in Malmö with thermal camera. Roofs, facades and solar panels in Västra hamnen, Hyllie, Limhamn and the entire Malmö region. Request a quote today.',
+    'Thermal drone inspection in Malmö. Request a quote for roofs, facades and solar panels in Västra hamnen, Hyllie, Limhamn and nearby areas.',
   path: '/en/locations/inspection-malmo',
   locale: 'en',
   alternateLocalePath: '/platser/inspektion-malmo',

@@ -8,7 +8,7 @@ import { CtaBand } from '@/components/CtaBand'
 export const metadata: Metadata = createMetadata({
   title: 'Knowledge Base — Guides on drone inspection, thermography and surveying',
   description:
-    'Fact-based guides on drone inspection: regulations, thermography, moisture surveys, roof inspection, solar panels, photogrammetry and volume calculation. Written for property owners and decision-makers.',
+    'Explore drone inspection guides for property owners. Learn about regulations, thermal imaging, moisture, roofs, solar panels, photogrammetry and volumes.',
   path: '/en/knowledge-base',
   locale: 'en',
 })

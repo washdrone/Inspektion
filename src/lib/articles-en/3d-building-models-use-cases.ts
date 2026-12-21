@@ -4,6 +4,7 @@ export const threeDBuildingModelsUseCases: Article = {
   slug: '3d-building-models-use-cases',
   title: '3D models of buildings — practical use cases',
   metaTitle: '3D models of buildings — use cases',
+  metaDescription: 'How can you use a 3D building model? Explore drone surveys for damage assessment, design and property management and learn what makes a model measurable.',
   description:
     'A photorealistic 3D model of a building can be used for damage surveys, design, property management and communication. Concrete use cases and what is required for a good model.',
   category: 'Surveying & 3D',

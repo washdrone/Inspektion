@@ -4,6 +4,7 @@ export const droneRegulationsInSweden: Article = {
   slug: 'drone-regulations-in-sweden',
   title: 'Drone regulations in Sweden — what applies',
   metaTitle: 'Drone regulations in Sweden',
+  metaDescription: 'A guide to drone regulations in Sweden. Learn how EU rules affect operator registration, pilot qualifications and where you can fly.',
   description:
     'The EU drone rules apply in Sweden: operator registration, remote pilot certificates, a 120-metre altitude limit and visual line of sight. Guide to the categories, camera imagery and professional flying.',
   category: 'Rules & safety',

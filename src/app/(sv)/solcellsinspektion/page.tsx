@@ -15,7 +15,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Guide till solcellsinspektion med drönare',
   description:
-    'Hur inspekteras solceller med drönare? Vilka fel kan termisk kamera hitta? Guide till hotspots, PID, diodfel och andra vanliga avvikelser i solcellsanläggningar.',
+    'Hur inspekteras solceller med drönare? Lär dig vad en värmekamera kan visa om hotspots, PID och diodfel i en solcellsanläggning.',
   path: '/solcellsinspektion',
 })
 

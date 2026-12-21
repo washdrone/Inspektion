@@ -13,7 +13,7 @@ import Link from 'next/link'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection for Industry',
   description:
-    'Industrial drone inspection of tanks, towers, pipelines and hard-to-reach facilities. Minimise downtime. EASA-certified pilots with ex-classified zone experience.',
+    'Inspect industrial tanks, towers and pipelines by drone. Plan around downtime with EASA-certified pilots experienced in hazardous areas.',
   path: '/en/industries/industrial',
   locale: 'en',
   alternateLocalePath: '/branscher/industri',

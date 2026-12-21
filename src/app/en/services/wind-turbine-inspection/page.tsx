@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchemaEn } from '@/lib/schema-en'
@@ -232,6 +233,12 @@ export default function WindTurbineInspectionPage() {
       />
 
       <FaqAccordion headline="Frequently asked questions about wind turbine inspection" items={faqItems} />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/how-wind-turbine-inspection-works" className="link-inline">
+          How wind turbine inspections work
+        </Link>
+      </p>
 
       <CtaBand
         headline="Need a wind turbine inspection?"

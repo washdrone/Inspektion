@@ -109,13 +109,7 @@ export function Header({ locale = 'sv' }: { locale?: 'sv' | 'en' }) {
       }`}
     >
       <nav className="container-content flex h-20 items-center justify-between" aria-label={isEn ? 'Main navigation' : 'Huvudnavigering'}>
-        <Link href={isEn ? '/en' : '/'} className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-700">
-            <svg className="h-5 w-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-            </svg>
-          </div>
-          <span className="text-lg font-bold text-white">SurveyDrone</span>
+        <Link href={isEn ? '/en' : '/'} className="sdBrand"><img src="/survey/logo-v.svg" alt="SurveyDrone" width="458" height="88" />
         </Link>
 
         {/* Desktop nav */}

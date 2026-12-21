@@ -4,6 +4,7 @@ export const koldbryggorOchVarmelackage: Article = {
   slug: 'koldbryggor-och-varmelackage',
   title: 'Köldbryggor och värmeläckage — så hittas energitjuvarna i klimatskalet',
   metaTitle: 'Köldbryggor och värmeläckage — guide',
+  metaDescription: 'Så hittar du köldbryggor och värmeläckage med termografi. Läs hur de påverkar energianvändning och risken för kondens i byggnader.',
   description:
     'Köldbryggor och värmeläckage ökar energikostnaden och kan ge kondens och mögel. Vad en köldbrygga är, var de vanligen finns och hur termografi med drönare kartlägger klimatskalet.',
   category: 'Termografi & fukt',

@@ -4,6 +4,7 @@ export const dronarinspektionVsTraditionell: Article = {
   slug: 'dronarinspektion-vs-traditionell-inspektion',
   title: 'Drönarinspektion vs traditionell inspektion — vad passar när?',
   metaTitle: 'Drönarinspektion vs traditionell inspektion',
+  metaDescription: 'Drönarinspektion eller traditionell inspektion? Jämför åtkomst, tidsåtgång och begränsningar och se när en närkontroll behövs.',
   description:
     'Jämförelse mellan drönarinspektion och traditionell besiktning med ställning, skylift eller klättring: säkerhet, dokumentation, kostnad och begränsningar — och när metoderna kompletterar varandra.',
   category: 'Grunder & metoder',

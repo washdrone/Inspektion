@@ -4,6 +4,7 @@ export const lidarEllerFotogrammetri: Article = {
   slug: 'lidar-eller-fotogrammetri',
   title: 'LiDAR eller fotogrammetri — vilken metod passar när?',
   metaTitle: 'LiDAR eller fotogrammetri — så väljer du',
+  metaDescription: 'LiDAR eller fotogrammetri? Jämför laserskanning med 3D-modeller från foton och välj metod utifrån terräng, vegetation och önskat underlag.',
   description:
     'LiDAR mäter avstånd med laser, fotogrammetri beräknar 3D ur foton. Så skiljer sig metoderna i vegetation, ljusförhållanden, färginformation och kostnad — och så väljer du rätt för ditt uppdrag.',
   category: 'Mätning & 3D',

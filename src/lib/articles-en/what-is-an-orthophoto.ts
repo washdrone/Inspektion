@@ -4,6 +4,7 @@ export const whatIsAnOrthophoto: Article = {
   slug: 'what-is-an-orthophoto',
   title: 'What is an orthophoto? How the measurable aerial image works',
   metaTitle: 'What is an orthophoto? A simple explanation',
+  metaDescription: 'What is an orthophoto? Learn how geometric correction gives aerial images a uniform scale for measuring distances and areas.',
   description:
     'An orthophoto is an aerial image that has been geometrically corrected so that it has a uniform scale and can be used as a map. How orthophotos are created with drones and how they are used in construction and property management.',
   category: 'Surveying & 3D',

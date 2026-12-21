@@ -4,6 +4,7 @@ export const vadArEttOrtofoto: Article = {
   slug: 'vad-ar-ett-ortofoto',
   title: 'Vad är ett ortofoto? Så fungerar den mätbara flygbilden',
   metaTitle: 'Vad är ett ortofoto? Enkel förklaring',
+  metaDescription: 'Vad är ett ortofoto? Lär dig hur en korrigerad flygbild får en enhetlig skala och kan användas för att mäta avstånd och ytor.',
   description:
     'Ett ortofoto är en flygbild som korrigerats geometriskt så att den har enhetlig skala och kan användas som karta. Så skapas ortofoton med drönare och så används de i bygg och förvaltning.',
   category: 'Mätning & 3D',

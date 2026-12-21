@@ -4,6 +4,7 @@ export const howDroneThermographyWorks: Article = {
   slug: 'how-drone-thermography-works',
   title: 'How drone thermography works',
   metaTitle: 'Drone thermography — how the technology works',
+  metaDescription: 'How drone thermography works. Learn how a thermal camera measures infrared radiation and why weather and surface conditions matter.',
   description:
     'Drone thermography uses a thermal camera that measures infrared radiation and reveals temperature differences on surfaces. Guide to the technology, radiometric data and what the method can reveal.',
   category: 'Thermography & moisture',

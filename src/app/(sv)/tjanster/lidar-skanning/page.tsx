@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'LiDAR-skanning med drönare — punktmoln och terrängmodell',
   description:
-    'LiDAR-skanning med drönare mäter marken med laserpulser och fungerar även i bevuxen terräng och svaga ljusförhållanden. Klassificerat punktmoln, DTM och DSM. Rikstäckande i hela Sverige.',
+    'LiDAR-skanning med drönare mäter markhöjder även i bevuxen terräng. Beställ klassificerade punktmoln, DTM och DSM i hela Sverige.',
   path: '/tjanster/lidar-skanning',
 })
 

@@ -4,6 +4,7 @@ export const thermalBridgesAndHeatLoss: Article = {
   slug: 'thermal-bridges-and-heat-loss',
   title: 'Thermal bridges and heat loss — finding the energy thieves in the building envelope',
   metaTitle: 'Thermal bridges and heat loss — guide',
+  metaDescription: 'How thermal bridges and heat loss affect energy use and condensation. Learn how drone thermography helps locate problem areas.',
   description:
     'Thermal bridges and heat loss increase energy costs and can cause condensation and mould. What a thermal bridge is, where they typically occur and how drone thermography maps the building envelope.',
   category: 'Thermography & moisture',

@@ -4,6 +4,7 @@ export const hotspotsISolceller: Article = {
   slug: 'hotspots-i-solceller',
   title: 'Hotspots i solceller — orsaker, risker och hur de upptäcks',
   metaTitle: 'Hotspots i solceller — orsaker och åtgärder',
+  metaDescription: 'Vad betyder hotspots i solceller? Läs varför delar av en panel blir varma, hur felen syns i en värmekamera och vad du bör kontrollera.',
   description:
     'En hotspot är ett onormalt varmt område i en solcellspanel som tyder på fel: cellskador, skuggning, smuts eller diodfel. Så uppstår hotspots, vilka risker de medför och hur termografi hittar dem.',
   category: 'Solceller & energi',

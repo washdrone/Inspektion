@@ -4,6 +4,7 @@ export const franPunktmolnTillBimUnderlag: Article = {
   slug: 'fran-punktmoln-till-bim-underlag',
   title: 'Från punktmoln till BIM-underlag — så går processen till',
   metaTitle: 'Från punktmoln till BIM-underlag',
+  metaDescription: 'Från punktmoln till BIM-underlag. Så blir drönardata användbara för projektering och så skiljer sig ett punktmoln från en färdig modell.',
   description:
     'Så blir en drönarflygning ett användbart BIM-underlag: punktmoln, filtrering, klassificering, georeferering och leveransformat. Vad LAS, LAZ, E57 och IFC är — och vad du bör specificera vid beställning.',
   category: 'Mätning & 3D',

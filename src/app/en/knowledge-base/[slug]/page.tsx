@@ -22,7 +22,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!article) return {}
   return createMetadata({
     title: article.metaTitle,
-    description: article.description,
+    description: article.metaDescription ?? article.description,
     path: `/en/knowledge-base/${article.slug}`,
     locale: 'en',
   })

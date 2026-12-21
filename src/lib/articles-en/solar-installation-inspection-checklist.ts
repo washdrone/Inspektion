@@ -4,6 +4,7 @@ export const solarInstallationInspectionChecklist: Article = {
   slug: 'solar-installation-inspection-checklist',
   title: 'Solar installation inspection — checklist for owners',
   metaTitle: 'Solar installation inspection — checklist',
+  metaDescription: 'Solar installation inspection checklist for owners and managers. Learn what to check and document when output falls.',
   description:
     'Checklist for owners and managers of solar installations: what should be checked visually, electrically and thermally, how often — and when thermal drone inspection delivers the most value.',
   category: 'Solar & energy',

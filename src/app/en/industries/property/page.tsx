@@ -13,7 +13,7 @@ import Link from 'next/link'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection for Property Management',
   description:
-    'Efficient drone inspection of roofs and facades for property companies and housing associations. Thermal camera reveals hidden damage. EASA-certified pilots across Sweden.',
+    'Drone inspections of roofs and facades for property companies and housing associations across Sweden. Locate possible damage with thermal imaging.',
   path: '/en/industries/property',
   locale: 'en',
   alternateLocalePath: '/branscher/fastighet',

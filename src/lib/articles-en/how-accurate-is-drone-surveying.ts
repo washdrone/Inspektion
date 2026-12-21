@@ -4,6 +4,7 @@ export const howAccurateIsDroneSurveying: Article = {
   slug: 'how-accurate-is-drone-surveying',
   title: 'How accurate is drone surveying? GSD, RTK and control points explained',
   metaTitle: 'How accurate is drone surveying?',
+  metaDescription: 'How accurate is drone surveying? Learn how flight height, RTK and ground control affect precision and how to verify centimetre-level results.',
   description:
     'Drone surveying can achieve centimetre-level accuracy with the right methodology. How GSD, RTK/PPK, ground control points and surface characteristics affect accuracy — and how to choose the right level for your project.',
   category: 'Surveying & 3D',

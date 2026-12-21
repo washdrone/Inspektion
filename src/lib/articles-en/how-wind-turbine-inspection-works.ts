@@ -4,6 +4,7 @@ export const howWindTurbineInspectionWorks: Article = {
   slug: 'how-wind-turbine-inspection-works',
   title: 'Wind turbine inspection with drones — how rotor blades and towers are inspected',
   metaTitle: 'Wind turbine inspection with drones — guide',
+  metaDescription: 'How wind turbine inspections work. Learn how drone images help identify blade erosion, lightning strikes and cracks.',
   description:
     'Rotor blades wear from erosion, lightning strikes and cracking. How wind turbines are inspected with drones: common damage types, how the flight is carried out and why early detection pays off.',
   category: 'Solar & energy',

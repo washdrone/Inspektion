@@ -4,6 +4,7 @@ export const dronesInMunicipalPropertyManagement: Article = {
   slug: 'drones-in-municipal-property-management',
   title: 'Drones in municipal property management — applications and benefits',
   metaTitle: 'Drones in municipal property management',
+  metaDescription: 'How municipalities use drones to survey roofs and facades, compare building conditions and prioritise maintenance across a property portfolio.',
   description:
     'Municipalities manage large, mixed property portfolios on limited budgets. How drone inspection is used for schools, sports halls and public buildings — and what procuring authorities should require.',
   category: 'Basics & methods',

@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'Fotogrammetri med drönare — 3D-modell och punktmoln',
   description:
-    'Fotogrammetri med drönare ger mätbara 3D-modeller och punktmoln av byggnader och områden. Beslutsunderlag i SWEREF 99 för CAD och BIM, rikstäckande. Begär offert.',
+    'Fotogrammetri med drönare för mätbara 3D-modeller och punktmoln i SWEREF 99. Begär offert på underlag för CAD och BIM i hela Sverige.',
   path: '/tjanster/fotogrammetri-3d-modell',
 })
 
@@ -92,7 +92,7 @@ export default function FotogrammetriPage() {
         eyebrow="Kartläggning & 3D för företag"
         headline="Fotogrammetri med drönare — mätbara 3D-modeller och punktmoln"
         subheadline="Fotogrammetri med drönare omvandlar överlappande flygbilder till mätbara 3D-modeller och punktmoln av byggnader och områden. Du får ett beslutsunderlag i SWEREF 99 där avstånd, ytor och volymer kan mätas direkt — rikstäckande i hela Sverige."
-        ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=fotogrammetri-3d-modell' }}
+        ctaPrimary={{ label: 'Begär offert på punktmoln', href: '/kontakt?service=fotogrammetri-3d-modell' }}
         ctaSecondary={{ label: 'Så skapas modellen', href: '#process' }}
       />
 

@@ -8,7 +8,7 @@ import { CtaBand } from '@/components/CtaBand'
 export const metadata: Metadata = createMetadata({
   title: 'About SurveyDrone — Drone Inspection Sweden',
   description:
-    'SurveyDrone provides professional drone inspection with thermal camera across all of Sweden. EASA-certified remote pilots, insured and experienced in ex-classified zones.',
+    'SurveyDrone provides thermal drone inspections across Sweden. Meet our insured, EASA-certified pilots with experience in hazardous areas.',
   path: '/en/about',
   locale: 'en',
   alternateLocalePath: '/om-oss',

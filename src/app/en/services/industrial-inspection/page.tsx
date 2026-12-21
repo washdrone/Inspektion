@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchemaEn } from '@/lib/schema-en'
@@ -232,6 +233,12 @@ export default function IndustrialInspectionPage() {
       />
 
       <FaqAccordion headline="Frequently asked questions about industrial inspection" items={faqItems} />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/drone-inspection-in-atex-zones" className="link-inline">
+          Planning drone inspections in ATEX zones
+        </Link>
+      </p>
 
       <CtaBand
         headline="Need an industrial inspection?"

@@ -31,6 +31,7 @@ export interface Article {
   title: string
   /** Title-tagg (kan vara kortare än H1) */
   metaTitle: string
+  metaDescription?: string
   description: string
   category: ArticleCategory | ArticleCategoryEn
   datePublished: string

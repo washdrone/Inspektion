@@ -4,6 +4,7 @@ export const vanligaFasadskador: Article = {
   slug: 'vanliga-fasadskador-och-hur-de-upptacks',
   title: 'Vanliga fasadskador — och hur de upptäcks i tid',
   metaTitle: 'Vanliga fasadskador och hur de upptäcks',
+  metaDescription: 'Så upptäcker du vanliga fasadskador som sprickor, putssläpp, frostsprängning och fogskador. Läs om orsaker och tecken i olika material.',
   description:
     'Sprickor, putssläpp, frostsprängning, armeringskorrosion och fogskador — guide till de vanligaste fasadskadorna per material, varför de uppstår och hur de upptäcks innan de blir dyra.',
   category: 'Tak & fastighet',

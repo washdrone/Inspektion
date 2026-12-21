@@ -4,6 +4,7 @@ export const hurNoggrannArDronarmatning: Article = {
   slug: 'hur-noggrann-ar-dronarmatning',
   title: 'Hur noggrann är drönarmätning? GSD, RTK och stödpunkter förklarat',
   metaTitle: 'Hur noggrann är drönarmätning?',
+  metaDescription: 'Hur noggrann är drönarmätning? Se hur flyghöjd, RTK och kontrollpunkter påverkar resultatet och när centimeternoggrannhet är möjlig.',
   description:
     'Drönarmätning kan nå centimeternoggrannhet med rätt metodik. Så påverkar GSD, RTK/PPK, markstödpunkter och ytans beskaffenhet noggrannheten — och så väljer du rätt nivå för ditt projekt.',
   category: 'Mätning & 3D',

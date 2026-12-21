@@ -4,6 +4,7 @@ export const dtmOchDsmSkillnaden: Article = {
   slug: 'dtm-och-dsm-skillnaden',
   title: 'DTM och DSM — vad är skillnaden mellan terrängmodell och ytmodell?',
   metaTitle: 'DTM och DSM — skillnaden förklarad',
+  metaDescription: 'Vad är skillnaden mellan DTM och DSM? Jämför en modell av marken med en ytmodell som även visar träd och byggnader.',
   description:
     'DTM beskriver den rena marken, DSM den översta ytan inklusive vegetation och byggnader. Så skiljer sig modellerna från DHM, hur de framställs ur fotogrammetri eller LiDAR och när du behöver vilken.',
   category: 'Mätning & 3D',

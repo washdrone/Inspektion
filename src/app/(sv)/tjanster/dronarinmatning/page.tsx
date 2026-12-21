@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'Drönarinmätning — noggrann inmätning i hela Sverige',
   description:
-    'Drönarinmätning med RTK/GNSS och markstödpunkter ger mätdata på centimeternivå i SWEREF 99. Punktmoln, DWG och 3D som beslutsunderlag. Rikstäckande — begär offert.',
+    'Drönarinmätning med RTK/GNSS och markstödpunkter i SWEREF 99. Begär offert på punktmoln, DWG och 3D-underlag i hela Sverige.',
   path: '/tjanster/dronarinmatning',
 })
 

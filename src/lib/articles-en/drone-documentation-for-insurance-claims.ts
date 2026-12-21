@@ -4,6 +4,7 @@ export const droneDocumentationForInsuranceClaims: Article = {
   slug: 'drone-documentation-for-insurance-claims',
   title: 'Drone documentation for insurance claims — how to strengthen your case',
   metaTitle: 'Drone documentation for insurance claims',
+  metaDescription: 'Drone documentation for insurance claims. Learn which roof and facade images help an insurer assess the location and extent of damage.',
   description:
     'When roofs and facades are damaged, the documentation determines how smoothly the insurance claim proceeds. How drone imagery is used before and after damage, and what property owners should consider.',
   category: 'Roofs & property',

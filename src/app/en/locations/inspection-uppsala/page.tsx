@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection Uppsala | Roof & Facade | SurveyDrone',
   description:
-    'Drone inspection in Uppsala with thermal camera. Roofs, facades and solar panels in Fyrislund, Boländerna, Sala backe and the entire Uppsala region. Request a quote.',
+    'Thermal drone inspection in Uppsala. Request a quote for roofs, facades and solar panels in Fyrislund, Boländerna, Sala backe and nearby areas.',
   path: '/en/locations/inspection-uppsala',
   locale: 'en',
   alternateLocalePath: '/platser/inspektion-uppsala',

@@ -4,6 +4,7 @@ export const underhallsplanMedDronarinspektion: Article = {
   slug: 'underhallsplan-med-dronarinspektion',
   title: 'Underhållsplan med drönarinspektion — från antaganden till fakta',
   metaTitle: 'Underhållsplan med drönarinspektion',
+  metaDescription: 'Så använder du bilder och rapporter från drönarinspektion för att uppdatera en underhållsplan och prioritera åtgärder på tak och fasader.',
   description:
     'En underhållsplan blir bara så bra som sitt underlag. Så används återkommande drönarinspektioner för att bygga underhållsplanen på dokumenterat skick i stället för schabloner.',
   category: 'Tak & fastighet',

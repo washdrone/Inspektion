@@ -4,6 +4,7 @@ export const dronarinspektionPaVintern: Article = {
   slug: 'dronarinspektion-pa-vintern',
   title: 'Drönarinspektion på vintern — vad fungerar och vad kräver planering?',
   metaTitle: 'Drönarinspektion på vintern — så fungerar det',
+  metaDescription: 'Går det att inspektera med drönare på vintern? Se när kyla hjälper vid termografi och hur snö, vind och väder påverkar flygningen.',
   description:
     'Går det att inspektera med drönare på vintern? Ja — termografi av byggnadsskal fungerar ofta bäst under uppvärmningssäsongen. Så påverkar kyla, snö och ljus olika typer av inspektioner.',
   category: 'Regler & säkerhet',

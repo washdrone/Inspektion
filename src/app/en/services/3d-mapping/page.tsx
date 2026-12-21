@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchemaEn } from '@/lib/schema-en'
@@ -232,6 +233,12 @@ export default function ThreeDMappingPage() {
       />
 
       <FaqAccordion headline="Frequently asked questions about 3D mapping" items={faqItems} />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/3d-building-models-use-cases" className="link-inline">
+          How to use 3D building models
+        </Link>
+      </p>
 
       <CtaBand
         headline="Need precise 3D mapping?"

@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection Stockholm | Roof & Facade | SurveyDrone',
   description:
-    'Professional drone inspection in Stockholm with thermal camera. Roofs, facades and solar panels in Södermalm, Kungsholmen, Solna and the entire Stockholm region.',
+    'Thermal drone inspection in Stockholm for roofs, facades and solar panels. We cover Södermalm, Kungsholmen, Solna and the wider region.',
   path: '/en/locations/inspection-stockholm',
   locale: 'en',
   alternateLocalePath: '/platser/inspektion-stockholm',

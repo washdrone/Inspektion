@@ -15,7 +15,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Guide till termisk inspektion med drönare',
   description:
-    'Hur fungerar termisk inspektion? Lär dig om fullradiometrisk datainsamling, vad som kan upptäckas och när termografi ger störst nytta. Guide för fastigheter, industri och energi.',
+    'Hur fungerar termisk inspektion? Läs om radiometriska mätdata och när termografi gör nytta för fastigheter, industri och energi.',
   path: '/termisk-inspektion',
 })
 

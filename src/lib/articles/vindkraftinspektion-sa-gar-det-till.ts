@@ -4,6 +4,7 @@ export const vindkraftinspektionSaGarDetTill: Article = {
   slug: 'vindkraftinspektion-sa-gar-det-till',
   title: 'Vindkraftinspektion med drönare — så inspekteras rotorblad och torn',
   metaTitle: 'Vindkraftinspektion med drönare — guide',
+  metaDescription: 'Så går en vindkraftinspektion med drönare till. Se hur bilder av rotorbladen visar tecken på erosion, blixtnedslag och sprickor.',
   description:
     'Rotorblad slits av erosion, blixtnedslag och sprickbildning. Så inspekteras vindkraftverk med drönare: vanliga skadetyper, hur flygningen går till och varför tidig upptäckt lönar sig.',
   category: 'Solceller & energi',

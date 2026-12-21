@@ -15,7 +15,7 @@ import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 export const metadata: Metadata = createMetadata({
   title: 'Digital tvilling av byggnader och anläggningar med drönare',
   description:
-    'En digital tvilling är en måttriktig kopia av objektet som byggs om vid återkommande flygningar och speglar nuläget. Jämför datum, följ produktionen och dokumentera anläggningen. Hela Sverige.',
+    'Följ byggproduktionen med en digital tvilling. Jämför måttriktiga modeller från återkommande drönarflygningar och dokumentera förändringar.',
   path: '/tjanster/digital-tvilling',
 })
 

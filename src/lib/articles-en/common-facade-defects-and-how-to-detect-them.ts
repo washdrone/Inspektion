@@ -4,6 +4,7 @@ export const commonFacadeDefects: Article = {
   slug: 'common-facade-defects-and-how-to-detect-them',
   title: 'Common facade defects — and how to detect them in time',
   metaTitle: 'Common facade defects and how to detect them',
+  metaDescription: 'Learn to spot common facade defects, from cracks and detached render to frost damage and corroding rebar. See what to look for in each material.',
   description:
     'Cracks, detached render, frost damage, rebar corrosion and joint defects — a guide to the most common facade defects by material, why they occur and how to detect them before they become expensive.',
   category: 'Roofs & property',

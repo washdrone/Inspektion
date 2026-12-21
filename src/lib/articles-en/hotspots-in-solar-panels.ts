@@ -4,6 +4,7 @@ export const hotspotsInSolarPanels: Article = {
   slug: 'hotspots-in-solar-panels',
   title: 'Hotspots in solar panels — causes, risks and how they are detected',
   metaTitle: 'Hotspots in solar panels — causes and remedies',
+  metaDescription: 'What causes hotspots in solar panels? Learn how thermal images reveal unusually warm cells and what to check before deciding on repairs.',
   description:
     'A hotspot is an abnormally warm area in a solar panel indicating a fault: cell damage, shading, soiling or diode failure. How hotspots arise, the risks they pose and how thermography finds them.',
   category: 'Solar & energy',

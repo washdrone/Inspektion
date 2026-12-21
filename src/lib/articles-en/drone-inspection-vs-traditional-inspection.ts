@@ -4,6 +4,7 @@ export const droneInspectionVsTraditional: Article = {
   slug: 'drone-inspection-vs-traditional-inspection',
   title: 'Drone inspection vs traditional inspection — which fits when?',
   metaTitle: 'Drone inspection vs traditional inspection',
+  metaDescription: 'Drone inspection or traditional inspection? Compare access, time and limitations and learn when a close-up assessment is still needed.',
   description:
     'Comparison between drone inspection and traditional surveying with scaffolding, lifts or climbing: safety, documentation, cost and limitations — and when the methods complement each other.',
   category: 'Basics & methods',

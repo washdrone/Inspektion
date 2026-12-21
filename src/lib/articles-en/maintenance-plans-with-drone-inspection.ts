@@ -4,6 +4,7 @@ export const maintenancePlansWithDroneInspection: Article = {
   slug: 'maintenance-plans-with-drone-inspection',
   title: 'Maintenance plans with drone inspection — from assumptions to facts',
   metaTitle: 'Maintenance plans with drone inspection',
+  metaDescription: 'Build a maintenance plan with drone inspection reports. Use dated photos of roofs and facades to prioritise repairs and monitor changes.',
   description:
     'A maintenance plan is only as good as the evidence behind it. How recurring drone inspections are used to build the maintenance plan on documented condition instead of standard assumptions.',
   category: 'Roofs & property',

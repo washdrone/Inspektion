@@ -4,6 +4,7 @@ export const reglerForDronarflygning: Article = {
   slug: 'regler-for-dronarflygning-i-sverige',
   title: 'Regler för drönarflygning i Sverige — det här gäller',
   metaTitle: 'Regler för drönarflygning i Sverige',
+  metaDescription: 'Vilka regler gäller för drönarflygning i Sverige? Läs om operatörsregistrering, drönarkort och vad som påverkar var du får flyga.',
   description:
     'EU:s drönarregler gäller i Sverige: operatörsregistrering, drönarkort, maxhöjd 120 meter och krav på synkontakt. Guide till kategorier, kamerabilder och vad som gäller vid professionell flygning.',
   category: 'Regler & säkerhet',

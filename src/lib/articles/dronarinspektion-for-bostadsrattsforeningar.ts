@@ -4,6 +4,7 @@ export const dronarinspektionForBrf: Article = {
   slug: 'dronarinspektion-for-bostadsrattsforeningar',
   title: 'Drönarinspektion för bostadsrättsföreningar — en praktisk guide',
   metaTitle: 'Drönarinspektion för BRF — praktisk guide',
+  metaDescription: 'Guide för BRF-styrelser om drönarinspektion. Läs hur föreningen kan dokumentera tak och fasader och använda rapporten i underhållsplanen.',
   description:
     'Guide för BRF-styrelser: så använder föreningen drönarinspektion för tak och fasader, hur resultatet stärker underhållsplanen och vad styrelsen bör tänka på vid beställning.',
   category: 'Tak & fastighet',

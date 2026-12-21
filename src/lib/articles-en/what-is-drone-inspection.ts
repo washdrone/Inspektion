@@ -4,6 +4,7 @@ export const whatIsDroneInspection: Article = {
   slug: 'what-is-drone-inspection',
   title: 'What is drone inspection? A complete guide',
   metaTitle: 'What is drone inspection? Complete guide',
+  metaDescription: 'What is drone inspection? Learn how aerial cameras document a building’s condition, what images can reveal and when a closer check is needed.',
   description:
     'Drone inspection means a camera-equipped drone documents the condition of roofs, facades, solar panels or industrial facilities. Learn how the method works, when it is suitable and what you get.',
   category: 'Basics & methods',

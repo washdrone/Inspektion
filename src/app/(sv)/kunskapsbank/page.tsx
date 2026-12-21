@@ -8,7 +8,7 @@ import { CtaBand } from '@/components/CtaBand'
 export const metadata: Metadata = createMetadata({
   title: 'Kunskapsbank — Guider om drönarinspektion, termografi och mätning',
   description:
-    'Faktabaserade guider om drönarinspektion: regler, termografi, fuktsökning, takinspektion, solceller, fotogrammetri och volymberäkning. Skrivet för fastighetsägare och beslutsfattare.',
+    'Guider om drönarinspektion för fastighetsägare. Läs om regler, termografi, fukt, tak, solceller, fotogrammetri och volymberäkning.',
   path: '/kunskapsbank',
 })
 

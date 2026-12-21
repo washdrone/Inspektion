@@ -4,6 +4,7 @@ export const whatIsPhotogrammetry: Article = {
   slug: 'what-is-photogrammetry',
   title: 'What is photogrammetry? How 3D models are created from aerial images',
   metaTitle: 'What is photogrammetry? A simple explanation',
+  metaDescription: 'What is photogrammetry? Learn how overlapping drone photos become measurable 3D models, point clouds and orthophotos.',
   description:
     'Photogrammetry is the technique of creating measurable 3D models from overlapping photographs. How the drone-based process works — from flight planning and GSD to point clouds, orthophotos and 3D models.',
   category: 'Surveying & 3D',

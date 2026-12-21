@@ -4,6 +4,7 @@ export const saGarEnTakinspektionTill: Article = {
   slug: 'sa-gar-en-takinspektion-till',
   title: 'Så går en takinspektion med drönare till — steg för steg',
   metaTitle: 'Så går en takinspektion med drönare till',
+  metaDescription: 'Så går en takinspektion med drönare till i fyra steg. Följ arbetet från planering och flygning till analys och rapport.',
   description:
     'En takinspektion med drönare genomförs i fyra steg: planering, flygning, analys och rapport. Guide till vad som händer i varje steg, vad som dokumenteras och vad rapporten innehåller.',
   category: 'Tak & fastighet',

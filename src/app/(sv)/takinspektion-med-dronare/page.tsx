@@ -15,7 +15,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Guide: så fungerar takinspektion med drönare',
   description:
-    'Allt om takinspektion med drönare: hur det fungerar, vad som kan upptäckas, fördelar jämfört med traditionella metoder och när metoden passar bäst. EASA-certifierade piloter i hela Sverige.',
+    'Så fungerar takinspektion med drönare. Se vilka skador som syns från luften och när en traditionell besiktning passar bättre.',
   path: '/takinspektion-med-dronare',
 })
 

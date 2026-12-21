@@ -213,6 +213,12 @@ export default function MunicipalitiesPage() {
         items={faqItems}
       />
 
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/drones-in-municipal-property-management" className="link-inline">
+          Using drones in municipal property management
+        </Link>
+      </p>
+
       <CtaBand
         headline="Need to inspect municipal properties?"
         description="Contact us for a free quote. We help you map maintenance needs across your entire portfolio."

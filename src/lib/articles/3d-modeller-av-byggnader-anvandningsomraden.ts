@@ -4,6 +4,7 @@ export const tredimensionellaModeller: Article = {
   slug: '3d-modeller-av-byggnader-anvandningsomraden',
   title: '3D-modeller av byggnader — användningsområden i praktiken',
   metaTitle: '3D-modeller av byggnader — användningsområden',
+  metaDescription: 'Så används 3D-modeller av byggnader vid skadeinventering, projektering och förvaltning. Se vad som krävs för en mätbar modell.',
   description:
     'En fotorealistisk 3D-modell av en byggnad kan användas för skadeinventering, projektering, förvaltning och kommunikation. Konkreta användningsområden och vad som krävs för en bra modell.',
   category: 'Mätning & 3D',

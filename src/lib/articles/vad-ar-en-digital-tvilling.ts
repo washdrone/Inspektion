@@ -4,6 +4,7 @@ export const vadArEnDigitalTvilling: Article = {
   slug: 'vad-ar-en-digital-tvilling',
   title: 'Vad är en digital tvilling? Definition, användning och krav',
   metaTitle: 'Vad är en digital tvilling?',
+  metaDescription: 'Vad är en digital tvilling? Se hur återkommande drönarmätningar håller en 3D-modell aktuell och gör förändringar mätbara över tid.',
   description:
     'En digital tvilling är en måttriktig digital kopia av ett objekt som hålls uppdaterad över tid. Så skiljer den sig från en engångs-3D-modell, hur ofta den behöver uppdateras och vad som krävs för att hålla den aktuell.',
   category: 'Mätning & 3D',

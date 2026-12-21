@@ -4,6 +4,7 @@ export const vadArFotogrammetri: Article = {
   slug: 'vad-ar-fotogrammetri',
   title: 'Vad är fotogrammetri? Så skapas 3D-modeller av flygbilder',
   metaTitle: 'Vad är fotogrammetri? Enkel förklaring',
+  metaDescription: 'Vad är fotogrammetri? Så blir överlappande drönarbilder mätbara 3D-modeller, punktmoln och ortofoton för kartläggning och projektering.',
   description:
     'Fotogrammetri är tekniken att skapa mätbara 3D-modeller ur överlappande fotografier. Så fungerar processen med drönare — från flygplanering och GSD till punktmoln, ortofoto och 3D-modell.',
   category: 'Mätning & 3D',

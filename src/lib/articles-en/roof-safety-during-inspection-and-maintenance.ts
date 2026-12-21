@@ -4,6 +4,7 @@ export const roofSafetyDuringInspection: Article = {
   slug: 'roof-safety-during-inspection-and-maintenance',
   title: 'Roof safety during inspection and maintenance — rules and alternatives',
   metaTitle: 'Roof safety during inspection and maintenance',
+  metaDescription: 'Roof safety during inspection and maintenance. Learn how drone surveys can reduce exposure to falls and when roof access is still needed.',
   description:
     'Roof work is subject to occupational safety rules requiring fall protection, and the property owner is responsible for roof safety equipment. How drone inspection reduces the need to walk on the roof.',
   category: 'Rules & safety',

@@ -4,6 +4,7 @@ export const vadArDronarinspektion: Article = {
   slug: 'vad-ar-dronarinspektion',
   title: 'Vad är drönarinspektion? En komplett guide',
   metaTitle: 'Vad är drönarinspektion? Komplett guide',
+  metaDescription: 'Vad är drönarinspektion? Läs hur kameror dokumenterar skicket på byggnader, vad bilderna visar och när en närmare kontroll behövs.',
   description:
     'Drönarinspektion innebär att en drönare med kamera dokumenterar skicket på tak, fasader, solceller eller anläggningar. Lär dig hur metoden fungerar, när den passar och vad du får ut.',
   category: 'Grunder & metoder',

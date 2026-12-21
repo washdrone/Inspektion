@@ -4,6 +4,7 @@ export const stormskadorPaTak: Article = {
   slug: 'stormskador-pa-tak-dokumentation',
   title: 'Stormskador på tak — så dokumenterar du snabbt och säkert',
   metaTitle: 'Stormskador på tak — dokumentation med drönare',
+  metaDescription: 'Så dokumenterar du stormskador på tak inför en skadeanmälan. Se vilka översiktsbilder och närbilder som hjälper vid bedömningen.',
   description:
     'Efter en storm behöver takskador dokumenteras snabbt — för försäkringen och för att stoppa följdskador. Så används drönare för säker skadebedömning utan att någon behöver gå upp på taket.',
   category: 'Tak & fastighet',

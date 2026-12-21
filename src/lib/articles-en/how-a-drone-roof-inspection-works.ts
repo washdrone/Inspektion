@@ -4,6 +4,7 @@ export const howADroneRoofInspectionWorks: Article = {
   slug: 'how-a-drone-roof-inspection-works',
   title: 'How a drone roof inspection works — step by step',
   metaTitle: 'How a drone roof inspection works',
+  metaDescription: 'How a drone roof inspection works in four steps, from planning and flight to image analysis and the final report.',
   description:
     'A drone roof inspection is carried out in four steps: planning, flight, analysis and report. Guide to what happens in each step, what is documented and what the report contains.',
   category: 'Roofs & property',

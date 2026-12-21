@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchemaEn } from '@/lib/schema-en'
@@ -15,7 +16,7 @@ import { RelatedServices } from '@/components/RelatedServices'
 export const metadata: Metadata = createMetadata({
   title: 'Roof Inspection with Drone — Thermal Camera',
   description:
-    'Professional drone roof inspection with thermal camera. Identify moisture, cold bridges and damage without stepping on the roof. EASA-certified pilots. Get a quote.',
+    'Drone roof inspection with thermal imaging. Locate possible moisture and thermal bridges and get a report to help plan maintenance.',
   path: '/en/services/roof-inspection',
   locale: 'en',
   alternateLocalePath: '/tjanster/takinspektion',
@@ -234,6 +235,12 @@ export default function RoofInspectionPage() {
         headline="Frequently asked questions about roof inspection"
         items={faqItems}
       />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/roof-safety-during-inspection-and-maintenance" className="link-inline">
+          Roof safety during inspection and maintenance
+        </Link>
+      </p>
 
       <CtaBand
         headline="Need a roof inspection?"

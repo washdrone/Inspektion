@@ -4,6 +4,7 @@ export const hittaFuktskador: Article = {
   slug: 'hitta-fuktskador-med-termisk-inspektion',
   title: 'Hitta fuktskador med termisk inspektion — så går det till',
   metaTitle: 'Hitta fuktskador med termisk inspektion',
+  metaDescription: 'Så kan termisk inspektion visa tecken på fukt i tak och fasader. Lär dig tolka temperaturavvikelser och se när en fuktmätning behövs.',
   description:
     'Termisk inspektion kan avslöja fukt i tak och fasader genom temperaturmönster — utan att öppna konstruktionen. Så fungerar metoden, när den är tillförlitlig och hur fynd verifieras.',
   category: 'Termografi & fukt',

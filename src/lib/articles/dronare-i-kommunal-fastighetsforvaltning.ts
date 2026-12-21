@@ -4,6 +4,7 @@ export const dronareIKommunalForvaltning: Article = {
   slug: 'dronare-i-kommunal-fastighetsforvaltning',
   title: 'Drönare i kommunal fastighetsförvaltning — användningsområden och nytta',
   metaTitle: 'Drönare i kommunal fastighetsförvaltning',
+  metaDescription: 'Så kan kommuner använda drönare i fastighetsförvaltningen för att inspektera tak och fasader och prioritera underhåll i ett stort bestånd.',
   description:
     'Kommuner förvaltar stora och blandade fastighetsbestånd med begränsad budget. Så används drönarinspektion för skolor, idrottshallar och verksamhetslokaler — och vad upphandlande enhet bör kräva.',
   category: 'Grunder & metoder',

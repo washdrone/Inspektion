@@ -15,7 +15,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 export const metadata: Metadata = createMetadata({
   title: 'Guide till fasadinspektion med drönare',
   description:
-    'Hur fungerar fasadinspektion med drönare? Vilka skador kan upptäckas, hur ersätter drönaren ställning och när passar metoden bäst? En komplett guide för fastighetsägare.',
+    'Hur fungerar fasadinspektion med drönare? Läs om vilka skador som syns på bild, när metoden passar och när det behövs en ställning.',
   path: '/fasadinspektion',
 })
 

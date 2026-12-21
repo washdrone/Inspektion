@@ -4,6 +4,7 @@ export const taksakerhetVidInspektion: Article = {
   slug: 'taksakerhet-vid-inspektion-och-underhall',
   title: 'Taksäkerhet vid inspektion och underhåll — regler och alternativ',
   metaTitle: 'Taksäkerhet vid inspektion och underhåll',
+  metaDescription: 'Taksäkerhet vid inspektion och underhåll. Läs om fallrisker och när en drönare kan minska behovet av att gå upp på taket.',
   description:
     'Takarbete omfattas av arbetsmiljöregler med krav på fallskydd, och fastighetsägaren ansvarar för taksäkerhetsanordningar. Så minskar drönarinspektion behovet av att beträda taket.',
   category: 'Regler & säkerhet',

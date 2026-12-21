@@ -13,7 +13,7 @@ import Link from 'next/link'
 export const metadata: Metadata = createMetadata({
   title: 'Drone Inspection for Construction',
   description:
-    'Construction site documentation and inspection with drones. Aerial images, thermal camera and ongoing documentation of construction projects. EASA-certified pilots.',
+    'Track construction progress with drone inspections. Compare aerial images and thermal surveys from successive flights over your building site.',
   path: '/en/industries/construction',
   locale: 'en',
   alternateLocalePath: '/branscher/bygg',
@@ -212,6 +212,12 @@ export default function ConstructionPage() {
         headline="Frequently asked questions from the construction industry"
         items={faqItems}
       />
+
+      <p className="container-content py-5 text-center">
+        <Link href="/en/knowledge-base/construction-documentation-with-drones" className="link-inline">
+          Documenting construction progress with drones
+        </Link>
+      </p>
 
       <CtaBand
         headline="Strengthen your construction project documentation"

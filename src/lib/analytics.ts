@@ -16,7 +16,7 @@ interface EventParams {
 export function trackEvent(event: EventName, params?: EventParams) {
   if (typeof window !== 'undefined' && 'gtag' in window) {
     try {
-      if (localStorage.getItem('cookie_consent') === 'accepted') (window as any).gtag('event', event, params)
+      if (localStorage.getItem('cookie_consent_sd2') === 'accepted') (window as any).gtag('event', event, params)
     } catch { /* Analytics must never interrupt a form. */ }
   }
 }

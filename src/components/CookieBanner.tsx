@@ -1,8 +1,10 @@
 'use client'
 
+import { clarityConsent } from '@/lib/clarity'
 import { useState, useEffect } from 'react'
 
 function updateConsent(granted: boolean) {
+  clarityConsent(granted)
   if (typeof window !== 'undefined' && 'gtag' in window) {
     const value = granted ? 'granted' : 'denied'
     ;(window as any).gtag('consent', 'update', {
@@ -19,7 +21,7 @@ export function CookieBanner() {
 
   useEffect(() => {
     let consent: string | null = null
-    try { consent = localStorage.getItem('cookie_consent') } catch { /* session only */ }
+    try { consent = localStorage.getItem('cookie_consent_sd2') || (localStorage.getItem('cookie_consent') === 'declined' ? 'declined' : null) } catch { /* session only */ }
     if (!consent) {
       setVisible(true)
     } else if (consent === 'accepted') {
@@ -28,13 +30,13 @@ export function CookieBanner() {
   }, [])
 
   function accept() {
-    try { localStorage.setItem('cookie_consent', 'accepted') } catch { /* session only */ }
+    try { localStorage.setItem('cookie_consent_sd2', 'accepted') } catch { /* session only */ }
     updateConsent(true)
     setVisible(false)
   }
 
   function decline() {
-    try { localStorage.setItem('cookie_consent', 'declined') } catch { /* session only */ }
+    try { localStorage.setItem('cookie_consent_sd2', 'declined') } catch { /* session only */ }
     updateConsent(false)
     setVisible(false)
   }
@@ -47,7 +49,7 @@ export function CookieBanner() {
       role="dialog"
       aria-label="Cookiemedgivande"
     >
-      <p className="text-body-sm text-dark-600">Vill du tillåta cookies från Google Analytics för att mäta besök och förfrågningar? Annonsfunktioner förblir avstängda. Du kan ändra ditt val längst ned på sidan.</p>
+      <p className="text-body-sm text-dark-600">Får vi använda cookies från Google Analytics och Microsoft Clarity för att mäta besök och förfrågningar samt analysera klick och sessionsinspelningar? Formulärfält maskeras i Clarity. Annonsering är avstängd. Du kan ändra ditt val under Cookieinställningar.</p>
       <div className="mt-4 flex gap-3">
         <button onClick={accept} className="btn-primary text-sm">
           Acceptera

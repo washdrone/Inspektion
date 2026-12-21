@@ -71,7 +71,7 @@ export function ContactFormEn({ headline, subtitle, serviceContext }: ContactFor
     <div className="rounded-2xl border border-dark-100 bg-white p-6 shadow-card md:p-8">
       {headline && <h2 className="text-xl font-bold text-dark-900 sm:text-2xl">{headline}</h2>}
       {subtitle && <p className="mt-2 text-sm text-dark-500">{subtitle}</p>}
-      <form onSubmit={handleSubmit} className="mt-6 space-y-5" aria-busy={formState === 'submitting'}>
+      <form data-clarity-mask="true" onSubmit={handleSubmit} className="mt-6 space-y-5" aria-busy={formState === 'submitting'}>
         <div className="hidden" aria-hidden="true">
           <label htmlFor="website">Website</label>
           <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" />

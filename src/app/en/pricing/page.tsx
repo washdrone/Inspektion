@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import Link from 'next/link'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { FromPrices } from '@/components/FromPrices'
 import { FaqAccordion } from '@/components/FaqAccordion'
 import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
@@ -59,11 +60,13 @@ export default function PricingPage() {
             How drone inspection is priced
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-dark-500">
-            We do not publish fixed prices — every assignment is unique. Instead, we explain what
-            affects the price so you know what to expect. All quotes are free of charge.
+            Here are our starting prices and what affects the final price. All quotes are free of
+            charge.
           </p>
         </div>
       </section>
+
+      <FromPrices locale="en" />
 
       <section className="section-padding section-muted">
         <div className="container-content max-w-4xl">

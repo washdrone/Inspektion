@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import Link from 'next/link'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { FromPrices } from '@/components/FromPrices'
 import { FaqAccordion } from '@/components/FaqAccordion'
 import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
@@ -9,7 +10,7 @@ import { faqSchema } from '@/lib/schema'
 export const metadata: Metadata = createMetadata({
   title: 'Pris för drönarinspektion och inmätning – offertguide',
   description:
-    'Vad kostar drönarinspektion? Priset beror på objektets yta, antal våningsplan, inspektionstyp och leverabler. Se vår prismodell och begär kostnadsfri offert.',
+    'Vad kostar drönarinspektion? Se våra från-priser och vad som påverkar priset, som yta, metod och leverans. Begär kostnadsfri offert.',
   path: '/priser',
 })
 
@@ -57,11 +58,13 @@ export default function PriserPage() {
             Pris för inspektion och inmätning
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-dark-500">
-            Vi publicerar inga fasta priser — varje uppdrag är unikt. Istället förklarar vi vad som
-            påverkar priset så ni vet vad ni kan förvänta er. Alla prisförslag är kostnadsfria.
+            Här ser ni våra från-priser och vad som påverkar slutpriset. Alla prisförslag är
+            kostnadsfria.
           </p>
         </div>
       </section>
+
+      <FromPrices />
 
       <section className="section-padding section-muted">
         <div className="container-content max-w-4xl">

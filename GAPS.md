@@ -10,11 +10,11 @@ allteftersom ägaren levererar underlag eller fattar beslut.
 | Tidslöften (48h rapport, 1–4h, svar inom 24h) | Borttagna från hela sajten — leveranstid anges i offerten. |
 | Live-visning i realtid | Erbjuds ej — alla sektioner och FAQ-svar borttagna. |
 | Kundcitat (anonymiserade) | Bekräftade av ägaren — behålls. |
-| Utrustning | Bekräftad: DJI Matrice 4T (termisk/visuell inspektion) och DJI Matrice 4E (kartläggning). Publicerad på Om oss. |
+| Utrustning | Bekräftad: DJI Matrice 400, Matrice 4T, Matrice 4E, Zenmuse H30T och Zenmuse L2 (H30T och L2 ägs, bekräftat 2026-12-22). |
 | Specifika tillstånd hos Transportstyrelsen | Ska inte visas — sajten anger endast att flygning sker enligt EASA:s och Transportstyrelsens regelverk. |
 | Namngiven ansvarig/pilot | Ska inte läggas till. |
 | Engelsk kunskapsbank | Levererad: /en/knowledge-base med samtliga 25 artiklar översatta, hreflang komplett. |
-| Priser | Beslutat: publiceras inte — prisspannet varierar för mycket mellan uppdragstyper (villauppdrag till stora industriprojekt). Sajten behåller offertmodellen; prissidorna förklarar prispåverkande faktorer utan siffror. |
+| Priser | Ändrat 2026-12-22: sajten visar från-priser exkl. moms. Slutpriset beror på uppdraget och leveransens innehåll. Beloppen ligger i src/components/FromPrices.tsx. |
 
 ## Väntar på underlag från ägaren
 

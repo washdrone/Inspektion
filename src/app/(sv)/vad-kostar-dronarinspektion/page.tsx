@@ -20,7 +20,7 @@ const faqItems = [
   {
     question: 'Vad kostar takinspektion med drönare?',
     answer:
-      'Priset för en takinspektion med drönare beror på takets storlek, komplexitet och vilken typ av inspektion som behövs (visuell, termisk eller kombinerad). Kontakta oss för en kostnadsfri offert anpassad efter ert objekt.',
+      'En takinspektion med drönare kostar från 11 000 kr exklusive moms. Slutpriset beror på takets storlek, vilken typ av inspektion som behövs (visuell, termisk eller kombinerad) och vad leveransen ska innehålla.',
   },
   {
     question: 'Är drönarinspektion billigare än traditionell inspektion med ställning?',
@@ -94,22 +94,21 @@ export default function VadKostarDronarinspektionPage() {
           </h2>
           <div className="mt-6 space-y-4 text-dark-600">
             <p>
-              Det finns inget fast pris för en drönarinspektion, eftersom varje uppdrag är unikt.
-              Kostnaden beror på flera faktorer, bland annat objektets storlek, vilken typ av
-              inspektion som behövs och var objektet är beläget.
+              En takinspektion med drönare kostar från 11&nbsp;000 kr och en fasadinspektion från
+              14&nbsp;000 kr, exklusive moms. Slutpriset beror på uppdraget och vad leveransen ska
+              innehålla.
             </p>
             <p>
-              Istället för att publicera priser som sällan stämmer med verkligheten erbjuder vi
-              alltid en <strong>kostnadsfri offert</strong> baserad på just ert objekt och era
-              behov. På så sätt får ni ett korrekt prisförslag utan överraskningar.
+              Ni får alltid en <strong>kostnadsfri offert</strong> för just ert objekt innan något
+              bokas.
             </p>
             <p>
-              Vill ni förstå vår prismodell i mer detalj?{' '}
+              Vill ni se fler priser?{' '}
               <Link
                 href="/priser"
                 className="link-inline"
               >
-                Läs mer om vår prismodell och avtalsformer
+                Se alla från-priser och avtalsformer
               </Link>
               .
             </p>

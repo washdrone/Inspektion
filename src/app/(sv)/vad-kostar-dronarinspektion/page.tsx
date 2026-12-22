@@ -20,7 +20,7 @@ const faqItems = [
   {
     question: 'Vad kostar takinspektion med drönare?',
     answer:
-      'En takinspektion med drönare kostar från 11 000 kr exklusive moms. Slutpriset beror på takets storlek, vilken typ av inspektion som behövs (visuell, termisk eller kombinerad) och vad leveransen ska innehålla.',
+      'Inspektion av ett tak på ca 1 000 m² kostar från 11 000 kr exklusive moms. Slutpriset beror på takets storlek, vilken typ av inspektion som behövs (visuell, termisk eller kombinerad) och vad leveransen ska innehålla.',
   },
   {
     question: 'Är drönarinspektion billigare än traditionell inspektion med ställning?',
@@ -94,9 +94,9 @@ export default function VadKostarDronarinspektionPage() {
           </h2>
           <div className="mt-6 space-y-4 text-dark-600">
             <p>
-              En takinspektion med drönare kostar från 11&nbsp;000 kr och en fasadinspektion från
-              14&nbsp;000 kr, exklusive moms. Slutpriset beror på uppdraget och vad leveransen ska
-              innehålla.
+              Inspektion av ett tak på ca 1&nbsp;000&nbsp;m² kostar från 11&nbsp;000 kr och av en
+              fasad på ca 3&nbsp;000&nbsp;m² från 14&nbsp;000 kr, exklusive moms. Slutpriset beror på
+              uppdraget och vad leveransen ska innehålla.
             </p>
             <p>
               Ni får alltid en <strong>kostnadsfri offert</strong> för just ert objekt innan något

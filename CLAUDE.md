@@ -22,7 +22,7 @@ Om en faktauppgift inte kan verifieras:
 
 Följande är verifierat och kan användas fritt:
 
-- **Företagsnamn**: SurveyDrone (drivs via annat bolag — använd bara "SurveyDrone")
+- **Företagsnamn**: SurveyDrone (drivs via annat bolag — använd bara "SurveyDrone"). Lägg inte till bolagsnamn eller org.nr förrän ägaren säger till (2026-12-22). Integritetspolicyn är publicerad med SurveyDrone som ansvarig, texten ändras i `src/lib/privacy.ts`
 - **Domän**: surveydrone.se (bekräftad av ägaren)
 - **E-post**: info@surveydrone.se
 - **Telefonnummer**: Inget — ska inte visas på sajten

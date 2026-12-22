@@ -38,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/ordlista', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/om-oss', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/kontakt', priority: 0.9, changeFrequency: 'monthly' as const },
+    { path: '/integritetspolicy', priority: 0.3, changeFrequency: 'yearly' as const },
     // Kunskapsbank
     { path: '/kunskapsbank', priority: 0.8, changeFrequency: 'weekly' as const },
     ...ARTICLES.map((article) => ({
@@ -86,6 +87,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/en/glossary', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/en/about', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/en/contact', priority: 0.9, changeFrequency: 'monthly' as const },
+    { path: '/en/privacy-policy', priority: 0.3, changeFrequency: 'yearly' as const },
     // Knowledge base
     { path: '/en/knowledge-base', priority: 0.8, changeFrequency: 'weekly' as const },
     ...ARTICLES_EN.map((article) => ({

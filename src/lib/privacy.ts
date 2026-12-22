@@ -1,11 +1,10 @@
 /**
- * Personuppgiftsansvarig: juridiskt namn, org.nr och postadress.
- * Ägaren har bett om att avvakta med bolagsuppgifterna (2026-12-22).
- * Så länge fältet är tomt visas policyn och länkarna till den bara i
- * förhandsvisning och lokalt, aldrig på den publika sajten.
+ * Personuppgiftsansvarig så som det visas i policyn.
+ * Ägaren 2026-12-22: publicera nu med "SurveyDrone", lägg inte till bolagsnamn
+ * eller org.nr förrän ägaren säger till. Byt då texten här, den visas på båda språken.
  */
-export const CONTROLLER = ''
+export const CONTROLLER: string = 'SurveyDrone'
 
-export const PRIVACY_VISIBLE = CONTROLLER !== '' || process.env.SITE_ENV !== 'production'
+export const PRIVACY_VISIBLE = CONTROLLER !== ''
 
 export const PRIVACY_PATH = { sv: '/integritetspolicy', en: '/en/privacy-policy' } as const

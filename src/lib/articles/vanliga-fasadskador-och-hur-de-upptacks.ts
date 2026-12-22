@@ -9,10 +9,23 @@ export const vanligaFasadskador: Article = {
     'Sprickor, putssläpp, frostsprängning, armeringskorrosion och fogskador — guide till de vanligaste fasadskadorna per material, varför de uppstår och hur de upptäcks innan de blir dyra.',
   category: 'Tak & fastighet',
   datePublished: '2026-08-02',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   intro:
     'När putsen släpper eller en spricka växer behöver styrelsen veta var skadan sitter och hur den har förändrats. En daterad bildserie ger ett underlag inför nästa kontroll eller renovering.',
   sections: [
+    {
+      heading: "Hur vet man om fasaden är dålig?",
+      blocks: [
+        { type: 'p', text: "Titta efter sprickor, puts som buktar eller har fallit, mörka fuktfläckar, vita saltutfällningar, rost och fogar som smular. En skada är mer bråttom om den växer, om den släpper in vatten eller om något kan falla ned." },
+      ],
+    },
+    {
+      heading: "Hur åtgärdar man sprickor i fasaden?",
+      blocks: [
+        { type: 'p', text: "Ta reda på orsaken först. En fin krympspricka i putsen kan ofta lagas på ytan. Beror sprickan på sättningar, fukt eller rostande armering kommer den tillbaka om inte orsaken åtgärdas." },
+        { type: 'p', text: "Följ sprickan en tid om ni är osäkra: fotografera, notera datum och mät bredden. Låt en sakkunnig bedöma sprickor som växer, går genom väggen eller sitter vid balkonger och bärande delar." },
+      ],
+    },
     {
       heading: 'Hur dokumenterar man sprickor i en fasad?',
       blocks: [{ type: 'p', text: 'Börja med en översiktsbild och markera var sprickan sitter, till exempel ovanför tredje fönstret på våning fyra. Ge skadan ett nummer och använd samma nummer på detaljbilden. Anteckna datum och fotografera från samma vinkel vid nästa kontroll. En drönare kan ge bilder av högt belägna partier. För att avgöra orsaken eller mäta små förändringar i sprickbredd kan det behövas en undersökning på plats.' }],

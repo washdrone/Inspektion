@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -18,6 +21,32 @@ export const metadata: Metadata = createMetadata({
     'Drönarinmätning med RTK/GNSS och markstödpunkter i SWEREF 99. Begär offert på punktmoln, DWG och 3D-underlag i hela Sverige.',
   path: '/tjanster/dronarinmatning',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Inmätning med drönare för mark och bygg",
+    blocks: [
+      { type: 'p', text: "Ni får hela ytan i samma koordinatsystem som projektet, i stället för enstaka punkter. Det passar när ni ska projektera, följa upp schakt och fyllning eller dokumentera läget före och efter ett arbete." },
+      { type: 'list', items: [
+        "**Före:** befintlig mark som underlag för projektering och mängder.",
+        "**Under:** hur mycket som är schaktat eller fyllt sedan förra mätningen.",
+        "**Efter:** färdig yta som underlag för relationshandlingar.",
+      ] },
+    ],
+  },
+  {
+    heading: "När räcker inte drönaren?",
+    blocks: [
+      { type: 'p', text: "Kameran ser bara det som syns från luften. Skarpa kanter, brunnar, ledningar i öppna schakt och detaljer med höga krav behöver ofta mätas in med GNSS eller totalstation. Är marken bevuxen är [LiDAR](/tjanster/lidar-skanning) ett bättre val." },
+    ],
+  },
+  {
+    heading: "Vad kostar en inmätning med drönare?",
+    blocks: [
+      { type: 'p', text: `Priset beror på yta, noggrannhetskrav, plats och leverans. Som jämförelse kostar LiDAR-skanning av ett område på cirka 5 hektar från ${PRICE_SV.lidar} exklusive moms. Skicka en karta över området och era krav på format, så får ni ett pris i offerten.` },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -109,6 +138,8 @@ export default function DronarinmatningPage() {
           'Hela Sverige',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför drönarinmätning?"

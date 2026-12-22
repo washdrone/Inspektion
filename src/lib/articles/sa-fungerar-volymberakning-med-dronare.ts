@@ -9,10 +9,17 @@ export const saFungerarVolymberakning: Article = {
     'Volymberäkning med drönare mäter upplag, täkter och schakter genom att en 3D-ytmodell skapas ur flygbilder och jämförs mot ett referensplan. Så går mätningen till och det här påverkar noggrannheten.',
   category: 'Mätning & 3D',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Volymberäkning med drönare innebär att materialupplag, täkter eller schakter fotograferas från luften, att en detaljerad 3D-ytmodell skapas ur bilderna med fotogrammetri, och att volymen sedan beräknas genom att ytmodellen jämförs mot ett referensplan eller en tidigare mätning. Metoden är snabb, beröringsfri och dokumenterad — och personalen behöver aldrig beträda upplagen.',
   sections: [
+    {
+      heading: "Hur räknar man om kubikmeter till ton?",
+      blocks: [
+        { type: 'p', text: "Multiplicera volymen med materialets skrymdensitet, alltså hur mycket en kubikmeter löst material väger. En hög på 500 m³ med densiteten 1,6 ton per m³ väger 800 ton." },
+        { type: 'p', text: "Densiteten beror på material, fraktion, fukt och hur hårt högen är packad. Väg ett lass med känd volym eller använd ett provvärde från er egen anläggning. Ett fel på tio procent i densiteten ger tio procents fel i vikten, hur noggrann mätningen än är." },
+      ],
+    },
     {
       heading: 'Mätningen steg för steg',
       blocks: [

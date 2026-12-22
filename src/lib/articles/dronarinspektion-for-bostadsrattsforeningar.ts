@@ -9,10 +9,17 @@ export const dronarinspektionForBrf: Article = {
     'Guide för BRF-styrelser: så använder föreningen drönarinspektion för tak och fasader, hur resultatet stärker underhållsplanen och vad styrelsen bör tänka på vid beställning.',
   category: 'Tak & fastighet',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'För en bostadsrättsförening är tak och fasader bland de största och dyraste underhållsposterna. Drönarinspektion ger styrelsen ett dokumenterat, objektivt underlag över byggnadernas skick — utan ställningskostnader och utan att störa de boende. Underlaget stärker underhållsplanen, förbättrar upphandlingar och gör det lättare att motivera beslut för medlemmarna.',
   sections: [
+    {
+      heading: "Vad behöver styrelsen veta om taket inför underhållsplanen?",
+      blocks: [
+        { type: 'p', text: "Tre saker: vilket skick taket har, vad som är akut och vad som kan vänta. Med det underlaget kan ni lägga rätt år och rätt summa i planen, och ni slipper byta ett tak som håller längre." },
+        { type: 'p', text: "En [takinspektion](/tjanster/takinspektion) med drönare visar synliga skador på hela taket. Ska ett utfört takarbete godkännas behöver ni i stället en besiktningsman." },
+      ],
+    },
     {
       heading: 'Varför är detta relevant för just BRF:er?',
       blocks: [
@@ -79,6 +86,10 @@ export const dronarinspektionForBrf: Article = {
   ],
   faq: [
     {
+      question: "Måste man byta tak efter 50 år?",
+      answer: "Nej. Det är skicket som avgör, inte åldern. Material, läge och underhåll gör att två lika gamla tak kan ha helt olika behov. Dokumentera skicket och låt det styra när bytet planeras in.",
+    },
+    {
       question: 'Behöver de boende informeras innan flygningen?',
       answer:
         'Det är god sed och rekommenderas. Ett enkelt anslag i trapphuset om datum och syfte brukar räcka. Flygningen riktas mot byggnadens ytor, inte mot fönster eller uteplatser, och genomförs enligt GDPR.',
@@ -86,7 +97,7 @@ export const dronarinspektionForBrf: Article = {
     {
       question: 'Vad kostar en drönarinspektion för en BRF?',
       answer:
-        'Kostnaden beror på antal byggnader, storlek och vad som ska ingå (tak, fasader, termografi). Se prisguiden för vad som påverkar priset, eller begär en offert med fast pris för er fastighet.',
+        'Kostnaden beror på antal byggnader, storlek och vad som ska ingå (tak, fasader, termografi). Ett tak på cirka 1 000 m² kostar från 11 000 kr exklusive moms. Se prissidan för fler exempel.',
     },
     {
       question: 'Kan rapporten användas direkt i underhållsplanen?',

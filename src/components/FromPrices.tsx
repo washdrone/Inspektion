@@ -1,4 +1,4 @@
-/** Från-priser exkl. moms. Underlag: skickade och utförda offerter 2026. Ändra beloppen bara här. */
+/** Från-priser exkl. moms. Underlag: skickade och utförda offerter 2026. Ändra beloppen här. Sök även efter beloppen i metadata och i kunskapsbanken, där de står som text. */
 const PRICES = [
   { sv: 'Takinspektion', en: 'Roof inspection', sizes: [{ sv: 'Tak på ca 1 000 m²', en: 'Roof of about 1,000 m²', from: 11000 }, { sv: 'Tak på ca 10 000 m²', en: 'Roof of about 10,000 m²', from: 45000 }] },
   { sv: 'Fasadinspektion', en: 'Facade inspection', sizes: [{ sv: 'Fasad på ca 3 000 m²', en: 'Facade of about 3,000 m²', from: 14000 }, { sv: 'Fasad på ca 7 000 m²', en: 'Facade of about 7,000 m²', from: 30000 }] },
@@ -6,6 +6,19 @@ const PRICES = [
   { sv: 'Inspektion av rotorblad', en: 'Rotor blade inspection', sizes: [{ sv: 'Två vindkraftverk', en: 'Two wind turbines', from: 13000 }] },
   { sv: 'LiDAR-skanning', en: 'LiDAR scanning', sizes: [{ sv: 'Område på ca 5 hektar', en: 'Area of about 5 hectares', from: 47000 }] },
 ] as const
+
+const sek = (n: number) => String(n).replace(/(\d)(?=(\d{3})+$)/g, '$1\u00a0')
+const [tak, fasad, sol, vind, lidar] = PRICES
+/** Färdiga belopp för löpande text, t.ex. "11 000 kr". */
+export const PRICE_SV = {
+  takLiten: sek(tak.sizes[0].from) + '\u00a0kr',
+  takStor: sek(tak.sizes[1].from) + '\u00a0kr',
+  fasadLiten: sek(fasad.sizes[0].from) + '\u00a0kr',
+  fasadStor: sek(fasad.sizes[1].from) + '\u00a0kr',
+  sol: sek(sol.sizes[0].from) + '\u00a0kr',
+  vind: sek(vind.sizes[0].from) + '\u00a0kr',
+  lidar: sek(lidar.sizes[0].from) + '\u00a0kr',
+}
 
 const TEXT = {
   sv: { heading: 'Från-priser', price: (n: string) => `från ${n} kr`, note: 'Alla priser är exklusive moms. Slutpriset beror på uppdraget och vad leveransen ska innehålla, till exempel storlek, plats, metod och typ av rapport. Ni får alltid ett pris i offerten innan något bokas.' },

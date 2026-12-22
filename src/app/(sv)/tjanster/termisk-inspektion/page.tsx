@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,11 +16,68 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Termisk inspektion med drönare — IR och infraröd',
+  title: 'Termisk inspektion och termografering med drönare',
   description:
-    'Varför är vissa rum kallare? Se hur termografi kan visa avvikelser i fasad och tak och vilket underlag som behövs för en offert.',
+    'Termografering av tak, fasad och solceller med drönare. Se pris, bästa årstid och vad värmebilderna kan visa för en BRF. Certifierad termograför.',
   path: '/tjanster/termisk-inspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad kostar termografering?",
+    blocks: [
+      { type: 'p', text: `Termografering av solceller kostar från ${PRICE_SV.sol} exklusive moms för en anläggning på cirka 500 kWp. För byggnader sätts priset efter hur stora tak- och fasadytor som ska fotograferas och vad rapporten ska svara på. Skicka adressen så får ni ett pris i offerten.` },
+    ],
+  },
+  {
+    heading: "Termografering för bostadsrättsföreningar",
+    blocks: [
+      { type: 'p', text: "Klagar boende på kalla rum eller drag? Värmebilder av fasad och tak kan visa var värmen läcker ut. Föreningen kan sedan undersöka de ställena närmare innan den bestämmer sig för nya fönster eller mer isolering." },
+      { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Kontroll av elcentraler och elskåp är en annan sorts termografering och ingår inte." },
+    ],
+  },
+  {
+    heading: "När på året ska man termografera ett hus?",
+    blocks: [
+      { type: 'p', text: "Under den kalla årstiden, när huset är uppvärmt och det är tydligt kallare ute än inne. Mulet väder eller mörker är bäst, eftersom solen annars värmer fasaden och stör bilden. Solceller är tvärtom: de termograferas i solsken när anläggningen producerar." },
+    ],
+  },
+  {
+    heading: "Vem tolkar bilderna?",
+    blocks: [
+      { type: 'p', text: "Vi har en certifierad termograför. Kameran lagrar ett temperaturvärde i varje bildpunkt, så att avvikelser kan mätas och jämföras i efterhand. Yta, reflexer och väder påverkar mätningen och vägs in i bedömningen." },
+    ],
+  },
+]
+
+const details: ArticleSection[] = [
+  {
+    heading: "Vad kan termisk inspektion upptäcka?",
+    blocks: [
+      { type: 'list', items: [
+        "**Fukt:** våta partier i tak och fasad kan avvika i temperatur mot torra.",
+        "**Köldbryggor:** ställen där värmen leds ut genom konstruktionen.",
+        "**Isoleringsbrister:** saknad, hoptryckt eller fuktig isolering.",
+        "**Hotspots i solceller:** celler eller kontakter som blir för varma.",
+        "**Överhettade komponenter:** kopplingar och transformatorer som syns från luften.",
+        "**Läckande fjärrvärme:** varma stråk i marken ovanför ledningen.",
+      ] },
+      { type: 'p', text: "En värmebild visar temperaturen på ytan, inte orsaken. Fynden behöver ibland bekräftas med mätning eller provtagning på plats." },
+    ],
+  },
+  {
+    heading: "När är det värt att göra?",
+    blocks: [
+      { type: 'list', items: [
+        "Energikostnaden är hög utan känd orsak.",
+        "Ni misstänker fukt i tak eller fasad.",
+        "Ni ska renovera och vill veta var insatsen gör nytta.",
+        "Ni vill kontrollera resultatet efter en renovering.",
+        "Ni behöver underlag i ett försäkringsärende.",
+      ] },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -107,6 +167,8 @@ export default function TermiskInspektionPage() {
           'Fullradiometrisk IR-kamera',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Fördelar med termisk inspektion från luften"
@@ -219,6 +281,8 @@ export default function TermiskInspektionPage() {
           },
         ]}
       />
+
+      <AnswerSections sections={details} />
 
       <FaqAccordion headline="Vanliga frågor om termisk inspektion" items={faqItems} />
 

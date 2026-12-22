@@ -85,7 +85,7 @@ export const vadArDronarinspektion: Article = {
       blocks: [
         {
           type: 'p',
-          text: 'Kostnaden beror på objektets storlek och komplexitet, var det ligger, vilken typ av data som samlas in och hur omfattande rapport som önskas. En översikt av vad som påverkar priset finns i vår [prisguide](/priser) och på sidan [Vad kostar drönarinspektion?](/vad-kostar-dronarinspektion).',
+          text: 'Kostnaden beror på objektets storlek och komplexitet, var det ligger, vilken typ av data som samlas in och hur omfattande rapport som önskas. En översikt av vad som påverkar priset finns på sidan [Vad kostar en drönarinspektion?](/priser).',
         },
       ],
     },

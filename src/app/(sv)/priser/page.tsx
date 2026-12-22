@@ -2,19 +2,46 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import Link from 'next/link'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
-import { FromPrices } from '@/components/FromPrices'
+import { AnswerSections } from '@/components/AnswerSections'
+import type { ArticleSection } from '@/lib/articles/types'
+import { FromPrices, PRICE_SV } from '@/components/FromPrices'
 import { FaqAccordion } from '@/components/FaqAccordion'
 import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Pris för drönarinspektion och inmätning – offertguide',
+  title: 'Vad kostar en drönarinspektion? Priser',
   description:
-    'Vad kostar drönarinspektion? Se våra från-priser och vad som påverkar priset, som yta, metod och leverans. Begär kostnadsfri offert.',
+    'Tak från 11 000 kr, fasad från 14 000 kr och solceller från 25 000 kr exkl. moms. Se exempel med storlek och vad som ingår i priset.',
   path: '/priser',
 })
 
+const included: ArticleSection[] = [
+  {
+    heading: "Vad ingår i priset?",
+    blocks: [
+      { type: 'list', items: [
+        "**Planering:** vi kontrollerar luftrum, väder och vilka tillstånd som behövs.",
+        "**Flygning:** en EASA-certifierad pilot fotograferar objektet. Värmebilder eller mätdata ingår när det står i offerten.",
+        "**Analys:** avvikelser märks ut och prioriteras.",
+        "**Rapport:** bilder, fynd och rekommenderade åtgärder. Leveranstiden står i offerten.",
+      ] },
+      { type: 'p', text: "Tillägg som termografering eller 3D-modell anges alltid för sig i offerten." },
+    ],
+  },
+  {
+    heading: "Är drönare billigare än ställning?",
+    blocks: [
+      { type: 'p', text: "Ofta, eftersom själva inspektionen kan göras utan att hyra och bygga ställning eller lift. Hur stor skillnaden blir beror på byggnaden. Behöver något lagas kan ställning ändå krävas, men då vet ni var den ska stå." },
+    ],
+  },
+]
+
 const faqItems = [
+  {
+    question: "Vad kostar inspektion av flera fastigheter?",
+    answer: "Flera objekt i samma uppdrag ger normalt ett bättre pris per objekt, eftersom resa och planering delas. Skicka en lista med adresser så räknar vi på hela beståndet.",
+  },
   {
     question: 'Kostar offerten något?',
     answer: 'Nej, prisförslaget är alltid kostnadsfritt och utan förpliktelser.',
@@ -55,16 +82,19 @@ export default function PriserPage() {
       <section className="section-padding">
         <div className="container-content text-center">
           <h1 className="page-heading">
-            Pris för inspektion och inmätning
+            Vad kostar en drönarinspektion?
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-dark-500">
-            Här ser ni våra från-priser och vad som påverkar slutpriset. Alla prisförslag är
-            kostnadsfria.
+            Inspektion av ett tak på cirka 1&nbsp;000&nbsp;m² kostar från {PRICE_SV.takLiten} och av en
+            fasad på cirka 3&nbsp;000&nbsp;m² från {PRICE_SV.fasadLiten}, exklusive moms. Slutpriset beror på
+            uppdraget och vad leveransen ska innehålla.
           </p>
         </div>
       </section>
 
       <FromPrices />
+
+      <AnswerSections sections={included} />
 
       <section className="section-padding section-muted">
         <div className="container-content max-w-4xl">

@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -18,6 +20,28 @@ export const metadata: Metadata = createMetadata({
     'Fotogrammetri med drönare för mätbara 3D-modeller och punktmoln i SWEREF 99. Begär offert på underlag för CAD och BIM i hela Sverige.',
   path: '/tjanster/fotogrammetri-3d-modell',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad är ett punktmoln från drönare?",
+    blocks: [
+      { type: 'p', text: "Ett punktmoln är en tredimensionell karta som består av miljontals mätpunkter. Varje punkt har ett läge, en höjd och en färg. I punktmolnet kan ni mäta avstånd, höjder och volymer utan att åka tillbaka till platsen." },
+      { type: 'p', text: "Med drönare skapas punktmolnet ur överlappande bilder. Metoden kallas fotogrammetri och passar öppen mark, upplag, täkter och arbetsplatser. Skyms marken av träd eller sly behövs [LiDAR](/tjanster/lidar-skanning)." },
+    ],
+  },
+  {
+    heading: "Vilken leverans behöver ni?",
+    blocks: [
+      { type: 'list', items: [
+        "**Punktmoln (LAS/LAZ):** när ni ska mäta och projektera i egna program.",
+        "**Terrängmodell:** när ni behöver marknivåer och höjdkurvor.",
+        "**3D-modell:** när resultatet ska visas för beställare eller styrelse.",
+        "**Ortofoto:** när ni vill ha en skalriktig flygbild att rita på.",
+      ] },
+      { type: 'p', text: "Berätta vad ni ska göra med materialet, så föreslår vi format, koordinatsystem och noggrannhet i offerten." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -104,6 +128,8 @@ export default function FotogrammetriPage() {
           'Hela Sverige',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför fotogrammetri och 3D-modell?"

@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -18,6 +20,41 @@ export const metadata: Metadata = createMetadata({
     "Mät volymen i upplag, täkter och schakt med drönare. Få en volymrapport med referensyta, metod och resultat i m³. Beskriv objektet och begär offert.",
   path: '/tjanster/volymberakning',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Mäta upplag inför bokslutet",
+    blocks: [
+      { type: 'p', text: "Vi flyger över upplagen, bygger en 3D-modell av ytan och räknar volymen per hög. Ni får en volymrapport som visar mätdatum, metod och bottenyta, så att revisorn kan se hur siffran har tagits fram." },
+      { type: 'p', text: "Boka i god tid före balansdagen. Snö på högarna räknas med i volymen och vind eller nederbörd kan flytta flygningen." },
+    ],
+  },
+  {
+    heading: "Volymmätning i bergtäkt och grustäkt",
+    blocks: [
+      { type: 'p', text: "Drönaren fotograferar brottet och upplagen utan att någon behöver gå på materialet. Mäter ni samma täkt flera gånger jämförs modellerna, och ni ser hur mycket som har tagits ut mellan två datum." },
+      { type: 'list', items: [
+        "Lager per fraktion: kross, makadam, stenmjöl och block",
+        "Uttag mellan två mättillfällen",
+        "Slänter, pallar och brytnivåer i samma höjdsystem",
+        "Underlag för planering och uppföljning",
+      ] },
+    ],
+  },
+  {
+    heading: "Från kubikmeter till ton",
+    blocks: [
+      { type: 'p', text: "Mätningen ger volymen i kubikmeter. Vikten får ni genom att multiplicera volymen med materialets skrymdensitet. Är högen 500 m³ och ert prov visar 1,6 ton per m³ blir det 800 ton." },
+      { type: 'p', text: "Densiteten varierar med fraktion, fukt och packning. Använd därför helst ett eget provvärde. Läs mer i [guiden om volymberäkning](/kunskapsbank/sa-fungerar-volymberakning-med-dronare)." },
+    ],
+  },
+  {
+    heading: "Vad kostar det och vad behöver ni skicka?",
+    blocks: [
+      { type: 'p', text: "Priset beror på antal upplag, områdets storlek, plats och vad som ska levereras. Skicka adress eller karta, ungefär hur många högar det gäller och när siffran ska vara klar. Har ni en äldre inmätning av marken kan den användas som bottenyta." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -104,6 +141,8 @@ export default function VolymberakningPage() {
           'Hela Sverige',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <Deliverables
         image="volymberakning"

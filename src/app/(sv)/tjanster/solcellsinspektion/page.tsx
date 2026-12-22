@@ -3,6 +3,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -19,6 +22,51 @@ export const metadata: Metadata = createMetadata({
     "Termiska och visuella bilder av solcellsanläggningar. Få markerade avvikelser och underlag för fortsatt felsökning. Begär offert från SurveyDrone.",
   path: '/tjanster/solcellsinspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "När lönar det sig att termografera solceller?",
+    blocks: [
+      { type: 'list', items: [
+        "Produktionen har sjunkit utan att vädret förklarar det.",
+        "Garantitiden håller på att gå ut.",
+        "Anläggningen har utsatts för storm, hagel eller åska.",
+        "Ni ska köpa eller sälja en fastighet med solceller.",
+      ] },
+      { type: 'p', text: "Värmebilderna visar vilka paneler som avviker. En elektriker kan då gå direkt till rätt panel i stället för att söka igenom hela anläggningen." },
+    ],
+  },
+  {
+    heading: "Vad kostar det?",
+    blocks: [
+      { type: 'p', text: `Termografering av en anläggning på cirka 500 kWp kostar från ${PRICE_SV.sol} exklusive moms. Storlek, läge och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
+    ],
+  },
+  {
+    heading: "Vem tolkar värmebilderna?",
+    blocks: [
+      { type: 'p', text: "Vi har en certifierad termograför. En varm panel kan bero på ett fel, men också på smuts, skugga eller reflexer. Därför bedöms värmebilden tillsammans med en vanlig bild av samma panel." },
+    ],
+  },
+]
+
+const details: ArticleSection[] = [
+  {
+    heading: "Vilka fel kan synas i värmebilden?",
+    blocks: [
+      { type: 'list', items: [
+        "**Hotspots:** celler som blir varmare än resten av panelen.",
+        "**Bortkopplade paneler eller strängar:** hela panelen eller raden avviker.",
+        "**Trasiga bypassdioder:** en del av panelen blir jämnt varmare.",
+        "**PID:** en gradvis försämring som syns som ett mönster över flera paneler.",
+        "**Smuts och skugga:** löv, fågelspillning eller växtlighet värmer enskilda celler.",
+        "**Delaminering och sprickor:** skikten släpper eller cellen är skadad.",
+        "**Dåliga kontakter:** varma punkter vid kopplingar och kontaktdon.",
+      ] },
+      { type: 'p', text: "Vi inspekterar både takanläggningar och solparker på mark. Läs mer om [hotspots i solceller](/kunskapsbank/hotspots-i-solceller)." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -48,7 +96,11 @@ const faqItems = [
   {
     "question": "Vad styr pris och leveranstid?",
     "answer": "Anläggningens storlek, plats, tillgänglighet, mätförhållanden och rapportkrav påverkar uppdraget. Vi anger pris, innehåll och tidplan i offerten."
-  }
+  },
+  {
+    question: "Är besiktning av solceller ett lagkrav?",
+    answer: "Nej. Elsäkerhetsverket kräver ingen besiktning, men den som äger anläggningen ansvarar för att fortlöpande kontrollera att den är säker. En termografering kan vara en del av den kontrollen, men ersätter inte de elektriska mätningarna.",
+  },
 ]
 
 export default function SolcellsinspektionPage() {
@@ -96,6 +148,8 @@ export default function SolcellsinspektionPage() {
           'Fullradiometrisk termisk kamera',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <Deliverables
         image="solcellsinspektion"
@@ -211,6 +265,8 @@ export default function SolcellsinspektionPage() {
 
 
 
+      <AnswerSections sections={details} />
+
       <FaqAccordion headline="Vanliga frågor om solcellsinspektion" items={faqItems} />
 
       <RelatedServices
@@ -243,12 +299,6 @@ export default function SolcellsinspektionPage() {
           'sa-fungerar-termografi-med-dronare',
         ]}
       />
-
-      <p className="container-content py-5 text-center">
-        <Link href="/solcellsinspektion" className="link-inline">
-          Guide till solcellsinspektion och vanliga fel på paneler
-        </Link>
-      </p>
 
       <CtaBand
         headline="Lokalisera avvikelser och planera nästa steg"

@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,11 +16,38 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Vindkraftinspektion med drönare — blad och torn',
+  title: 'Vindkraftinspektion med drönare – rotorblad',
   description:
-    'Professionell vindkraftinspektion med drönare. Inspektera rotorblad, torn och nacelle utan reparbete. EASA-certifierade piloter. Hela Sverige.',
+    'Inspektion av rotorblad och torn med drönare. Från 13 000 kr exkl. moms för två verk. Se när bladen bör kontrolleras och vad ni behöver ordna.',
   path: '/tjanster/vindkraftinspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad kostar inspektion av rotorblad?",
+    blocks: [
+      { type: 'p', text: `Inspektion av rotorbladen på två vindkraftverk kostar från ${PRICE_SV.vind} exklusive moms. Antal verk, plats och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
+    ],
+  },
+  {
+    heading: "När bör rotorbladen inspekteras?",
+    blocks: [
+      { type: 'list', items: [
+        "Före garantitidens slut, så att skador kan reklameras i tid.",
+        "Efter åska, hagel eller hård vind.",
+        "När verket producerar mindre eller låter annorlunda än tidigare.",
+        "Med fast intervall, så att samma skada kan följas från år till år.",
+      ] },
+    ],
+  },
+  {
+    heading: "Vad behöver ni ordna?",
+    blocks: [
+      { type: 'p', text: "Verket måste stå stilla medan bladen fotograferas. Ni ger oss tillträde, en kontaktperson i driften och verkets typ och höjd. Har ni en tidigare rapport kan den användas som jämförelse." },
+      { type: 'p', text: "Rapporten visar vilket blad skadan sitter på och hur allvarlig den bedöms vara. Reparationer görs av en bladtekniker." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -107,6 +137,8 @@ export default function VindkraftinspektionPage() {
           'Bladinspektion på nära håll',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför vindkraftinspektion med drönare?"

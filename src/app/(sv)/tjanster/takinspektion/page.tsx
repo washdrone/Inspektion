@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,11 +16,56 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Takinspektion för BRF – rapport och pris",
+  title: "Takinspektion och takbesiktning för BRF – pris",
   description:
-    'Planerar ni takunderhåll? Se vad en takinspektion med drönare visar, hur rapporten används och vad som påverkar priset.',
+    'Takinspektion med drönare från 11 000 kr exkl. moms. Se vad som syns, vad rapporten ger styrelsen och när ni behöver en besiktningsman.',
   path: '/tjanster/takinspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad kostar en takinspektion?",
+    blocks: [
+      { type: 'p', text: `Inspektion av ett tak på cirka 1 000 m² kostar från ${PRICE_SV.takLiten} och av ett tak på cirka 10 000 m² från ${PRICE_SV.takStor}, exklusive moms. Slutpriset beror på takets storlek och form, var fastigheten ligger och vad rapporten ska innehålla. Se [alla från-priser](/priser).` },
+    ],
+  },
+  {
+    heading: "Vem kan inspektera ett tak?",
+    blocks: [
+      { type: 'p', text: "Det beror på vad ni behöver veta. Vill ni ha ett dokumenterat läge inför underhållsplanen räcker ofta en drönarinspektion. Bilderna visar hela taket, skadorna märks ut och ni ser vad som är bråttom." },
+      { type: 'p', text: "Ska ett takarbete godkännas mot avtalet behöver ni en besiktningsman. Det gör inte vi, men besiktningsmannen kan ha nytta av bilderna. Misstänker ni fukt under tätskiktet behövs dessutom en kontroll på plats." },
+    ],
+  },
+  {
+    heading: "Vad behöver styrelsen få svar på?",
+    blocks: [
+      { type: 'list', items: [
+        "**Skicket i dag:** vilka skador finns och var sitter de?",
+        "**Prioriteringen:** vad behöver åtgärdas nu och vad kan vänta?",
+        "**Nästa steg:** vilka delar behöver undersökas på plats innan ni begär in priser?",
+      ] },
+      { type: 'p', text: "Läs mer i [guiden för bostadsrättsföreningar](/kunskapsbank/dronarinspektion-for-bostadsrattsforeningar)." },
+    ],
+  },
+]
+
+const details: ArticleSection[] = [
+  {
+    heading: "Vad syns vid en takinspektion med drönare?",
+    blocks: [
+      { type: 'p', text: "Vanliga bilder visar det som går att se på ytan:" },
+      { type: 'list', items: [
+        "Sprickor och hål i tätskikt",
+        "Lossnade eller trasiga takpannor",
+        "Skadade plåtbeslag och fogar",
+        "Mossa och annan växtlighet",
+        "Sättningar och deformationer",
+        "Igensatta brunnar och dålig avvattning",
+      ] },
+      { type: 'p', text: "Värmebilder kan ge tecken på fukt under tätskiktet, bristande isolering och läckage vid genomföringar. En avvikelse i värmebilden behöver bekräftas på plats. Metoden används på platta tak, sadeltak, pulpettak, industritak och gröna tak." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -47,7 +95,11 @@ const faqItems = [
   {
     "question": "Vad styr pris och leveranstid?",
     "answer": "Takets storlek, tillgänglighet, plats, metod och rapportens omfattning påverkar upplägget. Ange adress, ungefärlig takyta, ert problem och önskad tidpunkt. Pris och tidplan anges i offerten."
-  }
+  },
+  {
+    question: "Är en takinspektion samma sak som en takbesiktning?",
+    answer: "Nej, inte alltid. Vår takinspektion dokumenterar takets synliga skick med drönare. En besiktning av ett utfört arbete görs av en besiktningsman mot avtal och branschregler.",
+  },
 ]
 
 export default function TakinspektionPage() {
@@ -95,6 +147,8 @@ export default function TakinspektionPage() {
           'Termisk kamera',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <Deliverables
         image="takinspektion"
@@ -209,6 +263,8 @@ export default function TakinspektionPage() {
 
 
 
+
+      <AnswerSections sections={details} />
 
       <FaqAccordion headline="Vanliga frågor om takinspektion" items={faqItems} />
 

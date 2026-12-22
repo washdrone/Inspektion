@@ -9,7 +9,7 @@ export const lidarEllerFotogrammetri: Article = {
     'LiDAR mäter avstånd med laser, fotogrammetri beräknar 3D ur foton. Så skiljer sig metoderna i vegetation, ljusförhållanden, färginformation och kostnad — och så väljer du rätt för ditt uppdrag.',
   category: 'Mätning & 3D',
   datePublished: '2026-08-03',
-  dateModified: '2026-08-03',
+  dateModified: '2026-12-22',
   intro:
     'Kortfattat: välj **fotogrammetri** när marken är öppen och du vill ha färgrik, fotorealistisk dokumentation, och **LiDAR** när vegetation skymmer marken, ljuset är svagt eller smala strukturer som ledningar ska mätas. Skillnaden ligger i hur punkterna skapas. Fotogrammetri räknar fram 3D-punkter genom att matcha samma detalj i flera överlappande foton — metoden ser bara det kameran ser. LiDAR skickar ut laserpulser och mäter avståndet direkt, vilket gör den oberoende av bildmatchning och av dagsljus.',
   sections: [
@@ -115,6 +115,10 @@ export const lidarEllerFotogrammetri: Article = {
     },
   ],
   faq: [
+    {
+      question: "Hur fungerar en LiDAR?",
+      answer: "Den skickar ut laserpulser och mäter hur lång tid det tar innan de studsar tillbaka. Tillsammans med drönarens läge ger varje puls en punkt i 3D. En del pulser når marken genom luckor i växtligheten.",
+    },
     {
       question: 'Ger LiDAR alltid bättre resultat än fotogrammetri?',
       answer:

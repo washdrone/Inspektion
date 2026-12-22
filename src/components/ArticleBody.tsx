@@ -38,7 +38,7 @@ export function renderInline(text: string): ReactNode[] {
   return nodes
 }
 
-function Block({ block }: { block: ArticleBlock }) {
+export function Block({ block }: { block: ArticleBlock }) {
   if (block.type === 'p') {
     return <p className="mt-4 leading-relaxed text-dark-600">{renderInline(block.text)}</p>
   }

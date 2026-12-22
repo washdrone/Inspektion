@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -18,6 +20,27 @@ export const metadata: Metadata = createMetadata({
     'Fuktinspektion med drönare och termisk kamera. Hitta dolda läckor och fuktskador i tak och fasad. EASA-certifierade piloter. Hela Sverige.',
   path: '/tjanster/fuktinspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad orsakar vattenfläckar i taket?",
+    blocks: [
+      { type: 'p', text: "Oftast ett läckage utifrån, kondens eller ett läckande rör. Fläcken sitter sällan rakt under felet, eftersom vattnet kan rinna långt innan det tränger igenom." },
+      { type: 'list', items: [
+        "**Läckage utifrån:** fläcken växer efter regn eller snösmältning.",
+        "**Kondens:** fläcken kommer tillbaka när det är kallt, ofta vid dålig ventilation.",
+        "**Rör:** fläcken växer oavsett väder.",
+      ] },
+    ],
+  },
+  {
+    heading: "Vad gör man om taket läcker?",
+    blocks: [
+      { type: 'p', text: "Samla upp vattnet, fotografera fläcken och skriv upp när den syns. Anmäl skadan till försäkringsbolaget om det finns en risk för följdskador. Därefter behöver orsaken hittas." },
+      { type: 'p', text: "På stora tak kan bilder och värmebilder från drönare ringa in de områden som ska undersökas. Var läckan sitter bekräftas sedan på plats, till exempel med fuktmätning." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -107,6 +130,8 @@ export default function FuktinspektionPage() {
           'Termisk fuktdetektering',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför fuktinspektion med drönare?"

@@ -8,6 +8,11 @@ const nextConfig = {
   env: { SITE_ENV: process.env.VERCEL_ENV || '' },
   async redirects() {
     return [
+      { source: '/takinspektion-med-dronare', destination: '/tjanster/takinspektion', permanent: true },
+      { source: '/fasadinspektion', destination: '/tjanster/fasadinspektion', permanent: true },
+      { source: '/solcellsinspektion', destination: '/tjanster/solcellsinspektion', permanent: true },
+      { source: '/termisk-inspektion', destination: '/tjanster/termisk-inspektion', permanent: true },
+      { source: '/vad-kostar-dronarinspektion', destination: '/priser', permanent: true },
       {
         source: '/inspektioner-med-dronare',
         destination: '/',

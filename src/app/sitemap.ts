@@ -35,12 +35,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
       changeFrequency: 'monthly' as const,
     })),
-    // SEO landing pages
-    { path: '/takinspektion-med-dronare', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/termisk-inspektion', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/fasadinspektion', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/solcellsinspektion', priority: 0.9, changeFrequency: 'monthly' as const },
-    { path: '/vad-kostar-dronarinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     // Mätning & 3D (kärntjänster)
     { path: '/tjanster/dronarinmatning', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/tjanster/volymberakning', priority: 0.9, changeFrequency: 'monthly' as const },

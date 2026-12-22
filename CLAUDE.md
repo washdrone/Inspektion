@@ -27,6 +27,8 @@ Följande är verifierat och kan användas fritt:
 - **E-post**: info@surveydrone.se
 - **Telefonnummer**: Inget — ska inte visas på sajten
 - **Certifieringar**: EASA-certifierade fjärrpiloter
+- **Termografi**: Certifierad termograför finns (ägaren 2026-12-22). Ange inte nivå eller norm, det är inte bekräftat
+- **Gränser mot systersajterna** (ägaren 2026-12-22): SurveyDrone har mark, massor, inmätning, vindkraft och inspektion med rapport. OrthoDrone har 3D av byggnader. GridDrone har elnät och järnväg. washdrone.se har tak som ska tvättas. Skriv inte att takinspektionen är "oberoende"
 - **Försäkring**: Ansvarsförsäkrade
 - **Erfarenhet**: Ex-klassade zoner (bekräftat)
 - **Täckning**: Hela Sverige

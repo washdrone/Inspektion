@@ -9,10 +9,17 @@ export const besiktningSolcellsanlaggning: Article = {
     'Checklista för dig som äger eller förvaltar en solcellsanläggning: vad som bör kontrolleras visuellt, elektriskt och termiskt, hur ofta — och när termisk drönarinspektion gör störst nytta.',
   category: 'Solceller & energi',
   datePublished: '2026-08-02',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   intro:
     'Har produktionen sjunkit i hela anläggningen eller bara i en del? Jämför perioder med liknande väder och notera vad övervakningssystemet visar. Använd checklistan för att förbereda nästa kontroll.',
   sections: [
+    {
+      heading: "Är besiktning av solceller ett krav?",
+      blocks: [
+        { type: 'p', text: "Nej. Enligt Elsäkerhetsverket finns inget krav på att besikta en solcellsanläggning, men det kan vara klokt. Du som äger anläggningen ansvarar för att fortlöpande kontrollera att den är säker, och en besiktning kan vara en del av det." },
+        { type: 'p', text: "Kontrollera också vad ditt försäkringsbolag och garantin kräver. De kan ha egna villkor." },
+      ],
+    },
     {
       heading: 'Vilket underlag behöver den som ska felsöka?',
       blocks: [{ type: 'p', text: 'Spara produktionskurvan för perioden, tidpunkten då tappet började och eventuella felmeddelanden. Om en del av anläggningen fortsätter att avvika kan värmebilder från drönare hjälpa till att lokalisera paneler för närmare kontroll. Be att få avvikelserna markerade på en översiktsbild så att teknikern hittar rätt panel.' }],
@@ -93,7 +100,7 @@ export const besiktningSolcellsanlaggning: Article = {
     {
       question: 'Vad kostar en termisk inspektion av solceller?',
       answer:
-        'Priset beror främst på anläggningens storlek och läge. Se vår prisguide för vad som påverkar kostnaden, eller begär offert för er anläggning.',
+        'En anläggning på cirka 500 kWp kostar från 25 000 kr exklusive moms. Storlek, läge och rapportens innehåll påverkar slutpriset.',
     },
     {
       question: 'Min anläggning är ny — behöver den verkligen inspekteras?',

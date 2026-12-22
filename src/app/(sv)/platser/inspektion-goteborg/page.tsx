@@ -1,192 +1,86 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import type { ArticleSection } from '@/lib/articles/types'
 import { createMetadata } from '@/lib/metadata'
-import { faqSchema, localBusinessSchemaSv } from '@/lib/schema'
-import { Hero } from '@/components/Hero'
-import { TrustBar } from '@/components/TrustBar'
-import { BenefitsGrid } from '@/components/BenefitsGrid'
-import { FaqAccordion } from '@/components/FaqAccordion'
-import { CtaBand } from '@/components/CtaBand'
-import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { CityPage } from '@/components/CityPage'
+import { PRICE_SV } from '@/components/FromPrices'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion Göteborg | Tak & Fasad | SurveyDrone',
+  title: "Drönarinspektion Göteborg – tak och industri",
   description:
-    'Drönarinspektion i Göteborg med termisk kamera. Tak, fasader och solceller på Hisingen, Lindholmen, Majorna och i hela Göteborgsregionen. Begär offert.',
+    "Drönarinspektion i Göteborg av tak, fasad, industri och solceller, samt inmätning. Tak från 11 000 kr exkl. moms. Hisingen, Majorna, Mölndal och Kungälv.",
   path: '/platser/inspektion-goteborg',
 })
 
-const localBusinessSchema = localBusinessSchemaSv({
-  name: 'SurveyDrone - Göteborg',
-  description:
-    'Professionell drönarinspektion i Göteborgsregionen. Tak, fasader, solceller och industri med termisk kamera. EASA-certifierade fjärrpiloter.',
-  url: '/platser/inspektion-goteborg',
-  city: 'Göteborg',
-  latitude: 57.7089,
-  longitude: 11.9746,
-})
-
-const faqItems = [
+const sections: ArticleSection[] = [
   {
-    question: 'Vilka områden i Göteborg täcker ni?',
-    answer:
-      'Vi utför drönarinspektioner i hela Göteborgsregionen — inklusive Hisingen, Lindholmen, Majorna, Askim, Mölndal och Kungälv. Vi täcker både centrala Göteborg och kranskommunerna.',
+    heading: "Vad brukar behöva inspekteras i Göteborg?",
+    blocks: [
+      { type: 'p', text: "Landshövdingehusen i Majorna, Kungsladugård och Lunden har en bottenvåning i sten och två våningar i trä. Träpanel, fönster och takfot är utsatta för regn och vind, och skador högt upp syns dåligt från gatan." },
+      { type: 'p', text: "På Hisingen är det i stället stora tak på industri och lager. Där är frågan ofta var vattnet blir stående, vilka brunnar som är igensatta och om tätskiktet har skador." },
+    ],
   },
   {
-    question: 'Kan ni inspektera hamn- och industrianläggningar i Göteborg?',
-    answer:
-      'Ja, Göteborgs hamn- och industriområden är en viktig del av vår verksamhet. Vi inspekterar lagerfastigheter, produktionsanläggningar och hamninfrastruktur med drönare och termisk kamera.',
+    heading: "Takinspektion och takbesiktning i Göteborg",
+    blocks: [
+      { type: 'p', text: `Ett tak på cirka 1 000 m² kostar från ${PRICE_SV.takLiten} exklusive moms att inspektera och ett industritak på cirka 10 000 m² från ${PRICE_SV.takStor}. I priset ingår flygning, analys och rapport.` },
+      { type: 'p', text: "Vi dokumenterar skicket. Ska ett utfört takarbete godkännas mot avtalet behöver ni en besiktningsman. Läs mer om [takinspektion](/tjanster/takinspektion)." },
+    ],
   },
   {
-    question: 'Hur hanterar ni vindförhållandena vid Göteborgs kust?',
-    answer:
-      'Göteborgs kustnära läge innebär att vindförhållandena kan variera. Vi övervakar väderförhållandena noggrant och planerar flygningarna för optimala förutsättningar. Vid behov bokar vi om till lämplig dag.',
+    heading: "Inspektion av hamn och industri",
+    blocks: [
+      { type: 'p', text: "Skorstenar, cisterner, kranar och höga fasader kan fotograferas utan att någon klättrar. Tillträde, driftstopp och skyddsregler stäms av med er innan vi flyger. Se [industriinspektion](/tjanster/industriinspektion)." },
+    ],
   },
   {
-    question: 'Inspekterar ni BRF-fastigheter i centrala Göteborg?',
-    answer:
-      'Absolut. Vi inspekterar flerbostadshus, BRF-fastigheter och bostadsrättsföreningar i stadsdelar som Majorna, Linnéstaden, Haga och Johanneberg. Termisk inspektion är särskilt värdefullt för äldre tegelfastigheter.',
+    heading: "Inmätning och volymer i Göteborg",
+    blocks: [
+      { type: 'p', text: "Vi mäter in byggplatser, schakt och upplag och levererar punktmoln, terrängmodell eller volymer i kubikmeter. Se [drönarinmätning](/tjanster/dronarinmatning) och [volymberäkning](/tjanster/volymberakning)." },
+    ],
   },
   {
-    question: 'Kan ni utföra solcellsinspektioner i Göteborgsområdet?',
-    answer:
-      'Ja, vi inspekterar solcellsanläggningar på kommersiella fastigheter och bostadshus i hela Göteborgsregionen. Med termisk kamera identifierar vi hotspots och defekta paneler.',
+    heading: "När är det för blåsigt?",
+    blocks: [
+      { type: 'p', text: "Kusten gör att vinden kan skilja mycket mellan två dagar. Vi följer prognosen och bestämmer flygdag nära inpå. Blåser det för mycket bokar vi en ny dag i stället för att leverera oskarpa bilder." },
+    ],
   },
 ]
 
-export default function GoteborgPage() {
+const faq = [
+  {
+    question: "Vilka områden i Göteborg täcker ni?",
+    answer: "Hela regionen, bland annat centrum, Hisingen, Lindholmen, Majorna, Askim, Mölndal och Kungälv.",
+  },
+  {
+    question: "Kan ni inspektera en bostadsrättsförening i Majorna eller Linnéstaden?",
+    answer: "Ja. Vi fotograferar tak, gatufasad och gårdsfasad vid samma tillfälle. Rapporten kan läggas till grund för underhållsplanen.",
+  },
+  {
+    question: "Kan ni termografera hus i Göteborg?",
+    answer: "Ja, under den kalla årstiden när husen är uppvärmda. Fasaden behöver vara torr, så regn kan flytta flygningen.",
+  },
+  {
+    question: "Kan ni inspektera solceller på ett industritak?",
+    answer: `Ja. Solceller termograferas i solsken när anläggningen producerar. En anläggning på cirka 500 kWp kostar från ${PRICE_SV.sol} exklusive moms.`,
+  },
+]
+
+export default function Page() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqItems)) }}
-      />
-
-      <Breadcrumbs
-        items={[
-          { name: 'Hem', url: '/' },
-          { name: 'Göteborg', url: '/platser/inspektion-goteborg' },
-        ]}
-      />
-
-      <Hero
-        headline="Drönarinspektion Göteborg — Hamn, Industri & Fastigheter"
-        subheadline="Göteborg är Sveriges industriella hjärta med Nordens största hamn, omfattande industriområden på Hisingen och ett varierat fastighetsbestånd från Majorna till Mölndal. SurveyDrone inspekterar tak, fasader och anläggningar med termisk kamera i hela Göteborgsregionen."
-        ctaPrimary={{ label: 'Begär offert — Göteborg', href: '/kontakt' }}
-        ctaSecondary={{ label: 'Våra tjänster', href: '/tjanster/takinspektion' }}
-      />
-
-      <TrustBar
-        items={[
-          'EASA-certifierade fjärrpiloter',
-          'Ansvarsförsäkrade',
-          'Hela Göteborgsregionen',
-          'Termisk kamera & RGB',
-        ]}
-      />
-
-      <section className="section-padding">
-        <div className="container-content">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="text-heading-lg sm:text-display">
-              Inspektioner anpassade för Göteborgs unika bebyggelse
-            </h2>
-            <div className="mt-6 space-y-4 text-body-lg text-dark-600">
-              <p>
-                Göteborgs fastighetsbestånd präglas av stadens industriella historia och kustnära läge.
-                På Hisingen finns stora industri- och logistikfastigheter som kräver regelbunden inspektion
-                av tak och fasader. Lindholmen har utvecklats till ett modernt teknikkluster med kontorsbyggnader
-                där energieffektivitet och underhåll är centralt.
-              </p>
-              <p>
-                I äldre stadsdelar som Majorna, Haga och Linnéstaden finns kulturhistoriska tegelfastigheter
-                där termisk inspektion avslöjar fuktskador och köldbryggor utan att skada byggnaden.
-                I Askim, Mölndal och Kungälv finns blandad bebyggelse med villor, flerbostadshus
-                och kommersiella fastigheter som alla gynnas av drönarteknik.
-              </p>
-              <p>
-                Vi erbjuder{' '}
-                <Link href="/tjanster/takinspektion" className="link-inline">
-                  takinspektion
-                </Link>
-                ,{' '}
-                <Link href="/tjanster/fasadinspektion" className="link-inline">
-                  fasadinspektion
-                </Link>
-                ,{' '}
-                <Link href="/tjanster/solcellsinspektion" className="link-inline">
-                  solcellsinspektion
-                </Link>
-                {' '}och{' '}
-                <Link href="/tjanster/industriinspektion" className="link-inline">
-                  industriell inspektion
-                </Link>
-                {' '}i hela Göteborgsregionen.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <BenefitsGrid
-        headline="Fördelar med drönarinspektion i Göteborg"
-        subtitle="Anpassat för Göteborgsregionens industri- och fastighetsbestånd."
-        benefits={[
-          {
-            title: 'Industriell inspektion',
-            description:
-              'Göteborgs hamn- och industriområden på Hisingen kräver regelbunden inspektion av svåråtkomliga konstruktioner. Drönare når dit ställningar inte kan.',
-            icon: 'building',
-          },
-          {
-            title: 'Termisk analys av tegelfasader',
-            description:
-              'Majornas och Linnéstadens äldre tegelfastigheter drar nytta av termisk kamera för att identifiera fukt och köldbryggor utan ingrepp.',
-            icon: 'camera',
-          },
-          {
-            title: 'Väderanpassad planering',
-            description:
-              'Vi planerar flygningarna utifrån Göteborgs kustklimat och säkerställer optimala förhållanden för inspektion.',
-            icon: 'clock',
-          },
-          {
-            title: 'Säkerhet i hamn och industri',
-            description:
-              'Drönarinspektion eliminerar behovet av arbete på höjd i industriella miljöer — säkrare för personal och drifteffektivare.',
-            icon: 'shield',
-          },
-          {
-            title: 'Komplett dokumentation',
-            description:
-              'Detaljerad rapport med termiska bilder, RGB-foton och åtgärdsförslag. Används som underlag för underhållsplanering.',
-            icon: 'file',
-          },
-          {
-            title: 'Kostnadseffektivt',
-            description:
-              'Ersätt byggnadsställningar och skylift med drönarteknik — lägre totalkostnad och snabbare genomförande.',
-            icon: 'chart',
-          },
-        ]}
-        variant="dark"
-      />
-
-      <FaqAccordion
-        headline="Vanliga frågor — Drönarinspektion Göteborg"
-        items={faqItems}
-      />
-
-      <CtaBand
-        headline="Behöver ni drönarinspektion i Göteborg?"
-        description="Kontakta oss för en kostnadsfri offert. Vi inspekterar tak, fasader, solceller och industrianläggningar i hela Göteborgsregionen."
-        ctaLabel="Begär offert"
-        ctaHref="/kontakt"
-      />
-    </>
+    <CityPage
+      data={{
+        city: "Göteborg",
+        path: "/platser/inspektion-goteborg",
+        latitude: 57.7089,
+        longitude: 11.9746,
+        schemaDescription: "Professionell drönarinspektion i Göteborgsregionen. Tak, fasader, solceller och industri med termisk kamera. EASA-certifierade fjärrpiloter.",
+        headline: "Drönarinspektion i Göteborg – tak, fasad och inmätning",
+        subheadline: "Vi inspekterar tak, fasader, solceller och industri i Göteborg, Mölndal och Kungälv. Ni får bilder, markerade skador och en rapport att planera efter.",
+        area: "Hela Göteborgsregionen",
+        sections,
+        faq,
+        cta: "Skicka adressen och vad ni vill få svar på. Ni får ett pris och en plan för flygningen i offerten.",
+      }}
+    />
   )
 }

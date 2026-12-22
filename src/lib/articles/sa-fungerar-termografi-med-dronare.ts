@@ -9,10 +9,16 @@ export const saFungerarTermografi: Article = {
     'Termografi med drönare använder en värmekamera som mäter infraröd strålning och visar temperaturskillnader på ytor. Guide till tekniken, radiometrisk data och vad metoden kan avslöja.',
   category: 'Termografi & fukt',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Termografi med drönare innebär att en värmekamera monterad på drönaren mäter den infraröda strålning som alla ytor avger och omvandlar den till en bild där temperaturskillnader syns i färgskala. Eftersom många byggnads- och anläggningsproblem ger upphov till avvikande yttemperaturer — fukt, isoleringsbrister, elfel, defekta solceller — kan termografi avslöja problem som är helt osynliga för ögat.',
   sections: [
+    {
+      heading: "Kan man se genom väggar med en värmekamera?",
+      blocks: [
+        { type: 'p', text: "Nej. Kameran visar bara temperaturen på ytan. Fukt eller saknad isolering inne i väggen kan ändå synas indirekt, eftersom det gör ytan varmare eller kallare än omgivningen." },
+      ],
+    },
     {
       heading: 'Vad mäter en termisk kamera egentligen?',
       blocks: [
@@ -97,11 +103,6 @@ export const saFungerarTermografi: Article = {
     },
   ],
   faq: [
-    {
-      question: 'Kan en värmekamera se genom väggar?',
-      answer:
-        'Nej. En termisk kamera mäter bara ytans temperatur. Däremot kan förhållanden inne i konstruktionen — som fukt eller saknad isolering — påverka yttemperaturen så att de indirekt blir synliga.',
-    },
     {
       question: 'Vad är skillnaden mellan radiometrisk och icke-radiometrisk värmekamera?',
       answer:

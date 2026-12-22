@@ -16,6 +16,8 @@ allteftersom ägaren levererar underlag eller fattar beslut.
 | Engelsk kunskapsbank | Levererad: /en/knowledge-base med samtliga 25 artiklar översatta, hreflang komplett. |
 | Priser | Ändrat 2026-12-22: sajten visar från-priser exkl. moms. Slutpriset beror på uppdraget och leveransens innehåll. Beloppen ligger i src/components/FromPrices.tsx. |
 
+Plan godkänd av ägaren 2026-12-22: fem dubbla sidor är hopslagna med sina huvudsidor (omdirigering i next.config.js) och inga nya sidor byggs.
+
 ## Väntar på underlag från ägaren
 
 | # | Gap | Status | Vad som behövs |

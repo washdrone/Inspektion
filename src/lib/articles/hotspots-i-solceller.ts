@@ -9,10 +9,16 @@ export const hotspotsISolceller: Article = {
     'En hotspot är ett onormalt varmt område i en solcellspanel som tyder på fel: cellskador, skuggning, smuts eller diodfel. Så uppstår hotspots, vilka risker de medför och hur termografi hittar dem.',
   category: 'Solceller & energi',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'En hotspot är ett lokalt överhettat område i en solcellspanel. Den uppstår när en cell producerar mindre ström än cellerna runt omkring — på grund av skada, skuggning eller smuts — och i stället börjar ta emot energi som omvandlas till värme. Hotspots sänker anläggningens produktion, förkortar panelens livslängd och kan i allvarliga fall utgöra brandrisk. Med termisk drönarinspektion upptäcks de snabbt över hela anläggningen.',
   sections: [
+    {
+      heading: "Vilka är de vanligaste problemen med solceller?",
+      blocks: [
+        { type: 'p', text: "I värmebilder letar man främst efter varma punkter, trasiga bypassdioder, bortkopplade paneler eller strängar och dåliga kontakter. Smuts och skugga kan ge liknande mönster. Fel i växelriktaren syns oftast i övervakningen i stället." },
+      ],
+    },
     {
       heading: 'Varför uppstår hotspots?',
       blocks: [

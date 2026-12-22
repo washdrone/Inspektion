@@ -1,192 +1,84 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import type { ArticleSection } from '@/lib/articles/types'
 import { createMetadata } from '@/lib/metadata'
-import { faqSchema, localBusinessSchemaSv } from '@/lib/schema'
-import { Hero } from '@/components/Hero'
-import { TrustBar } from '@/components/TrustBar'
-import { BenefitsGrid } from '@/components/BenefitsGrid'
-import { FaqAccordion } from '@/components/FaqAccordion'
-import { CtaBand } from '@/components/CtaBand'
-import { Breadcrumbs } from '@/components/Breadcrumbs'
+import { CityPage } from '@/components/CityPage'
+import { PRICE_SV } from '@/components/FromPrices'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion Luleå | Tak & Fasad | SurveyDrone',
+  title: "Drönarinspektion Luleå – industri, tak och fasad",
   description:
-    'Drönarinspektion i Luleå med termisk kamera. Tak, fasader och solceller i Centrum, Bergnäset, Porsön och Gammelstad. EASA-certifierade piloter.',
+    "Drönarinspektion i Luleå och Norrbotten av industri, tak och fasad, samt volymmätning av upplag. Se pris, flygregler och vad som går att göra i drift.",
   path: '/platser/inspektion-lulea',
 })
 
-const localBusinessSchema = localBusinessSchemaSv({
-  name: 'SurveyDrone - Luleå',
-  description:
-    'Professionell drönarinspektion i Luleå och Norrbotten. Tak, fasader, solceller och industri med termisk kamera. EASA-certifierade fjärrpiloter.',
-  url: '/platser/inspektion-lulea',
-  city: 'Luleå',
-  latitude: 65.5848,
-  longitude: 22.1547,
-})
-
-const faqItems = [
+const sections: ArticleSection[] = [
   {
-    question: 'Utför ni drönarinspektioner i Luleå och Norrbotten?',
-    answer:
-      'Ja, vi utför drönarinspektioner i Luleå och hela Norrbotten. Vi är verksamma i hela Sverige och har kapacitet att genomföra uppdrag i norra regionen.',
+    heading: "Industri och hamn",
+    blocks: [
+      { type: 'p', text: "Luleå är en stad med tung industri och malmhamn. Skorstenar, transportband, cisterner och stora hallar är svåra att kontrollera medan driften pågår. Med drönare kan mycket fotograferas utan att stoppa anläggningen. Vad som går att flyga nära avgörs tillsammans med er skyddsorganisation. Se [industriinspektion](/tjanster/industriinspektion)." },
+    ],
   },
   {
-    question: 'Hur fungerar termisk inspektion i Luleås arktiska klimat?',
-    answer:
-      'Det kalla klimatet i Luleå är en fördel för termisk inspektion. Stora temperaturskillnader mellan inne och ute gör att köldbryggor och värmeläckage syns tydligare med termisk kamera under vinterhalvåret.',
+    heading: "Upplag och lager i kubikmeter",
+    blocks: [
+      { type: 'p', text: "Malm, kol, flis och kross kan mätas från luften. Ni får volymen per hög och kan räkna om den till ton med er egen densitet. Ta mätningen när högarna är fria från snö, annars räknas snön med. Se [volymberäkning](/tjanster/volymberakning)." },
+    ],
   },
   {
-    question: 'Kan ni inspektera industrifastigheter i Luleå?',
-    answer:
-      'Ja, vi inspekterar alla typer av industri- och kommersiella fastigheter. Luleå har en stark industrisektor och drönarinspektion ger effektiv överblick av stora industriområden.',
+    heading: "Varsam dokumentation i Gammelstad",
+    blocks: [
+      { type: 'p', text: "Gammelstads kyrkstad är ett världsarv med omkring 400 kyrkstugor runt en medeltida kyrka. För känsliga byggnader är det en fördel att kunna fotografera tak och skorstenar utan att gå på dem. Kontrollera alltid med kommunen och länsstyrelsen vad som gäller innan arbete planeras i området." },
+    ],
   },
   {
-    question: 'Inspekterar ni i Gammelstad och äldre bebyggelse?',
-    answer:
-      'Absolut. Äldre byggnader kräver regelbunden tillsyn och drönarinspektion med termisk kamera identifierar köldbryggor, fukt och underhållsbehov utan att skada kulturhistoriska värden.',
+    heading: "Flygplatsen och försvaret",
+    blocks: [
+      { type: 'p', text: "Luleå flygplats används av både civilt flyg och Försvarsmakten. Det kan påverka var och när drönare får flyga i Bergnäset, i centrum och vid hamnen. Vi kontrollerar luftrummet för er adress innan ett datum bestäms." },
+    ],
   },
   {
-    question: 'Vilka tjänster erbjuder ni i Luleå?',
-    answer:
-      'Vi erbjuder takinspektion, fasadinspektion, solcellsinspektion och industriell inspektion med termisk kamera och RGB. Kontakta oss för att diskutera ert specifika behov.',
+    heading: "Pris",
+    blocks: [
+      { type: 'p', text: `Ett industritak på cirka 10 000 m² kostar från ${PRICE_SV.takStor} exklusive moms och en fasad på cirka 3 000 m² från ${PRICE_SV.fasadLiten}. Resan till Norrbotten räknas in i offerten.` },
+    ],
   },
 ]
 
-export default function LuleaPage() {
+const faq = [
+  {
+    question: "Vilka orter i Norrbotten åker ni till?",
+    answer: "Vi tar uppdrag i Luleå och hela Norrbotten. Ju fler objekt på samma resa, desto lägre blir kostnaden för varje objekt.",
+  },
+  {
+    question: "Kan ni flyga under de korta vinterdagarna?",
+    answer: "Värmebilder går bra att ta i mörker. Vanliga bilder kräver dagsljus, så visuella inspektioner planeras hellre från mars till oktober.",
+  },
+  {
+    question: "Kan ni inspektera en skorsten i drift?",
+    answer: "Ofta utsidan, men värme och rökgaser avgör avståndet. Insidan kräver andra metoder.",
+  },
+  {
+    question: "Behöver vi stoppa produktionen?",
+    answer: "Sällan för tak och fasader. Närmare maskiner, kranar och ledningar kan delar behöva stå stilla en stund. Det bestäms i planeringen.",
+  },
+]
+
+export default function Page() {
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqItems)) }}
-      />
-
-      <Breadcrumbs
-        items={[
-          { name: 'Hem', url: '/' },
-          { name: 'Luleå', url: '/platser/inspektion-lulea' },
-        ]}
-      />
-
-      <Hero
-        headline="Drönarinspektion Luleå — Arktiskt Klimat, Precisa Inspektioner"
-        subheadline="Luleås långa vintrar och extrema köld ställer höga krav på byggnaders isolering och täthet. SurveyDrone inspekterar tak, fasader och solceller med termisk kamera i Centrum, Bergnäset, Porsön, Gammelstad och hela Luleåregionen — där det arktiska klimatet gör termisk inspektion extra effektiv."
-        ctaPrimary={{ label: 'Begär offert — Luleå', href: '/kontakt' }}
-        ctaSecondary={{ label: 'Våra tjänster', href: '/tjanster/takinspektion' }}
-      />
-
-      <TrustBar
-        items={[
-          'EASA-certifierade fjärrpiloter',
-          'Ansvarsförsäkrade',
-          'Luleå & Norrbotten',
-          'Termisk kamera & RGB',
-        ]}
-      />
-
-      <section className="section-padding">
-        <div className="container-content">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="text-heading-lg sm:text-display">
-              Termisk drönarinspektion i Luleås arktiska klimat
-            </h2>
-            <div className="mt-6 space-y-4 text-body-lg text-dark-600">
-              <p>
-                Luleå ligger vid Bottenvikens kust i Norrbotten, där vintrar med temperaturer långt
-                under noll ställer extrema krav på byggnaders isolering, tak och fasader. Termisk
-                drönarinspektion är extra värdefullt här — stora temperaturskillnader mellan inne och
-                ute gör att köldbryggor, värmeläckage och fuktproblem syns tydligt med termisk kamera.
-              </p>
-              <p>
-                I Centrum finns kommersiella fastigheter och flerbostadshus som kräver regelbundet
-                underhåll. Bergnäset söder om Luleälven har villabebyggelse och äldre fastigheter.
-                Porsön rymmer universitetets campusbyggnader. Gammelstad, med sin UNESCO-listade
-                kyrkstad, har äldre bebyggelse som behöver skonsam men noggrann inspektion.
-              </p>
-              <p>
-                Vi erbjuder{' '}
-                <Link href="/tjanster/takinspektion" className="link-inline">
-                  takinspektion
-                </Link>
-                ,{' '}
-                <Link href="/tjanster/fasadinspektion" className="link-inline">
-                  fasadinspektion
-                </Link>
-                ,{' '}
-                <Link href="/tjanster/solcellsinspektion" className="link-inline">
-                  solcellsinspektion
-                </Link>
-                {' '}och{' '}
-                <Link href="/tjanster/industriinspektion" className="link-inline">
-                  industriell inspektion
-                </Link>
-                {' '}i Luleå och hela Norrbotten.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <BenefitsGrid
-        headline="Fördelar med drönarinspektion i Luleå"
-        subtitle="Anpassat för Norrbottens arktiska klimat och fastighetsbestånd."
-        benefits={[
-          {
-            title: 'Arktisk termisk inspektion',
-            description:
-              'Luleås extrema köld förstärker temperaturskillnaderna och gör termisk kamera extra effektiv för att hitta köldbryggor och värmeläckage.',
-            icon: 'camera',
-          },
-          {
-            title: 'Industriinspektion',
-            description:
-              'Luleå har en stark industrisektor. Drönarinspektion av industritak, fasader och anläggningar genomförs säkert och effektivt.',
-            icon: 'building',
-          },
-          {
-            title: 'Kulturhistorisk bebyggelse',
-            description:
-              'Gammelstads äldre byggnader inspekteras skonsamt med drönare. Inga ställningar eller fysisk kontakt krävs.',
-            icon: 'chart',
-          },
-          {
-            title: 'Säkert i extremt klimat',
-            description:
-              'Ingen personal behöver arbeta på höjd under krävande vinterförhållanden. Drönaren klarar uppdraget.',
-            icon: 'shield',
-          },
-          {
-            title: 'Snölastrelaterade skador',
-            description:
-              'Tunga snölaster kan orsaka skador på tak. Drönarinspektion efter vintersäsongen avslöjar deformationer och skador.',
-            icon: 'clock',
-          },
-          {
-            title: 'Detaljerad rapport',
-            description:
-              'Komplett dokumentation med termiska bilder, RGB-foton och åtgärdsförslag som underlag för underhåll.',
-            icon: 'file',
-          },
-        ]}
-        variant="dark"
-      />
-
-      <FaqAccordion
-        headline="Vanliga frågor — Drönarinspektion Luleå"
-        items={faqItems}
-      />
-
-      <CtaBand
-        headline="Behöver ni drönarinspektion i Luleå?"
-        description="Kontakta oss för en kostnadsfri offert. Vi inspekterar tak, fasader och solceller i Luleå och hela Norrbotten."
-        ctaLabel="Begär offert"
-        ctaHref="/kontakt"
-      />
-    </>
+    <CityPage
+      data={{
+        city: "Luleå",
+        path: "/platser/inspektion-lulea",
+        latitude: 65.5848,
+        longitude: 22.1547,
+        schemaDescription: "Professionell drönarinspektion i Luleå och Norrbotten. Tak, fasader, solceller och industri med termisk kamera. EASA-certifierade fjärrpiloter.",
+        headline: "Drönarinspektion i Luleå – industri, tak och fasad",
+        subheadline: "Vi inspekterar industritak, fasader och höga konstruktioner i Luleå och Norrbotten. Ni får bilder med markerade skador, utan ställning och klättring.",
+        area: "Luleå och Norrbotten",
+        sections,
+        faq,
+        cta: "Beskriv anläggningen och vad ni behöver se. Vi återkommer med ett upplägg och ett pris.",
+      }}
+    />
   )
 }

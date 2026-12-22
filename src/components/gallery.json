@@ -35,10 +35,6 @@
   },
   "routes": {
     "/": "24",
-    "/takinspektion-med-dronare": "commercial",
-    "/termisk-inspektion": "irB",
-    "/fasadinspektion": "16",
-    "/solcellsinspektion": "sun",
     "/tjanster/dronarinmatning": "/images/tjanster/dronarinmatning.webp",
     "/tjanster/volymberakning": "volume",
     "/tjanster/fotogrammetri-3d-modell": "/images/tjanster/fotogrammetri-3d-modell.webp",

@@ -2,6 +2,9 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,11 +16,45 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Fasadinspektion med drönare — skador och sprickor',
+  title: 'Fasadinspektion och fasadbesiktning med drönare',
   description:
-    'Professionell fasadinspektion med drönare. Identifiera sprickor, fuktskador och putssläpp utan ställning. EASA-certifierade piloter. Hela Sverige.',
+    'Fasadinspektion med drönare från 14 000 kr exkl. moms. Se vad som kontrolleras, vilka skador som syns och när fasaden behöver knackas på plats.',
   path: '/tjanster/fasadinspektion',
 })
+
+const answers: ArticleSection[] = [
+  {
+    heading: "Vad kontrolleras vid en fasadbesiktning?",
+    blocks: [
+      { type: 'p', text: "Ytskikt, fogar, sprickor, balkonger, infästningar och anslutningar mot fönster och tak. Dessutom letar man efter tecken på fukt. Med drönare fotograferas hela fasaden på nära håll, även de delar som inte syns från marken." },
+      { type: 'p', text: "Misstänkt lös puts behöver knackas på plats. Rapporten visar var det behövs, så att ni slipper bygga ställning runt hela huset." },
+    ],
+  },
+  {
+    heading: "Vad kostar en fasadinspektion?",
+    blocks: [
+      { type: 'p', text: `En fasad på cirka 3 000 m² kostar från ${PRICE_SV.fasadLiten} och en fasad på cirka 7 000 m² från ${PRICE_SV.fasadStor}, exklusive moms. Höjd, läge och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
+    ],
+  },
+]
+
+const details: ArticleSection[] = [
+  {
+    heading: "Vilka fasadskador går att upptäcka?",
+    blocks: [
+      { type: 'list', items: [
+        "**Sprickor i puts och betong** kan bero på sättningar, temperaturrörelser eller åldrat material.",
+        "**Fuktgenomslag** syns som fläckar och missfärgningar. Värmebilder kan ge tecken på fukt bakom ytan.",
+        "**Fogskador** är uttorkade, spruckna eller saknade fogar som släpper in vatten.",
+        "**Putssläpp** är partier där putsen har släppt och kan falla ned.",
+        "**Köldbryggor** visar sig som avvikande temperatur när huset är uppvärmt.",
+        "**Alger, mossa och mögel** tyder på att ytan hålls fuktig.",
+        "**Rost på beslag och infästningar** kan behöva åtgärdas innan något lossnar.",
+      ] },
+      { type: 'p', text: "Metoden används på flerbostadshus, kontor, industri, lager och kulturhistoriska byggnader. Läs mer om [sprickor och andra fasadskador](/kunskapsbank/vanliga-fasadskador-och-hur-de-upptacks)." },
+    ],
+  },
+]
 
 const faqItems = [
   {
@@ -107,6 +144,8 @@ export default function FasadinspektionPage() {
           'Ingen ställning krävs',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför fasadinspektion med drönare?"
@@ -219,6 +258,8 @@ export default function FasadinspektionPage() {
           },
         ]}
       />
+
+      <AnswerSections sections={details} />
 
       <FaqAccordion headline="Vanliga frågor om fasadinspektion" items={faqItems} />
 

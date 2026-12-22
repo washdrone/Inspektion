@@ -1,47 +1,35 @@
-// Compare public text, not Next.js build IDs. Only send after the public key is live.
-import { readFile, writeFile } from 'node:fs/promises'
-import { createHash } from 'node:crypto'
+// Skickar sidor vars datum i sidkartan (src/lib/lastmod.ts) är högst DAYS dagar gammalt.
+// Tidigare jämfördes mot ett sparat läge, men GitHub sparar ingen cache för deployment_status,
+// så samma sju sidor skickades varje gång.
 import { setTimeout as sleep } from 'node:timers/promises'
 
 const host = 'www.surveydrone.se'
 const origin = 'https://' + host
 const key = '2380732697c048d9867c7773a14601fd'
-const file = '.indexnow/state.json'
-const initial = ['/', '/en', '/tjanster/termisk-inspektion', '/tjanster/takinspektion',
-  '/kunskapsbank/vanliga-fasadskador-och-hur-de-upptacks',
-  '/kunskapsbank/besiktning-av-solcellsanlaggning-checklista',
-  '/kunskapsbank/byggdokumentation-med-dronare'].map(path => origin + path)
+const DAYS = 3
 
 async function get(url) {
   const r = await fetch(url, {redirect:'error', signal:AbortSignal.timeout(20000)})
   if (r.status !== 200) throw Error(url + ' returned ' + r.status)
   return r.text()
 }
-const previous = await readFile(file,'utf8').then(JSON.parse, e => {
-  if (e.code !== 'ENOENT') throw e
-  return null
-})
 if ((await get(origin + '/' + key + '.txt')).trim() !== key) throw Error('IndexNow key mismatch')
 const xml = await get(origin + '/sitemap.xml')
-const urls = [...new Set([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => new URL(m[1]).href))]
-if (!urls.length || urls.some(u=>new URL(u).origin !== origin)) throw Error('Unexpected sitemap')
-const current = {}
-for (const url of urls) {
-  const html = await get(url)
-  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]
-  if (!main) throw Error('Missing main on '+url)
-  const text = main.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()
-  const meta = html.match(/<title>.*?<\/title>|<meta name="description"[^>]*>/gi) || []
-  current[url] = createHash('sha256').update([...meta,text].join('\n')).digest('hex')
-  await sleep(120)
-}
-const urlList = previous ? urls.filter(url => previous[url] !== current[url]) : initial.filter(url => current[url])
-if (urlList.length) {
+const pages = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => ({
+  url: new URL(m[1].match(/<loc>(.*?)<\/loc>/)[1]).href,
+  date: m[1].match(/<lastmod>(.*?)<\/lastmod>/)?.[1],
+}))
+if (!pages.length || pages.some(p => new URL(p.url).origin !== origin)) throw Error('Unexpected sitemap')
+const from = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10)
+const urlList = pages.filter(p => p.date && p.date.slice(0, 10) >= from).map(p => p.url)
+for (const url of urlList) { await get(url); await sleep(120) }
+if (!urlList.length) console.log('No changes since', from)
+else if (process.argv.includes('--dry')) console.log('Dry run', urlList.length, urlList.join('\n'))
+else {
   const result = await fetch('https://api.indexnow.org/indexnow', {
     method:'POST', headers:{'Content-Type':'application/json; charset=utf-8'},
     body:JSON.stringify({host,key,urlList}),signal:AbortSignal.timeout(25000)
   })
-  console.log('IndexNow',result.status,urlList)
+  console.log('IndexNow', result.status, urlList.length, urlList.join('\n'))
   if (![200,202].includes(result.status)) throw Error('IndexNow submission failed')
-} else console.log('No changes')
-await writeFile(file,JSON.stringify(current))
+}

@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect } from 'react'
-import { hasAnalyticsConsent } from '@/lib/analytics'
+import { hasAnalyticsConsent, trackEvent } from '@/lib/analytics'
 
 const GA_ID = 'G-509KW798YF'
 
@@ -20,9 +20,14 @@ export function GoogleAnalytics() {
       script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID
       document.head.appendChild(script)
     }
+    // Klick på mejladressen, var den än står. Själva adressen skickas aldrig till GA4.
+    const mail = (event: MouseEvent) => {
+      if ((event.target as Element | null)?.closest?.('a[href^="mailto:"]')) trackEvent('click_email', { page: location.pathname })
+    }
+    document.addEventListener('click', mail)
     window.addEventListener('sd-consent', load)
     load()
-    return () => window.removeEventListener('sd-consent', load)
+    return () => { document.removeEventListener('click', mail); window.removeEventListener('sd-consent', load) }
   }, [])
   return null
 }

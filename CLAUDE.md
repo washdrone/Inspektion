@@ -31,7 +31,7 @@ Följande är verifierat och kan användas fritt:
 - **Gränser mot systersajterna** (ägaren 2026-12-22): SurveyDrone har mark, massor, inmätning, vindkraft och inspektion med rapport. OrthoDrone har 3D av byggnader. GridDrone har elnät och järnväg. washdrone.se har tak som ska tvättas. Skriv inte att takinspektionen är "oberoende"
 - **Tjänster tillagda av ägaren 2026-12-22**: situationsplan och inmätt tomtkarta, eltermografering, digital tvilling. Nybyggnadskarta utfärdas av kommunen, skriv aldrig att vi gör den. SBF 1031 får bara nämnas som något som bekräftas i offerten
 - **Sökord**: en huvudsida per sökord. Startsidan äger drönarinspektion, takinspektion äger takbesiktning, ortssidorna äger takbesiktning + ort. Frågor på sajten ska vara riktiga frågor från Google, aldrig egna påhitt
-- **Ortssidor**: 28 orter i `src/lib/cities.ts`, tre upplägg i `CityPage.tsx`. Ortsfakta ska ha källa. Två ortssidor får dela högst 40 % text
+- **Ortssidor**: 28 orter i `src/lib/cities.ts`, tre upplägg i `CityPage.tsx`. Ortsfakta ska ha källa. Två ortssidor får dela högst 40 % text. Alla orter samlas på `/platser`, och grannorter länkas via `src/lib/city-links.ts`. En ny ort läggs in på båda ställena
 - **Försäkring**: Ansvarsförsäkrade
 - **Erfarenhet**: Ex-klassade zoner (bekräftat)
 - **Täckning**: Hela Sverige

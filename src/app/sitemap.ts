@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/', priority: 1.0, changeFrequency: 'weekly' as const },
     { path: '/hur-det-gar-till', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/priser', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/platser', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/forvaltningsavtal', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/ordlista', priority: 0.6, changeFrequency: 'monthly' as const },
     { path: '/om-oss', priority: 0.7, changeFrequency: 'monthly' as const },

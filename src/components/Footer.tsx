@@ -3,9 +3,9 @@ import {FooterTitle} from './FooterTitle'
 import Link from 'next/link'
 import { INSPECTION_LINKS, SURVEY_LINKS, REGION_LINKS, COMPANY_LINKS, CONTACT } from '@/lib/constants'
 
-/** Korta listor: hela menyn på varje sida gör sidorna onödigt lika. Alla tjänster och orter finns på startsidan. */
+/** Korta listor: hela menyn på varje sida gör sidorna onödigt lika. Alla tjänster finns på startsidan och alla orter på /platser. */
 const FOOTER_SERVICES = [...INSPECTION_LINKS.slice(0, 3), ...SURVEY_LINKS.slice(0, 2), { href: '/#tjanster', label: 'Alla tjänster' }]
-const FOOTER_REGIONS = [...REGION_LINKS.slice(0, 3), { href: '/#orter', label: 'Alla orter' }]
+const FOOTER_REGIONS = [...REGION_LINKS.slice(0, 4), { href: '/platser', label: 'Alla orter' }]
 
 export function Footer() {
   return (

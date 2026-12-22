@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { faqSchema, regionalServiceSchemaSv } from '@/lib/schema'
 import { cityPath, type City } from '@/lib/cities'
+import { nearbyCities } from '@/lib/city-links'
 import { Hero } from './Hero'
 import { TrustBar } from './TrustBar'
 import { CtaBand } from './CtaBand'
@@ -64,6 +65,10 @@ function Services({ city }: { city: City }) {
         ))}
       </ul>
       <p className="mt-5 text-dark-600">Vi arbetar även i {city.near}.</p>
+      <h3 className="mt-8 text-xl font-semibold text-dark-900">Närmaste orter</h3>
+      <ul className="mt-3 space-y-2">
+        {nearbyCities(city.slug).map(c => <li key={c.slug}><Link href={cityPath(c.slug)} className="link-inline">Takbesiktning i {c.name}</Link></li>)}
+      </ul>
     </div>
   )
 }
@@ -142,7 +147,7 @@ export function CityPage({ city }: { city: City }) {
   return (
     <>
       {schemas.map((schema, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />)}
-      <Breadcrumbs items={[{ name: 'Hem', url: '/' }, { name: city.name, url: cityPath(city.slug) }]} />
+      <Breadcrumbs items={[{ name: 'Hem', url: '/' }, { name: 'Orter', url: '/platser' }, { name: city.name, url: cityPath(city.slug) }]} />
       <Hero
         eyebrow={`Drönarinspektion i ${city.name}`}
         headline={`Takbesiktning i ${city.name} med drönare`}

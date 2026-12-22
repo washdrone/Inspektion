@@ -1,3 +1,4 @@
+import { PRIVACY_PATH, PRIVACY_VISIBLE } from '@/lib/privacy'
 import {FooterTitle} from './FooterTitle'
 import Link from 'next/link'
 import { SERVICE_LINKS, INDUSTRY_LINKS, REGION_LINKS, COMPANY_LINKS, CONTACT } from '@/lib/constants'
@@ -69,6 +70,7 @@ export function Footer() {
         </div>
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-xs text-dark-300">&copy; {new Date().getFullYear()} SurveyDrone. Alla rättigheter förbehållna.</p>
+          {PRIVACY_VISIBLE && <Link href={PRIVACY_PATH.sv} className="text-xs text-dark-300 underline transition-colors hover:text-accent-400">Integritetspolicy</Link>}
           <div className="flex items-center gap-1.5 text-xs text-dark-300">
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-accent-400" />
             EASA-certifierade fjärrpiloter &amp; ansvarsförsäkrade

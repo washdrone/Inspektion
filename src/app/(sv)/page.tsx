@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { createMetadata } from '@/lib/metadata'
 import { faqSchema } from '@/lib/schema'
-import { SERVICE_LINKS } from '@/lib/constants'
+import { REGION_LINKS, SERVICE_LINKS } from '@/lib/constants'
 import { Hero } from '@/components/Hero'
 import { TrustBar } from '@/components/TrustBar'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,8 +13,8 @@ import { CtaBand } from '@/components/CtaBand'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion och inmätning i Sverige',
-  description: 'Inspektera tak, fasader och solceller eller beställ inmätning och volymberäkning. SurveyDrone levererar beslutsunderlag i hela Sverige. Begär offert.',
+  title: 'Drönarinspektion och inmätning i hela Sverige',
+  description: 'Drönarinspektion av tak, fasader, solceller och industri, samt inmätning och volymberäkning. Ni får bilder och en tydlig rapport. Begär offert.',
   path: '/',
 })
 
@@ -34,8 +34,8 @@ export default function HomePage() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(homeFaqItems)) }} />
     <Hero
       eyebrow="Drönartjänster för företag och fastighetsägare"
-      headline="Drönarinspektion och inmätning för tydliga beslut"
-      subheadline="Undersök byggnader och anläggningar eller mät mark, upplag och byggområden. SurveyDrone levererar bilder, analyser och mätunderlag för underhåll, projektering och uppföljning i hela Sverige."
+      headline="Drönarinspektion och inmätning i hela Sverige"
+      subheadline="Vi inspekterar tak, fasader, solceller och industrianläggningar med drönare, och mäter in mark, upplag och byggområden. Ni får bilder, analys och en rapport att fatta beslut på."
       ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
       ctaSecondary={{ label: 'Hitta rätt tjänst', href: '#tjanster' }}
     />
@@ -58,6 +58,16 @@ export default function HomePage() {
         </div>
       </div>
     </section>
+    <div className="section-padding"><div className="container-content max-w-3xl">
+      <h2 className="text-heading-lg sm:text-display">Vad är en drönarinspektion?</h2>
+      <p className="mt-6 text-base leading-relaxed text-dark-600">Vid en drönarinspektion fotograferar en drönare tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
+      <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takinspektion</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadinspektion</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">solcellsinspektion</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termisk inspektion</Link>. Vill ni veta mer om metoden? Läs guiden <Link href="/kunskapsbank/vad-ar-dronarinspektion" className="link-inline">Vad är drönarinspektion?</Link></p>
+      <h3 className="mt-8 text-xl font-semibold text-dark-900">Drönarinspektion nära er</h3>
+      <p className="mt-3 text-base text-dark-600">Vi tar uppdrag i hela Sverige. Läs mer om orterna:</p>
+      <ul className="mt-4 flex flex-wrap gap-2">
+        {REGION_LINKS.map(link => <li key={link.href}><Link href={link.href} className="block rounded-lg border border-dark-200 bg-white px-4 py-2 text-sm font-semibold text-brand-700 hover:border-brand-500">{link.label}</Link></li>)}
+      </ul>
+    </div></div>
     <section className="section-padding section-muted">
       <div className="container-content">
         <h2 className="text-heading-lg sm:text-display">Från bilder och mätdata till nästa beslut</h2>

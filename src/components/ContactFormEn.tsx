@@ -3,6 +3,7 @@
 import { useState, FormEvent } from 'react'
 import { CONTACT_SERVICES, validService } from '@/lib/contact-services'
 import { trackEvent } from '@/lib/analytics'
+import { PRIVACY_PATH, PRIVACY_VISIBLE } from '@/lib/privacy'
 
 interface ContactFormEnProps {
   headline?: string
@@ -107,7 +108,7 @@ export function ContactFormEn({ headline, subtitle, serviceContext }: ContactFor
         <button type="submit" disabled={formState === 'submitting'} className="btn-primary w-full py-4 text-base disabled:cursor-not-allowed disabled:opacity-60">
           {formState === 'submitting' ? 'Sending...' : 'Send Enquiry'}
         </button>
-        <p className="text-center text-sm text-dark-600">We use these details to respond to your enquiry. Please do not include sensitive information.</p>
+        <p className="text-center text-sm text-dark-600">We use these details to respond to your enquiry. Please do not include sensitive information.{PRIVACY_VISIBLE && <> <a href={PRIVACY_PATH.en} className="underline">Read our privacy policy</a>.</>}</p>
       </form>
     </div>
   )

@@ -6,6 +6,7 @@ export const LANGUAGE_PAIRS: ReadonlyArray<{ sv: string; en: string }> = [
   { sv: '/ordlista', en: '/en/glossary' },
   { sv: '/om-oss', en: '/en/about' },
   { sv: '/kontakt', en: '/en/contact' },
+  { sv: '/integritetspolicy', en: '/en/privacy-policy' },
   { sv: '/kunskapsbank', en: '/en/knowledge-base' },
   { sv: '/kunskapsbank/vad-ar-dronarinspektion', en: '/en/knowledge-base/what-is-drone-inspection' },
   { sv: '/kunskapsbank/dronarinspektion-vs-traditionell-inspektion', en: '/en/knowledge-base/drone-inspection-vs-traditional-inspection' },

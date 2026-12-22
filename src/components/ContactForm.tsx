@@ -3,6 +3,7 @@
 import { useState, FormEvent } from 'react'
 import { CONTACT_SERVICES, validService } from '@/lib/contact-services'
 import { trackEvent } from '@/lib/analytics'
+import { PRIVACY_PATH, PRIVACY_VISIBLE } from '@/lib/privacy'
 
 interface ContactFormProps {
   headline?: string
@@ -108,10 +109,10 @@ export function ContactForm({ headline, subtitle, serviceContext }: ContactFormP
         <button type="submit" disabled={formState === 'submitting'} className="btn-primary w-full py-4 text-base disabled:cursor-not-allowed disabled:opacity-60">
           {formState === 'submitting' ? 'Skickar...' : 'Skicka förfrågan'}
         </button>
-        <p className="text-center text-sm text-dark-600">Vi använder uppgifterna för att besvara din förfrågan. Skicka inte känsliga uppgifter i formuläret.</p>
+        <p className="text-center text-sm text-dark-600">Vi använder uppgifterna för att besvara din förfrågan. Skicka inte känsliga uppgifter i formuläret.{PRIVACY_VISIBLE && <> <a href={PRIVACY_PATH.sv} className="underline">Läs vår integritetspolicy</a>.</>}</p>
       </form>
     </div>
   )
 }
 
-const tips:Record<string,string>={"termisk-inspektion":"Ange byggnadstyp och vilka delar som känns kalla.","fotogrammetri-3d-modell":"Ange ort, ungefärlig yta och vad punktmolnet ska användas till. Ta gärna med önskat filformat och krav på noggrannhet.","fasadinspektion":"Beskriv fasadmaterial och skadans läge.","volymberakning":"Ange antal upplag och om tidigare mätning finns.","solcellsinspektion":"Ange anläggningens storlek och vilket produktionsbortfall ni sett.","takinspektion":"Beskriv taktyp och när skadan upptäcktes.","fuktinspektion":"Markera var läckaget har synts.","industriinspektion":"Beskriv höjd och tillträdeskrav.","dronarinmatning":"Skicka mätkrav och områdesgräns.","3d-kartlaggning":"Beskriv etapper och önskade leveransdatum.","lidar-skanning":"Ange skogstyp och önskad detaljnivå.","markmodellering":"Ange användning och höjdsystem.","bim-underlag":"Beskriv vilka byggnadsdelar som behövs.","digital-tvilling":"Ange när modellen ska användas.","vindkraftinspektion":"Ange antal verk och tillgänglig tidigare dokumentation."}
+const tips:Record<string,string>={"termisk-inspektion":"Ange byggnadstyp och vilka delar som känns kalla.","fotogrammetri-3d-modell":"Ange ort, ungefärlig yta och vad punktmolnet ska användas till. Ta gärna med önskat filformat och krav på noggrannhet.","fasadinspektion":"Beskriv fasadmaterial och skadans läge.","volymberakning":"Ange antal upplag och om tidigare mätning finns.","solcellsinspektion":"Ange anläggningens storlek och vilket produktionsbortfall ni sett.","takinspektion":"Beskriv taktyp och när skadan upptäcktes.","fuktinspektion":"Markera var läckaget har synts.","industriinspektion":"Beskriv höjd och tillträdeskrav.","dronarinmatning":"Skicka mätkrav och områdesgräns.","3d-kartlaggning":"Beskriv etapper och önskade leveransdatum.","lidar-skanning":"Ange skogstyp och önskad detaljnivå.","markmodellering":"Ange användning och höjdsystem.","bim-underlag":"Beskriv vilka byggnadsdelar som behövs.","digital-tvilling":"Ange när modellen ska användas.","vindkraftinspektion":"Ange antal verk och tillgänglig tidigare dokumentation."}

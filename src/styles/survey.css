@@ -938,3 +938,5 @@ body main .section-padding .text-xs:not(button){font-size:.875rem!important}
 /* Keep the existing focal point when the hero is served as a responsive image. */
 .front .coverPhoto{--sd-cover-position:center 25%}
 @media(max-width:600px){.front .coverPhoto{--sd-cover-position:66% 50%}}
+body>div[role=dialog]{padding:20px!important}
+body>div[role=dialog] p{color:#fff!important}

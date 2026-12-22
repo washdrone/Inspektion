@@ -5,6 +5,7 @@ const nextConfig = {
     formats: ['image/avif', 'image/webp'],
   },
   poweredByHeader: false,
+  env: { SITE_ENV: process.env.VERCEL_ENV || '' },
   async redirects() {
     return [
       {

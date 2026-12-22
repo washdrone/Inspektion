@@ -119,7 +119,7 @@ function Kust({ city }: { city: City }) {
       </div></div>
       <div className="section-padding"><div className="container-content mx-auto max-w-3xl space-y-12">
         <Text h={`Värmebilder i ${city.name}`} t={[city.termo]} />
-        <Text h="Vad kostar det?" t={[`Tak från ${PRICE_SV.takLiten} och fasad på cirka 3 000 m² från ${PRICE_SV.fasadLiten}, exklusive moms.`]} />
+        <Text h="Pris fasad" t={[`Fasad på cirka 3 000 m²: från ${PRICE_SV.fasadLiten}.`]} />
         <Services city={city} />
       </div></div>
     </>

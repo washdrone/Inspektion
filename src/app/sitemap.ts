@@ -4,6 +4,7 @@ import { languagePairFor } from '@/lib/i18n'
 import { ARTICLES } from '@/lib/articles'
 import { ARTICLES_EN } from '@/lib/articles-en'
 import { CITIES, cityPath } from '@/lib/cities'
+import { CITIES_MODIFIED, LAST_MODIFIED } from '@/lib/lastmod'
 
 function urlFor(path: string): string {
   return path === '/' ? BASE_URL : `${BASE_URL}${path}`
@@ -17,6 +18,13 @@ function languagesFor(path: string): Record<string, string> | undefined {
     en: urlFor(pair.en),
     'x-default': urlFor(pair.sv),
   }
+}
+
+const DATES: Record<string, string> = {
+  ...LAST_MODIFIED,
+  ...Object.fromEntries(ARTICLES.map((a) => [`/kunskapsbank/${a.slug}`, a.dateModified])),
+  ...Object.fromEntries(ARTICLES_EN.map((a) => [`/en/knowledge-base/${a.slug}`, a.dateModified])),
+  ...Object.fromEntries(CITIES.map((c) => [cityPath(c.slug), CITIES_MODIFIED])),
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -41,7 +49,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/tjanster/dronarinmatning', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/tjanster/volymberakning', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/tjanster/fotogrammetri-3d-modell', priority: 0.9, changeFrequency: 'monthly' as const },
+    { path: '/tjanster/inmatning', priority: 0.9, changeFrequency: 'monthly' as const },
     // Services
+    { path: '/tjanster/dronarinspektion', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/tjanster/takinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/fasadinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/solcellsinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
@@ -119,6 +129,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const languages = languagesFor(route.path)
     return {
       url: urlFor(route.path),
+      ...(DATES[route.path] ? { lastModified: DATES[route.path] } : {}),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
       ...(languages ? { alternates: { languages } } : {}),

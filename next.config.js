@@ -12,6 +12,7 @@ const nextConfig = {
       { source: '/fasadinspektion', destination: '/tjanster/fasadinspektion', permanent: true },
       { source: '/solcellsinspektion', destination: '/tjanster/solcellsinspektion', permanent: true },
       { source: '/termisk-inspektion', destination: '/tjanster/termisk-inspektion', permanent: true },
+      { source: '/kunskapsbank/vad-ar-en-digital-tvilling', destination: '/tjanster/digital-tvilling', permanent: true },
       { source: '/vad-kostar-dronarinspektion', destination: '/priser', permanent: true },
       {
         source: '/inspektioner-med-dronare',

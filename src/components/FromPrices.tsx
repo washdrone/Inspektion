@@ -1,7 +1,7 @@
 /** Från-priser exkl. moms. Underlag: skickade och utförda offerter 2026. Ändra beloppen här. Sök även efter beloppen i metadata och i kunskapsbanken, där de står som text. */
 const PRICES = [
-  { sv: 'Takbesiktning med drönare', en: 'Roof inspection', sizes: [{ sv: 'Tak på ca 1 000 m²', en: 'Roof of about 1,000 m²', from: 11000 }, { sv: 'Tak på ca 10 000 m²', en: 'Roof of about 10,000 m²', from: 45000 }] },
-  { sv: 'Fasadbesiktning med drönare', en: 'Facade inspection', sizes: [{ sv: 'Fasad på ca 3 000 m²', en: 'Facade of about 3,000 m²', from: 14000 }, { sv: 'Fasad på ca 7 000 m²', en: 'Facade of about 7,000 m²', from: 30000 }] },
+  { sv: 'Takbesiktning', en: 'Roof inspection', sizes: [{ sv: 'Tak upp till ca 1 000 m²', en: 'Roof of about 1,000 m²', from: 11000 }, { sv: 'Tak på ca 10 000 m²', en: 'Roof of about 10,000 m²', from: 45000 }] },
+  { sv: 'Fasadbesiktning', en: 'Facade inspection', sizes: [{ sv: 'Fasad på ca 3 000 m²', en: 'Facade of about 3,000 m²', from: 14000 }, { sv: 'Fasad på ca 7 000 m²', en: 'Facade of about 7,000 m²', from: 30000 }] },
   { sv: 'Termografering av byggnader', en: 'Building thermography', sizes: [{ sv: 'Byggnad med ca 1 000 m² tak och fasad', en: 'Building with about 1,000 m² of roof and facade', from: 12000 }] },
   { sv: 'Termografering av solceller', en: 'Solar panel thermography', sizes: [{ sv: 'Anläggning på ca 500 kWp', en: 'System of about 500 kWp', from: 25000 }] },
   { sv: 'Inspektion av rotorblad', en: 'Rotor blade inspection', sizes: [{ sv: 'Två vindkraftverk', en: 'Two wind turbines', from: 13000 }] },

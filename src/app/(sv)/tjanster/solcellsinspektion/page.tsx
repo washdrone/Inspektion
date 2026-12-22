@@ -36,6 +36,12 @@ const answers: ArticleSection[] = [
     ],
   },
   {
+    heading: "Det här ingår inte",
+    blocks: [
+      { type: 'p', text: "Vi mäter inte i elanläggningen och godkänner inte en ny installation. Vill ni ha en slutbesiktning av installatörens arbete, eller en kontroll av kablar och växelriktare, behövs en besiktningsman eller behörig elinstallatör. Våra bilder kan användas som underlag." },
+    ],
+  },
+  {
     heading: "Pris på besiktning av solceller",
     blocks: [
       { type: 'p', text: `Termografering av en anläggning på cirka 500 kWp kostar från ${PRICE_SV.sol} exklusive moms. Storlek, läge och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
@@ -134,7 +140,7 @@ export default function SolcellsinspektionPage() {
 
       <Hero
         headline="Besiktning av solceller med värmekamera"
-        subheadline="Vi kombinerar termiska och visuella bilder för att dokumentera temperaturavvikelser och synliga brister i solcellsanläggningar. Ni får en rapport med markerade fynd och rekommenderad uppföljning som hjälper driftorganisationen att prioritera fortsatt felsökning."
+        subheadline={`Från ${PRICE_SV.sol} exklusive moms för en anläggning på cirka 500 kWp. Värmebilder från drönare visar vilka paneler som avviker. Ni får en rapport med varje fynd utmärkt, så att elektrikern kan gå direkt till rätt panel.`}
         ctaPrimary={{ label: "Begär offert på solcellsinspektion", href: '/kontakt?service=solcellsinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

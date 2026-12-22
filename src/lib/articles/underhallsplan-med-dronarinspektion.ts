@@ -20,6 +20,19 @@ export const underhallsplanMedDronarinspektion: Article = {
       ],
     },
     {
+      heading: 'Hur gör man en underhållsplan för brf?',
+      blocks: [
+        { type: 'list', ordered: true, items: [
+          'Lista byggnadens delar: tak, fasad, fönster, balkonger, stammar, ventilation och mark.',
+          'Bedöm skicket på varje del. Använd bilder, protokoll och tidigare fakturor.',
+          'Skriv vad som behöver göras, vilket år och ungefär vad det kostar.',
+          'Räkna ihop kostnaden per år och jämför med föreningens sparande.',
+          'Gå igenom planen varje år och ändra när något har åtgärdats eller blivit sämre.',
+        ] },
+        { type: 'p', text: 'Tak och fasad är svårast att bedöma från marken. Där hjälper en [takbesiktning](/tjanster/takinspektion) eller [fasadbesiktning](/tjanster/fasadinspektion). Insidan, stammar och ventilation behöver bedömas av någon annan.' },
+      ],
+    },
+    {
       heading: 'Problemet med schablonbaserade planer',
       blocks: [
         {

@@ -16,8 +16,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Fasadbesiktning med drönare – pris och skador",
-  description: "Fasadbesiktning med drönare från 14 000 kr exkl. moms. Se sprickor, lös puts och fogskador på nära håll, utan ställning. Rapport för brf och förvaltare.",
+  title: "Fasadbesiktning för brf – pris och vanliga skador",
+  description: "Fasadbesiktning från 14 000 kr exkl. moms för cirka 3 000 m². Se sprickor, lös puts och fogskador utan ställning. Rapport för brf och förvaltare.",
   path: '/tjanster/fasadinspektion',
 })
 
@@ -106,7 +106,7 @@ export default function FasadinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Fasadbesiktning med drönare',
+              name: 'Fasadbesiktning',
               description:
                 'Professionell fasadinspektion med drönare. Identifiera sprickor, fuktskador och putssläpp utan ställning.',
               url: '/tjanster/fasadinspektion',
@@ -129,8 +129,9 @@ export default function FasadinspektionPage() {
       />
 
       <Hero
-        headline="Fasadbesiktning med drönare"
-        subheadline="Sprickor högt upp syns sällan från marken. Vi fotograferar hela fasaden på nära håll och märker ut skadorna. Ställning behöver bara byggas där något ska lagas."
+        eyebrow="För brf och fastighetsägare"
+        headline="Fasadbesiktning"
+        subheadline={`Från ${PRICE_SV.fasadLiten} exklusive moms för cirka 3 000 m². Vi fotograferar hela fasaden på nära håll med drönare och märker ut skadorna. Då behöver ställning bara byggas där något ska lagas.`}
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=fasadinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

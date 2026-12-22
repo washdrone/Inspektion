@@ -2,14 +2,14 @@ import type { Article } from './types'
 
 export const vadArDronarinspektion: Article = {
   slug: 'vad-ar-dronarinspektion',
-  title: 'Vad är drönarinspektion? En komplett guide',
-  metaTitle: 'Vad är drönarinspektion? Komplett guide',
-  metaDescription: 'Vad är drönarinspektion? Läs hur kameror dokumenterar skicket på byggnader, vad bilderna visar och när en närmare kontroll behövs.',
+  title: 'Vad kan man inspektera från luften?',
+  metaTitle: 'Vad kan man inspektera från luften? Guide',
+  metaDescription: 'Tak, fasader, solceller, skorstenar och mark. Läs vad bilder från luften visar, vad de inte visar och när en närmare kontroll behövs.',
   description:
     'Drönarinspektion innebär att en drönare med kamera dokumenterar skicket på tak, fasader, solceller eller anläggningar. Lär dig hur metoden fungerar, när den passar och vad du får ut.',
   category: 'Grunder & metoder',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Drönarinspektion innebär att en fjärrstyrd drönare utrustad med högupplöst kamera — och ofta även termisk kamera — flyger över eller längs ett objekt och dokumenterar dess skick. Metoden används för tak, fasader, solcellsanläggningar, industrianläggningar och infrastruktur, och ger detaljerat bildunderlag utan ställning, skylift eller riskfyllt arbete på höjd.',
   sections: [
@@ -32,7 +32,7 @@ export const vadArDronarinspektion: Article = {
         },
         {
           type: 'p',
-          text: 'Hela processen beskrivs steg för steg på sidan [Hur det går till](/hur-det-gar-till).',
+          text: 'Hela processen beskrivs steg för steg på sidan [Hur det går till](/hur-det-gar-till). Pris och beställning finns på sidan om [drönarinspektion](/tjanster/dronarinspektion).',
         },
       ],
     },

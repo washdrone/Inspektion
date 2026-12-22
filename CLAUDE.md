@@ -30,8 +30,11 @@ Följande är verifierat och kan användas fritt:
 - **Termografi**: Certifierad termograför finns (ägaren 2026-12-22). Ange inte nivå eller norm, det är inte bekräftat
 - **Gränser mot systersajterna** (ägaren 2026-12-22): SurveyDrone har mark, massor, inmätning, vindkraft och inspektion med rapport. OrthoDrone har 3D av byggnader. GridDrone har elnät och järnväg. washdrone.se har tak som ska tvättas. Skriv inte att takinspektionen är "oberoende"
 - **Tjänster tillagda av ägaren 2026-12-22**: situationsplan och inmätt tomtkarta, eltermografering, digital tvilling. Nybyggnadskarta utfärdas av kommunen, skriv aldrig att vi gör den. SBF 1031 får bara nämnas som något som bekräftas i offerten
-- **Sökord**: en huvudsida per sökord. Startsidan äger drönarinspektion, takinspektion äger takbesiktning, ortssidorna äger takbesiktning + ort. Frågor på sajten ska vara riktiga frågor från Google, aldrig egna påhitt
+- **Sökord**: en huvudsida per sökord. Två spår (ägaren 2026-12-22): cirka 70 % ord utan drönare, 30 % med. Startsidan och tjänstesidorna börjar med tjänsten, aldrig med drönaren. `/tjanster/dronarinspektion` äger drönarinspektion, takinspektion äger takbesiktning, ortssidorna äger takbesiktning + ort. Metodsidor: guiderna sa-gar-en-takinspektion-till (takbesiktning med drönare) och sa-fungerar-termografi-med-dronare (termografering med drönare). `/tjanster/inmatning` äger inmätning, dronarinmatning äger inmätning med drönare. Undantag: volymberakning bär både volymberäkning och volymberäkning med drönare, omprövas 2027-01-19. Frågor på sajten ska vara riktiga frågor från Google, aldrig egna påhitt
 - **Ortssidor**: 28 orter i `src/lib/cities.ts`, tre upplägg i `CityPage.tsx`. Ortsfakta ska ha källa. Två ortssidor får dela högst 40 % text. Alla orter samlas på `/platser`, och grannorter länkas via `src/lib/city-links.ts`. En ny ort läggs in på båda ställena
+- **Besiktningscertifikat**: Inga (inte SBR, RISE eller Kiwa), ägaren 2026-12-22. Skriv aldrig att vi har det
+- **Pris mindre tak**: från 11 000 kr gäller tak upp till cirka 1 000 m² (ägaren 2026-12-22)
+- **Sidkartan**: datum per sida i `src/lib/lastmod.ts`. Ändras bara när innehållet ändras
 - **Försäkring**: Ansvarsförsäkrade
 - **Erfarenhet**: Ex-klassade zoner (bekräftat)
 - **Täckning**: Hela Sverige

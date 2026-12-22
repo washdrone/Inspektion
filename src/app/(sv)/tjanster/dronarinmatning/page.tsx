@@ -16,7 +16,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Inmätning med drönare i SWEREF 99 – hela Sverige",
+  title: "Inmätning med drönare i SWEREF 99",
   description: "Inmätning med drönare av mark, schakt och byggplatser. Punktmoln, DWG och terrängmodell i SWEREF 99 och RH 2000. Begär offert.",
   path: '/tjanster/dronarinmatning',
 })
@@ -42,7 +42,7 @@ const answers: ArticleSection[] = [
   {
     heading: "När det behövs mätning från marken",
     blocks: [
-      { type: 'p', text: "Kameran ser bara det som syns från luften. Skarpa kanter, brunnar, ledningar i öppna schakt och detaljer med höga krav behöver ofta mätas in med GNSS eller totalstation. Är marken bevuxen är [LiDAR](/tjanster/lidar-skanning) ett bättre val." },
+      { type: 'p', text: "Kameran ser bara det som syns från luften. Skarpa kanter, brunnar, ledningar i öppna schakt och detaljer med höga krav behöver ofta mätas in med GNSS eller totalstation. Är marken bevuxen är [LiDAR](/tjanster/lidar-skanning) ett bättre val. Är ni osäkra på vilken metod som passar? Läs om [inmätning av mark och byggnader](/tjanster/inmatning)." },
     ],
   },
   {
@@ -123,7 +123,7 @@ export default function DronarinmatningPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Inmätning', url: '/tjanster/dronarinmatning' },
+          { name: 'Inmätning med drönare', url: '/tjanster/dronarinmatning' },
         ]}
       />
 

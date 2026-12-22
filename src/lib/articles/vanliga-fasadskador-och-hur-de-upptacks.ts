@@ -20,7 +20,7 @@ export const vanligaFasadskador: Article = {
       ],
     },
     {
-      heading: "Hur åtgärdar man sprickor i fasaden?",
+      heading: "Hur åtgärdar jag sprickor i fasaden?",
       blocks: [
         { type: 'p', text: "Ta reda på orsaken först. En fin krympspricka i putsen kan ofta lagas på ytan. Beror sprickan på sättningar, fukt eller rostande armering kommer den tillbaka om inte orsaken åtgärdas." },
         { type: 'p', text: "Följ sprickan en tid om ni är osäkra: fotografera, notera datum och mät bredden. Låt en sakkunnig bedöma sprickor som växer, går genom väggen eller sitter vid balkonger och bärande delar." },

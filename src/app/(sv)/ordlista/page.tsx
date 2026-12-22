@@ -4,9 +4,9 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CtaBand } from '@/components/CtaBand'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Ordlista — Termer inom drönarinspektion',
+  title: 'Ordlista – besiktning, termografering och mätning',
   description:
-    'Förklaringar av vanliga termer inom drönarinspektion och termisk analys: hotspot, IRT, radiometrisk kamera, NDVI, ortofoto, fotogrammetri, PDRA S-01 med mera.',
+    'Förklaringar av vanliga ord inom besiktning, termografering och mätning: hotspot, IRT, radiometrisk kamera, NDVI, ortofoto, fotogrammetri, PDRA S-01 med mera.',
   path: '/ordlista',
 })
 
@@ -107,10 +107,10 @@ export default function OrdlistaPage() {
         <div className="container-content">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="page-heading">
-              Ordlista — Termer inom drönarinspektion
+              Ordlista
             </h1>
             <p className="mt-4 text-lg text-dark-500">
-              Korta förklaringar av vanliga begrepp inom drönarinspektion och termisk analys,
+              Korta förklaringar av vanliga begrepp inom besiktning, termografering och mätning,
               skrivna för beslutsfattare — inte ingenjörer.
             </p>
           </div>

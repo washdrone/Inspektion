@@ -8,7 +8,7 @@ import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Förvaltningsavtal — Löpande drönarinspektion',
+  title: 'Avtal för återkommande besiktning av fastigheter',
   description:
     'Med förvaltningsavtal från SurveyDrone får BRF:er och fastighetsbolag förbokade inspektioner till fast pris och kan jämföra skador över tid.',
   path: '/forvaltningsavtal',
@@ -56,7 +56,7 @@ export default function ForvaltningsavtalPage() {
         <div className="container-content">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="page-heading">
-              Förvaltningsavtal för löpande inspektion
+              Återkommande besiktning
             </h1>
             <p className="mt-4 text-lg text-dark-500">
               Avvikelser syns bäst över tid. Samma fastighet inspekterad tre år i rad berättar en historia

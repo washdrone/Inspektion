@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import { createMetadata } from '@/lib/metadata'
 import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
+import type { ArticleSection } from '@/lib/articles/types'
+import { AnswerSections } from '@/components/AnswerSections'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -18,11 +20,48 @@ export const metadata: Metadata = createMetadata({
   path: '/tjanster/digital-tvilling',
 })
 
+const answers: ArticleSection[] = [
+  {
+    heading: 'Hur skapar man en digital tvilling?',
+    blocks: [
+      { type: 'list', ordered: true, items: [
+        '**Bestäm vad den ska svara på.** Det avgör vad som mäts och hur ofta.',
+        '**Mät in objektet.** Första mätningen blir utgångsläget, i ett bestämt koordinatsystem.',
+        '**Bygg modellen.** Bilderna blir 3D-modell, punktmoln och ortofoto.',
+        '**Koppla på information.** Ritningar, driftdata och sensorer kopplas på av er eller er systemleverantör.',
+        '**Mät om.** Varje ny mätning läggs ovanpå den förra, så att skillnaden syns.',
+      ] },
+      { type: 'p', text: 'Vi gör inmätningen, modellen och de återkommande mätningarna. Bestäm också vem hos er som äger tvillingen, annars slutar den uppdateras.' },
+    ],
+  },
+  {
+    heading: 'Vad en digital tvilling används till',
+    blocks: [
+      { type: 'list', items: [
+        '**Förvaltning:** följ skicket på tak, fasad och mark mellan besiktningarna.',
+        '**Byggen:** stäm av framdriften mot tidplanen. Se [fotodokumentation av byggprojekt](/kunskapsbank/byggdokumentation-med-dronare).',
+        '**Ombyggnad:** ta ut nuläget som [BIM-underlag](/tjanster/bim-underlag).',
+        '**Samarbete:** beställare, projektör och entreprenör utgår från samma bild.',
+      ] },
+    ],
+  },
+]
+
 const faqItems = [
   {
-    question: 'Vad är en digital tvilling?',
+    question: 'Är en digital tvilling samma sak som en BIM-modell?',
     answer:
-      'En digital tvilling är en digital, måttriktig kopia av en byggnad eller anläggning som hålls uppdaterad över tid. Den byggs om vid återkommande flygningar så att den speglar nuläget i stället för att frysa ett enda tillfälle. Varje uppdatering sparas, vilket gör att objektets utveckling går att följa datum för datum.',
+      'Nej. En BIM-modell beskriver byggdelar med egenskaper, ofta för något som ska byggas. En digital tvilling utgår från inmätt verklighet och visar hur objektet ser ut vid varje mättillfälle. De kompletterar varandra.',
+  },
+  {
+    question: 'Behöver man dyr programvara för att titta på den?',
+    answer:
+      'Nej, inte för att se den. Materialet kan levereras i en visning som öppnas i vanlig webbläsare. För att arbeta vidare med mätdata i projektering krävs CAD- eller BIM-program.',
+  },
+  {
+    question: 'Passar en digital tvilling för mindre fastigheter?',
+    answer:
+      'Det beror mer på hur snabbt objektet förändras än på storleken. Ett litet hus som byggs om har nytta av återkommande mätning. En stor anläggning som sällan ändras klarar sig ofta med en enda dokumentation.',
   },
   {
     question: 'Vad skiljer den från en vanlig 3D-modell?',
@@ -108,6 +147,8 @@ export default function DigitalTvillingPage() {
           'Hela Sverige',
         ]}
       />
+
+      <AnswerSections sections={answers} />
 
       <BenefitsGrid
         headline="Varför en digital tvilling?"
@@ -253,7 +294,6 @@ export default function DigitalTvillingPage() {
 
       <KnowledgeLinks
         slugs={[
-          'vad-ar-en-digital-tvilling',
           'byggdokumentation-med-dronare',
           '3d-modeller-av-byggnader-anvandningsomraden',
         ]}

@@ -5,6 +5,7 @@ import { createMetadata } from '@/lib/metadata'
 import { faqSchema } from '@/lib/schema'
 import { INSPECTION_LINKS, REGION_LINKS, SURVEY_LINKS } from '@/lib/constants'
 import { Hero } from '@/components/Hero'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { ProcessSteps } from '@/components/ProcessSteps'
 import { Testimonials } from '@/components/Testimonials'
@@ -13,8 +14,8 @@ import { CtaBand } from '@/components/CtaBand'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion i hela Sverige – tak och fasad',
-  description: 'Drönarinspektion av tak, fasad och solceller, termografering och inmätning. Takbesiktning från 11 000 kr exkl. moms. Hela Sverige. Begär offert.',
+  title: 'Besiktning, termografering och inmätning i hela Sverige',
+  description: 'Besiktning av tak, fasad och solceller, termografering och inmätning av mark. Takbesiktning från 11 000 kr exkl. moms. Hela Sverige. Begär offert.',
   path: '/',
 })
 
@@ -31,9 +32,9 @@ export default function HomePage() {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(homeFaqItems)) }} />
     <Hero
-      eyebrow="Drönartjänster för företag och fastighetsägare"
-      headline="Drönarinspektion i hela Sverige"
-      subheadline="Takbesiktning, termografering och fasadbesiktning utan ställning. Vi mäter också in mark, upplag och byggen. Ni får bilder, markerade skador och en rapport att fatta beslut på."
+      eyebrow="För brf, fastighetsägare och byggföretag"
+      headline="Tak, fasad och mark: besiktning, termografering och inmätning"
+      subheadline={`Takbesiktning från ${PRICE_SV.takLiten} exklusive moms. Vi arbetar med drönare, så ställning behövs sällan för själva kontrollen. Ni får bilder, markerade skador och en rapport att fatta beslut på, i hela Sverige.`}
       ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
       ctaSecondary={{ label: 'Hitta rätt tjänst', href: '#tjanster' }}
     />
@@ -57,10 +58,10 @@ export default function HomePage() {
       </div>
     </section>
     <div className="section-padding"><div className="container-content max-w-3xl">
-      <h2 className="text-heading-lg sm:text-display">Vad är en drönarinspektion?</h2>
-      <p className="mt-6 text-base leading-relaxed text-dark-600">Vid en drönarinspektion, ibland kallad drönarbesiktning, fotograferar en drönare tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
-      <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takbesiktning</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadbesiktning</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">besiktning av solceller</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termografering</Link>. Vill ni veta mer om metoden? Läs guiden <Link href="/kunskapsbank/vad-ar-dronarinspektion" className="link-inline">Vad är drönarinspektion?</Link></p>
-      <h3 id="orter" className="mt-8 scroll-mt-28 text-xl font-semibold text-dark-900">Takbesiktning och drönarinspektion på er ort</h3>
+      <h2 className="text-heading-lg sm:text-display">Så kontrollerar vi utan ställning</h2>
+      <p className="mt-6 text-base leading-relaxed text-dark-600">En drönare fotograferar tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
+      <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takbesiktning</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadbesiktning</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">besiktning av solceller</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termografering</Link>. Vill ni veta mer om metoden? Läs om <Link href="/tjanster/dronarinspektion" className="link-inline">drönarinspektion</Link>.</p>
+      <h3 id="orter" className="mt-8 scroll-mt-28 text-xl font-semibold text-dark-900">Takbesiktning på er ort</h3>
       <p className="mt-3 text-base text-dark-600">Vi tar uppdrag i hela Sverige. Läs mer om orterna:</p>
       <ul className="mt-4 flex flex-wrap gap-2">
         {REGION_LINKS.map(link => <li key={link.href}><Link href={link.href} className="block rounded-lg border border-dark-200 bg-white px-4 py-2 text-sm font-semibold text-brand-700 hover:border-brand-500">{link.label}</Link></li>)}

@@ -5,9 +5,9 @@ import { ContactForm } from '@/components/ContactForm'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Begär offert på drönarinspektion och inmätning',
+  title: 'Begär offert på besiktning och inmätning',
   description:
-    'Begär offert på drönarinspektion, inmätning eller volymberäkning. Beskriv objekt, ort och önskad leverans. SurveyDrone arbetar i hela Sverige.',
+    'Begär offert på takbesiktning, termografering, inmätning eller volymberäkning. Beskriv objekt, ort och önskad leverans. SurveyDrone arbetar i hela Sverige.',
   path: '/kontakt',
 })
 

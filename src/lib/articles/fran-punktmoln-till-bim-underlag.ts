@@ -148,7 +148,6 @@ export const franPunktmolnTillBimUnderlag: Article = {
   ],
   relatedArticles: [
     'lidar-eller-fotogrammetri',
-    'vad-ar-en-digital-tvilling',
     '3d-modeller-av-byggnader-anvandningsomraden',
   ],
 }

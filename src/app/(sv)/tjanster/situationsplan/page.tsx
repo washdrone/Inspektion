@@ -29,6 +29,17 @@ const sections: ArticleSection[] = [
     ],
   },
   {
+    heading: 'Checklista innan ni lämnar in situationsplanen',
+    blocks: [{ type: 'list', items: [
+      'Ritningen ligger på rätt karta från kommunen, inte på en skärmbild.',
+      'Skalan är utskriven och stämmer när ritningen skrivs ut.',
+      'Norrpil finns med.',
+      'Det nya är tydligt skilt från det som redan står på tomten.',
+      'Avstånden till tomtgränsen är måttsatta vinkelrätt.',
+      'Fastighetsbeteckning, datum och vem som har ritat står på ritningen.',
+    ] }],
+  },
+  {
     heading: 'Vad innebär en nybyggnadskarta?',
     blocks: [{ type: 'p', text: 'Det är en officiell karta över fastigheten med gränser, höjder och planbestämmelser. Kommunen tar fram den. Situationsplanen ritas ovanpå den.' }],
   },
@@ -132,7 +143,7 @@ const sections: ArticleSection[] = [
       },
       {
         "type": "p",
-        "text": "Större områden och byggplatser hanteras som [inmätning med drönare](/tjanster/dronarinmatning)."
+        "text": "Större områden och byggplatser hanteras som [inmätning av mark](/tjanster/inmatning)."
       }
     ]
   }
@@ -141,7 +152,7 @@ const sections: ArticleSection[] = [
 const related = [
   {
     "title": "Inmätning",
-    "href": "/tjanster/dronarinmatning",
+    "href": "/tjanster/inmatning",
     "description": "Större områden, schakt och byggplatser."
   },
   {

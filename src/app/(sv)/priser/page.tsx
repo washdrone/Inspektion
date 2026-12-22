@@ -10,9 +10,9 @@ import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Vad kostar en drönarinspektion? Priser',
+  title: 'Priser på besiktning, termografering och inmätning',
   description:
-    'Tak från 11 000 kr, fasad från 14 000 kr och solceller från 25 000 kr exkl. moms. Se exempel med storlek och vad som ingår i priset.',
+    'Tak från 11 000 kr, fasad från 14 000 kr och termografering från 12 000 kr exkl. moms. Se exempel med storlek och vad som ingår i priset.',
   path: '/priser',
 })
 
@@ -82,11 +82,11 @@ export default function PriserPage() {
       <section className="section-padding">
         <div className="container-content text-center">
           <h1 className="page-heading">
-            Vad kostar en drönarinspektion?
+            Priser
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-lg text-dark-500">
-            Inspektion av ett tak på cirka 1&nbsp;000&nbsp;m² kostar från {PRICE_SV.takLiten} och av en
-            fasad på cirka 3&nbsp;000&nbsp;m² från {PRICE_SV.fasadLiten}, exklusive moms. Slutpriset beror på
+            Takbesiktning kostar från {PRICE_SV.takLiten} för upp till cirka 1&nbsp;000&nbsp;m². Fasadbesiktning kostar från{' '}
+            {PRICE_SV.fasadLiten} för cirka 3&nbsp;000&nbsp;m² och termografering från {PRICE_SV.termo}, exklusive moms. Slutpriset beror på
             uppdraget och vad leveransen ska innehålla.
           </p>
         </div>

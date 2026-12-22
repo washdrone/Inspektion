@@ -12,10 +12,11 @@ export const INSPECTION_LINKS = [
   { href: '/tjanster/eltermografering', label: 'Eltermografering' },
   { href: '/tjanster/industriinspektion', label: 'Industriinspektion' },
   { href: '/tjanster/vindkraftinspektion', label: 'Vindkraft' },
+  { href: '/tjanster/dronarinspektion', label: 'Drönarinspektion' },
 ] as const
 
 export const SURVEY_LINKS = [
-  { href: '/tjanster/dronarinmatning', label: 'Inmätning' },
+  { href: '/tjanster/inmatning', label: 'Inmätning' },
   { href: '/tjanster/situationsplan', label: 'Situationsplan och tomtkarta' },
   { href: '/tjanster/volymberakning', label: 'Volymberäkning' },
   { href: '/tjanster/fotogrammetri-3d-modell', label: 'Punktmoln och 3D-modell' },
@@ -24,6 +25,7 @@ export const SURVEY_LINKS = [
   { href: '/tjanster/markmodellering', label: 'Terrängmodell' },
   { href: '/tjanster/bim-underlag', label: 'BIM-underlag' },
   { href: '/tjanster/digital-tvilling', label: 'Digital tvilling' },
+  { href: '/tjanster/dronarinmatning', label: 'Drönarinmätning' },
 ] as const
 
 export const SERVICE_LINKS = [...INSPECTION_LINKS, ...SURVEY_LINKS]

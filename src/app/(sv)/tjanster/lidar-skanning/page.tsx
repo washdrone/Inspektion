@@ -21,7 +21,7 @@ export const metadata: Metadata = createMetadata({
 
 const faqItems = [
   {
-    question: 'Vad är LiDAR-skanning med drönare?',
+    question: 'Hur fungerar en LiDAR?',
     answer:
       'LiDAR står för Light Detection and Ranging. Sensorn skickar ut laserpulser och mäter tiden tills reflexen kommer tillbaka, vilket ger avståndet till varje träffpunkt. Tillsammans med drönarens position och sensorns riktning räknas varje mätning om till en 3D-koordinat. Resultatet blir ett punktmoln som byggts av direkta avståndsmätningar i stället för av beräkningar ur fotografier.',
   },

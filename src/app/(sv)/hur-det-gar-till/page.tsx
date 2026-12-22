@@ -7,9 +7,9 @@ import { CtaBand } from '@/components/CtaBand'
 import { faqSchema } from '@/lib/schema'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Hur det går till — Drönarinspektion steg för steg',
+  title: 'Hur det går till – från offert till rapport',
   description:
-    'Från offertförfrågan till färdig rapport. Se hur en drönarinspektion med SurveyDrone går till i fem enkla steg. Ni behöver inte vara på plats.',
+    'Från offertförfrågan till färdig rapport. Se hur en besiktning eller mätning går till i fem steg. Ni behöver inte vara på plats.',
   path: '/hur-det-gar-till',
 })
 
@@ -92,7 +92,7 @@ export default function HurDetGarTillPage() {
         <div className="container-content">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="page-heading">
-              Hur en drönarinspektion går till
+              Hur det går till
             </h1>
             <p className="mt-4 text-lg text-dark-500">
               Från offertförfrågan till färdig rapport — fem tydliga steg. Vi hanterar allt från

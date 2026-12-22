@@ -15,8 +15,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Läckande tak och fukt – hitta skadan med drönare",
-  description: "Läcker taket? Bilder och värmebilder från drönare ringar in var vattnet kan ta sig in. Underlag för takläggare och försäkringsbolag. Hela Sverige.",
+  title: "Takläckage och fukt – hitta skadan",
+  description: "Takläckage? Bilder och värmebilder från drönare ringar in var vattnet kan ta sig in. Underlag för takläggare och försäkringsbolag. Hela Sverige.",
   path: '/tjanster/fuktinspektion',
 })
 
@@ -30,6 +30,13 @@ const answers: ArticleSection[] = [
         "**Kondens:** fläcken kommer tillbaka när det är kallt, ofta vid dålig ventilation.",
         "**Rör:** fläcken växer oavsett väder.",
       ] },
+    ],
+  },
+  {
+    heading: "Täcker min hemförsäkring takläckage?",
+    blocks: [
+      { type: 'p', text: "Ofta inte. Vatten som har runnit in genom yttertaket brukar inte ersättas, enligt [Konsumenternas Försäkringsbyrå](https://www.konsumenternas.se/arkiv---nyheter-bloggar-och-poddar/nyheter/2022/april/undvik-skador---se-over-dranering-tak-och-fasad-pa-ditt-hus/). Med en mer omfattande försäkring kan ni möjligen få en del för följdskador inne i huset." },
+      { type: 'p', text: "Villkoren skiljer sig mellan bolagen, och en stormskada kan bedömas på ett annat sätt. Anmäl skadan, spara bilder med datum och fråga vad som gäller för er försäkring. En förening frågar det bolag som försäkrar huset." },
     ],
   },
   {
@@ -114,7 +121,8 @@ export default function FuktinspektionPage() {
       />
 
       <Hero
-        headline="Läckande tak och fukt"
+        eyebrow="För brf och fastighetsägare"
+        headline="Takläckage: hitta skadan innan taket lagas"
         subheadline="Vattenfläcken i taket sitter sällan rakt under hålet. Vi fotograferar tak och fasad från luften, med vanlig kamera och värmekamera, och visar var skadan troligen börjar."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=fuktinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}

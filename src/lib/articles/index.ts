@@ -26,7 +26,6 @@ import { dronareIKommunalForvaltning } from './dronare-i-kommunal-fastighetsforv
 import { tredimensionellaModeller } from './3d-modeller-av-byggnader-anvandningsomraden'
 import { lidarEllerFotogrammetri } from './lidar-eller-fotogrammetri'
 import { franPunktmolnTillBimUnderlag } from './fran-punktmoln-till-bim-underlag'
-import { vadArEnDigitalTvilling } from './vad-ar-en-digital-tvilling'
 import { dtmOchDsmSkillnaden } from './dtm-och-dsm-skillnaden'
 
 export type { Article, ArticleCategory } from './types'
@@ -61,7 +60,6 @@ export const ARTICLES: Article[] = [
   lidarEllerFotogrammetri,
   dtmOchDsmSkillnaden,
   franPunktmolnTillBimUnderlag,
-  vadArEnDigitalTvilling,
 ]
 
 export const CATEGORY_ORDER: ArticleCategory[] = [

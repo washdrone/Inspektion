@@ -4,6 +4,7 @@ import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
 import type { ArticleSection } from '@/lib/articles/types'
 import { AnswerSections } from '@/components/AnswerSections'
+import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -15,8 +16,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Takbesiktning med drönare för brf – pris",
-  description: "Takbesiktning med drönare från 11 000 kr exkl. moms. Hela taket på bild, markerade skador och en rapport för underhållsplanen. Hela Sverige.",
+  title: "Takbesiktning för brf och fastigheter – pris",
+  description: "Takbesiktning från 11 000 kr exkl. moms, upp till cirka 1 000 m² tak. Hela taket på bild och en rapport till underhållsplanen. Hela Sverige.",
   path: '/tjanster/takinspektion',
 })
 
@@ -28,7 +29,7 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Hur vet man om man måste byta tak?",
+    heading: "Hur vet man att det är dags att byta tak?",
     blocks: [
       { type: 'p', text: "Tecken är många trasiga pannor, sprickor i tätskiktet, rost i plåten och läckage som kommer tillbaka. Sitter skadorna på några få ställen räcker ofta en lagning. En genomgång av hela taket visar vilket som gäller." },
     ],
@@ -37,6 +38,13 @@ const answers: ArticleSection[] = [
     heading: "Måste man byta tak efter 50 år?",
     blocks: [
       { type: 'p', text: "Nej. Skicket avgör, inte åldern. Material, läge och underhåll gör att två lika gamla tak kan vara i helt olika skick. Dokumentera taket innan ni bestämmer er." },
+    ],
+  },
+  {
+    heading: "Vad rapporten ger som bara foton inte ger",
+    blocks: [
+      { type: 'p', text: "Det finns billigare flygningar där ni bara får bilderna. Då måste någon annan leta efter skadorna och bedöma dem. Hos oss är det arbetet gjort: varje avvikelse är markerad, placerad på taket och ordnad efter hur bråttom det är." },
+      { type: 'p', text: "Vi lagar inte tak och säljer inga takbyten. Vill ni veta mer om själva metoden? Läs [takbesiktning med drönare, steg för steg](/kunskapsbank/sa-gar-en-takinspektion-till)." },
     ],
   },
   {
@@ -109,7 +117,7 @@ export default function TakinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Takbesiktning med drönare',
+              name: 'Takbesiktning',
               description:
                 "Få en dokumenterad överblick över takets synliga skick och områden som behöver undersökas närmare. Vi samlar in högupplösta bilder och, när uppdrag och förhållanden medger det, termiska data. Ni får en rapport med markerade avvikelser och rekommendationer för fortsatt uppföljning.",
               url: '/tjanster/takinspektion',
@@ -132,8 +140,9 @@ export default function TakinspektionPage() {
       />
 
       <Hero
-        headline="Takbesiktning med drönare"
-        subheadline="Har ni hittat trasiga takpannor och undrar om det finns fler? Vi fotograferar hela taket och märker ut varje skada. Ni får en rapport som går att använda i underhållsplanen och när ni begär in priser."
+        eyebrow="För brf och fastighetsägare"
+        headline="Takbesiktning"
+        subheadline={`Från ${PRICE_SV.takLiten} exklusive moms, upp till cirka 1 000 m² tak. Vi fotograferar hela taket med drönare och märker ut skadorna vi ser. Ni får en rapport till underhållsplanen och till dem ni begär pris av.`}
         ctaPrimary={{ label: "Begär offert på takbesiktning", href: '/kontakt?service=takinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

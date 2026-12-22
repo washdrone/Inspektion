@@ -2,17 +2,35 @@ import type { Article } from './types'
 
 export const saGarEnTakinspektionTill: Article = {
   slug: 'sa-gar-en-takinspektion-till',
-  title: 'Så går en takinspektion med drönare till — steg för steg',
-  metaTitle: 'Så går en takinspektion med drönare till',
-  metaDescription: 'Så går en takinspektion med drönare till i fyra steg. Följ arbetet från planering och flygning till analys och rapport.',
+  title: 'Takbesiktning med drönare',
+  metaTitle: 'Takbesiktning med drönare – så går det till',
+  metaDescription: 'Takbesiktning med drönare i fyra steg. Se när drönaren räcker, när någon måste upp på taket och vad rapporten visar.',
   description:
     'En takinspektion med drönare genomförs i fyra steg: planering, flygning, analys och rapport. Guide till vad som händer i varje steg, vad som dokumenteras och vad rapporten innehåller.',
   category: 'Tak & fastighet',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
-    'En takinspektion med drönare genomförs i fyra steg: förberedelse och flygplanering, själva flygningen, analys av bildmaterialet och slutligen rapportleverans. För en normalstor fastighet tar flygmomentet ofta mindre än en timme, och ingen behöver beträda taket. Resultatet är ett komplett, dokumenterat underlag över takets skick.',
+    'Takbesiktning med drönare görs i fyra steg: förberedelse och flygplanering, själva flygningen, analys av bildmaterialet och slutligen rapportleverans. För en normalstor fastighet tar flygmomentet ofta mindre än en timme, och ingen behöver beträda taket. Resultatet är ett komplett, dokumenterat underlag över takets skick.',
   sections: [
+    {
+      heading: 'När drönaren räcker, och när någon måste upp',
+      blocks: [
+        {
+          type: 'table',
+          caption: 'Drönare eller kontroll på taket',
+          headers: ['Ni vill veta', 'Räcker drönaren?'],
+          rows: [
+            ['Vilka skador som syns på taket', 'Ja'],
+            ['Vilket av flera tak som är mest bråttom', 'Ja'],
+            ['Om det är fukt under tätskiktet', 'Delvis. Värmebilder ger tecken, prov på plats bekräftar'],
+            ['Om underlagstaket är friskt', 'Nej. Det kontrolleras från vinden eller genom att öppna taket'],
+            ['Om takläggaren har följt avtalet', 'Nej. Det avgör en besiktningsman'],
+          ],
+        },
+        { type: 'p', text: 'Pris, omfattning och rapportens innehåll står på sidan om [takbesiktning](/tjanster/takinspektion).' },
+      ],
+    },
     {
       heading: 'Steg 1: Förberedelse och flygplanering',
       blocks: [

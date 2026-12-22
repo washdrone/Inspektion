@@ -2,8 +2,8 @@ import type { Article } from './types'
 
 export const saFungerarVolymberakning: Article = {
   slug: 'sa-fungerar-volymberakning-med-dronare',
-  title: 'Så fungerar volymberäkning med drönare',
-  metaTitle: 'Volymberäkning med drönare — så fungerar det',
+  title: 'Så blir drönarbilder till kubikmeter',
+  metaTitle: 'Så blir drönarbilder till kubikmeter',
   metaDescription: 'Så fungerar volymberäkning med drönare för upplag, täkter och schakt. Läs hur referensytan påverkar antalet kubikmeter.',
   description:
     'Volymberäkning med drönare mäter upplag, täkter och schakter genom att en 3D-ytmodell skapas ur flygbilder och jämförs mot ett referensplan. Så går mätningen till och det här påverkar noggrannheten.',

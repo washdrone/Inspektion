@@ -16,7 +16,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Vindkraftinspektion med drönare – rotorblad',
+  title: 'Inspektion av vindkraftverk – rotorblad och torn',
   description:
     'Inspektion av rotorblad och torn med drönare. Från 13 000 kr exkl. moms för två verk. Se när bladen bör kontrolleras och vad ni behöver ordna.',
   path: '/tjanster/vindkraftinspektion',
@@ -100,7 +100,7 @@ export default function VindkraftinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Vindkraftinspektion med drönare',
+              name: 'Inspektion av vindkraftverk',
               description:
                 'Professionell vindkraftinspektion med drönare. Inspektera rotorblad, torn och nacelle utan reparbete.',
               url: '/tjanster/vindkraftinspektion',
@@ -123,8 +123,9 @@ export default function VindkraftinspektionPage() {
       />
 
       <Hero
-        headline="Vindkraftinspektion med drönare — blad, torn och nacelle"
-        subheadline="Inspektera rotorblad, torn och nacelle utan reparbete eller klättring. Våra EASA-certifierade piloter dokumenterar varje detalj med högupplöst kamera och termisk analys — snabbare och säkrare."
+        eyebrow="För ägare och driftansvariga"
+        headline="Inspektion av vindkraftverk"
+        subheadline={`Från ${PRICE_SV.vind} exklusive moms för två verk. Vi fotograferar rotorblad, torn och maskinhus med drönare, utan att någon klättrar. Rapporten visar vilket blad skadan sitter på och hur allvarlig den bedöms vara.`}
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=vindkraftinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

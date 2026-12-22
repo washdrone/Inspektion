@@ -16,23 +16,24 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Termografering av hus, tak och fasad med drönare",
-  description: "Termografering med drönare visar var värmen läcker ut ur tak och fasad. Certifierad termograför tolkar bilderna. För brf och fastighetsägare i hela Sverige.",
+  title: "Termografering av hus, tak och fasad – pris",
+  description: "Termografering från 12 000 kr exkl. moms för cirka 1 000 m² tak och fasad. Se var värmen läcker ut. Certifierad termograför. Hela Sverige.",
   path: '/tjanster/termisk-inspektion',
 })
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad kostar termografering?",
+    heading: "Vad kostar en termografi?",
     blocks: [
-      { type: 'p', text: `Termografering av en byggnad kostar från cirka ${PRICE_SV.termo} exklusive moms för cirka 1 000 m² tak och fasad. Solceller kostar från ${PRICE_SV.sol} för en anläggning på cirka 500 kWp. Priset beror på ytan, platsen och vad rapporten ska svara på.` },
+      { type: 'p', text: `Termografering av en byggnad kostar från ${PRICE_SV.termo} exklusive moms för cirka 1 000 m² tak och fasad. Solceller kostar från ${PRICE_SV.sol} för en anläggning på cirka 500 kWp.` },
+      { type: 'p', text: "Priset beror på ytan, platsen och vad rapporten ska svara på. Flera hus i samma uppdrag planeras ihop, och priset står i offerten." },
     ],
   },
   {
     heading: "Termografering av flerbostadshus",
     blocks: [
       { type: 'p', text: "Klagar boende på kalla rum eller drag? Värmebilder av fasad och tak kan visa var värmen läcker ut. Bostadsrättsföreningen kan sedan undersöka de ställena närmare innan den bestämmer sig för nya fönster eller mer isolering." },
-      { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Elcentraler och elskåp kontrolleras på ett annat sätt. Se [eltermografering](/tjanster/eltermografering)." },
+      { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Elcentraler och elskåp kontrolleras på ett annat sätt. Se [eltermografering](/tjanster/eltermografering). Hur flygningen går till står i guiden om [termografering med drönare](/kunskapsbank/sa-fungerar-termografi-med-dronare)." },
     ],
   },
   {
@@ -135,7 +136,7 @@ export default function TermiskInspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Termografering med drönare',
+              name: 'Termografering av byggnader',
               description:
                 'Termisk inspektion med drönare och infraröd kamera. Fullradiometrisk datainsamling för byggnader och industri.',
               url: '/tjanster/termisk-inspektion',
@@ -158,8 +159,9 @@ export default function TermiskInspektionPage() {
       />
 
       <Hero
-        headline="Termografering med drönare"
-        subheadline="Är hörnlägenheterna kalla trots att värmen är på? Värmebilder av fasad och tak visar var värmen läcker ut. Ni får bilderna, tolkningen och en lista på det som bör undersökas närmare."
+        eyebrow="För brf och fastighetsägare"
+        headline="Termografering av byggnader"
+        subheadline={`Från ${PRICE_SV.termo} exklusive moms för cirka 1 000 m² tak och fasad. Värmebilder från drönare visar var värmen läcker ut. Ni får bilderna, tolkningen och en lista på det som bör undersökas närmare.`}
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=termisk-inspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />

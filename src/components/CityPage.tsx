@@ -22,13 +22,19 @@ const TRUST = {
 } as const
 
 const CTA = {
-  storstad: 'Skicka adressen och ungefärlig takyta. Pris och tidplan får ni i offerten.',
+  storstad: 'Skicka adress och takyta, så får ni pris och tidplan.',
   kust: 'Berätta om huset och hur nära vattnet det ligger. Vi svarar med ett pris.',
   inland: 'Skriv vilka byggnader det gäller, så räknar vi på alla samtidigt.',
 } as const
 
-const TITLE = { storstad: 'med drönare – pris', kust: '– tak och fasad', inland: 'med drönare' } as const
-export const cityTitle = (c: City) => `Takbesiktning ${c.name} ${TITLE[c.layout]}`
+export const cityTitle = (c: City) => `Takbesiktning ${c.name} – pris och rapport`
+
+/** Pris, storlek och metod i första stycket. Tre varianter så att orterna inte låter likadant. */
+const PRIS = {
+  storstad: `Med drönare, från ${PRICE_SV.takLiten} exkl. moms för högst 1\u00a0000\u00a0m².`,
+  kust: `Vi använder drönare. Pris från ${PRICE_SV.takLiten} exkl. moms upp till 1\u00a0000\u00a0m².`,
+  inland: `Drönaren gör jobbet, från ${PRICE_SV.takLiten} exkl. moms för högst 1\u00a0000\u00a0m².`,
+} as const
 
 function Text({ h, t, className = '' }: { h: string; t: string[]; className?: string }) {
   return (
@@ -44,8 +50,7 @@ function Services({ city }: { city: City }) {
   const links = ({
     storstad: [
       ['/tjanster/fasadinspektion', 'Pris på fasadbesiktning'],
-      ['/tjanster/dronarinmatning', 'Inmätning av mark och byggen'],
-      ['/tjanster/fotogrammetri-3d-modell', 'Punktmoln och 3D-modell'],
+      ['/tjanster/inmatning', 'Inmätning av mark och byggen'],
     ],
     kust: [
       ['/tjanster/fasadinspektion', 'Så bedöms en fasad'],
@@ -53,7 +58,7 @@ function Services({ city }: { city: City }) {
     ],
     inland: [
       ['/tjanster/termisk-inspektion', 'Värmekamera på hus'],
-      ['/tjanster/dronarinmatning', 'Mäta in en tomt'],
+      ['/tjanster/inmatning', 'Mäta in en tomt'],
     ],
   } as const)[city.layout]
   return (
@@ -75,7 +80,7 @@ function Services({ city }: { city: City }) {
 
 /** Storstad: pris först, sedan husen. */
 function Storstad({ city }: { city: City }) {
-  const rows = [['Tak på cirka 1 000 m²', PRICE_SV.takLiten], ['Tak på cirka 10 000 m²', PRICE_SV.takStor], ['Fasad på cirka 3 000 m²', PRICE_SV.fasadLiten]]
+  const rows = [['Tak upp till cirka 1 000 m²', PRICE_SV.takLiten], ['Tak på cirka 10 000 m²', PRICE_SV.takStor]]
   return (
     <div className="section-padding"><div className="container-content mx-auto max-w-3xl space-y-12">
       <div>
@@ -88,7 +93,7 @@ function Storstad({ city }: { city: City }) {
             </div>
           ))}
         </dl>
-        <p className="mt-3 text-sm text-dark-600">Exklusive moms. <Link href="/priser" className="link-inline">Alla från-priser</Link></p>
+        <p className="mt-3 text-sm text-dark-600">Utan moms. <Link href="/priser" className="link-inline">Fler priser</Link></p>
       </div>
       <Text h={`Takbesiktning i ${city.name}`} t={city.tak} />
       <Text h={`Fasadbesiktning i ${city.name}`} t={city.fasad} />
@@ -114,7 +119,7 @@ function Kust({ city }: { city: City }) {
       </div></div>
       <div className="section-padding"><div className="container-content mx-auto max-w-3xl space-y-12">
         <Text h={`Värmebilder i ${city.name}`} t={[city.termo]} />
-        <Text h="Vad kostar det?" t={[`Takbesiktning i ${city.name} kostar från ${PRICE_SV.takLiten} exklusive moms för cirka 1 000 m². En fasad på cirka 3 000 m² kostar från ${PRICE_SV.fasadLiten}.`]} />
+        <Text h="Vad kostar det?" t={[`Tak från ${PRICE_SV.takLiten} och fasad på cirka 3 000 m² från ${PRICE_SV.fasadLiten}, exklusive moms.`]} />
         <Services city={city} />
       </div></div>
     </>
@@ -130,7 +135,7 @@ function Inland({ city }: { city: City }) {
         <Block block={{ type: 'table', caption: `Byggnader i ${city.name} och vad som kontrolleras`, headers: ['Byggnad', 'Kontroll'], rows: city.rows ?? [] }} />
       </div>
       <Text h={city.extra.h} t={city.extra.t} />
-      <Text h={`Takbesiktning i ${city.name}: hus och läge`} t={[...city.tak, `Ett tak på cirka 1 000 m² kostar från ${PRICE_SV.takLiten} exklusive moms.`]} />
+      <Text h={`Takbesiktning i ${city.name}: hus och läge`} t={city.tak} />
       <Text h={`Fasad och värmeläckage`} t={[...city.fasad, city.termo]} />
       {city.mer.map(x => <Text key={x.h} {...x} />)}
       <Services city={city} />
@@ -140,7 +145,7 @@ function Inland({ city }: { city: City }) {
 
 export function CityPage({ city }: { city: City }) {
   const schemas: object[] = [
-    regionalServiceSchemaSv({ name: `Takbesiktning med drönare i ${city.name}`, description: city.desc, url: cityPath(city.slug), city: city.name }),
+    regionalServiceSchemaSv({ name: `Takbesiktning i ${city.name}`, description: city.desc, url: cityPath(city.slug), city: city.name }),
     ...(city.faq ? [faqSchema(city.faq)] : []),
   ]
   const Layout = { storstad: Storstad, kust: Kust, inland: Inland }[city.layout]
@@ -149,9 +154,9 @@ export function CityPage({ city }: { city: City }) {
       {schemas.map((schema, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />)}
       <Breadcrumbs items={[{ name: 'Hem', url: '/' }, { name: 'Orter', url: '/platser' }, { name: city.name, url: cityPath(city.slug) }]} />
       <Hero
-        eyebrow={`Drönarinspektion i ${city.name}`}
-        headline={`Takbesiktning i ${city.name} med drönare`}
-        subheadline={city.sub}
+        eyebrow={`Tak och fasad i ${city.name}`}
+        headline={`Takbesiktning i ${city.name}`}
+        subheadline={`${city.sub} ${PRIS[city.layout]}`}
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=takinspektion' }}
         ctaSecondary={{ label: 'Så går det till', href: '/tjanster/takinspektion' }}
         photo={PHOTO[city.layout]}

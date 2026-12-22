@@ -2,21 +2,22 @@ import type { Article } from './types'
 
 export const saFungerarTermografi: Article = {
   slug: 'sa-fungerar-termografi-med-dronare',
-  title: 'Så fungerar termografi med drönare',
-  metaTitle: 'Termografi med drönare — så fungerar tekniken',
-  metaDescription: 'Så fungerar termografi med drönare. Läs hur en värmekamera mäter infraröd strålning och vilka förhållanden som påverkar resultatet.',
+  title: 'Termografering med drönare',
+  metaTitle: 'Termografering med drönare – så fungerar det',
+  metaDescription: 'Så fungerar termografering med drönare. Läs hur en värmekamera mäter infraröd strålning och vilka förhållanden som påverkar resultatet.',
   description:
     'Termografi med drönare använder en värmekamera som mäter infraröd strålning och visar temperaturskillnader på ytor. Guide till tekniken, radiometrisk data och vad metoden kan avslöja.',
   category: 'Termografi & fukt',
   datePublished: '2026-08-02',
   dateModified: '2026-12-22',
   intro:
-    'Termografi med drönare innebär att en värmekamera monterad på drönaren mäter den infraröda strålning som alla ytor avger och omvandlar den till en bild där temperaturskillnader syns i färgskala. Eftersom många byggnads- och anläggningsproblem ger upphov till avvikande yttemperaturer — fukt, isoleringsbrister, elfel, defekta solceller — kan termografi avslöja problem som är helt osynliga för ögat.',
+    'Termografering med drönare innebär att en värmekamera monterad på drönaren mäter den infraröda strålning som alla ytor avger och omvandlar den till en bild där temperaturskillnader syns i färgskala. Eftersom många byggnads- och anläggningsproblem ger upphov till avvikande yttemperaturer — fukt, isoleringsbrister, elfel, defekta solceller — kan termografi avslöja problem som är helt osynliga för ögat.',
   sections: [
     {
       heading: "Kan man se genom väggar med en värmekamera?",
       blocks: [
         { type: 'p', text: "Nej. Kameran visar bara temperaturen på ytan. Fukt eller saknad isolering inne i väggen kan ändå synas indirekt, eftersom det gör ytan varmare eller kallare än omgivningen." },
+        { type: 'p', text: "Pris och leverans står på sidan om [termografering av byggnader](/tjanster/termisk-inspektion)." },
       ],
     },
     {

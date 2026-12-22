@@ -60,7 +60,7 @@ export default function HomePage() {
     </section>
     <div className="section-padding"><div className="container-content max-w-3xl">
       <h2 className="text-heading-lg sm:text-display">Vad är en drönarinspektion?</h2>
-      <p className="mt-6 text-base leading-relaxed text-dark-600">Vid en drönarinspektion fotograferar en drönare tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
+      <p className="mt-6 text-base leading-relaxed text-dark-600">Vid en drönarinspektion, ibland kallad drönarbesiktning, fotograferar en drönare tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
       <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takinspektion</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadinspektion</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">solcellsinspektion</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termisk inspektion</Link>. Vill ni veta mer om metoden? Läs guiden <Link href="/kunskapsbank/vad-ar-dronarinspektion" className="link-inline">Vad är drönarinspektion?</Link></p>
       <h3 className="mt-8 text-xl font-semibold text-dark-900">Drönarinspektion nära er</h3>
       <p className="mt-3 text-base text-dark-600">Vi tar uppdrag i hela Sverige. Läs mer om orterna:</p>

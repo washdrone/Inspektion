@@ -30,9 +30,9 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Termografering för bostadsrättsföreningar",
+    heading: "Termografering för BRF",
     blocks: [
-      { type: 'p', text: "Klagar boende på kalla rum eller drag? Värmebilder av fasad och tak kan visa var värmen läcker ut. Föreningen kan sedan undersöka de ställena närmare innan den bestämmer sig för nya fönster eller mer isolering." },
+      { type: 'p', text: "Klagar boende på kalla rum eller drag? Värmebilder av fasad och tak kan visa var värmen läcker ut. Bostadsrättsföreningen kan sedan undersöka de ställena närmare innan den bestämmer sig för nya fönster eller mer isolering." },
       { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Kontroll av elcentraler och elskåp är en annan sorts termografering och ingår inte." },
     ],
   },

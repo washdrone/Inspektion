@@ -14,7 +14,7 @@ export const dronarinspektionForBrf: Article = {
     'För en bostadsrättsförening är tak och fasader bland de största och dyraste underhållsposterna. Drönarinspektion ger styrelsen ett dokumenterat, objektivt underlag över byggnadernas skick — utan ställningskostnader och utan att störa de boende. Underlaget stärker underhållsplanen, förbättrar upphandlingar och gör det lättare att motivera beslut för medlemmarna.',
   sections: [
     {
-      heading: "Vad behöver styrelsen veta om taket inför underhållsplanen?",
+      heading: "Takbesiktning för BRF: vad behöver styrelsen veta inför underhållsplanen?",
       blocks: [
         { type: 'p', text: "Tre saker: vilket skick taket har, vad som är akut och vad som kan vänta. Med det underlaget kan ni lägga rätt år och rätt summa i planen, och ni slipper byta ett tak som håller längre." },
         { type: 'p', text: "En [takinspektion](/tjanster/takinspektion) med drönare visar synliga skador på hela taket. Ska ett utfört takarbete godkännas behöver ni i stället en besiktningsman." },

@@ -24,7 +24,7 @@ export const metadata: Metadata = createMetadata({
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad kostar en takinspektion?",
+    heading: "Vad kostar en besiktning av tak med drönare?",
     blocks: [
       { type: 'p', text: `Inspektion av ett tak på cirka 1 000 m² kostar från ${PRICE_SV.takLiten} och av ett tak på cirka 10 000 m² från ${PRICE_SV.takStor}, exklusive moms. Slutpriset beror på takets storlek och form, var fastigheten ligger och vad rapporten ska innehålla. Se [alla från-priser](/priser).` },
     ],

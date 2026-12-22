@@ -41,7 +41,7 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vad kostar en inmätning med drönare?",
+    heading: "Vad kostar en drönarmätning?",
     blocks: [
       { type: 'p', text: `Priset beror på yta, noggrannhetskrav, plats och leverans. Som jämförelse kostar LiDAR-skanning av ett område på cirka 5 hektar från ${PRICE_SV.lidar} exklusive moms. Skicka en karta över området och era krav på format, så får ni ett pris i offerten.` },
     ],

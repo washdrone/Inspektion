@@ -2,19 +2,21 @@
 const PRICES = [
   { sv: 'Takbesiktning med drönare', en: 'Roof inspection', sizes: [{ sv: 'Tak på ca 1 000 m²', en: 'Roof of about 1,000 m²', from: 11000 }, { sv: 'Tak på ca 10 000 m²', en: 'Roof of about 10,000 m²', from: 45000 }] },
   { sv: 'Fasadbesiktning med drönare', en: 'Facade inspection', sizes: [{ sv: 'Fasad på ca 3 000 m²', en: 'Facade of about 3,000 m²', from: 14000 }, { sv: 'Fasad på ca 7 000 m²', en: 'Facade of about 7,000 m²', from: 30000 }] },
+  { sv: 'Termografering av byggnader', en: 'Building thermography', sizes: [{ sv: 'Byggnad med ca 1 000 m² tak och fasad', en: 'Building with about 1,000 m² of roof and facade', from: 12000 }] },
   { sv: 'Termografering av solceller', en: 'Solar panel thermography', sizes: [{ sv: 'Anläggning på ca 500 kWp', en: 'System of about 500 kWp', from: 25000 }] },
   { sv: 'Inspektion av rotorblad', en: 'Rotor blade inspection', sizes: [{ sv: 'Två vindkraftverk', en: 'Two wind turbines', from: 13000 }] },
   { sv: 'LiDAR-skanning', en: 'LiDAR scanning', sizes: [{ sv: 'Område på ca 5 hektar', en: 'Area of about 5 hectares', from: 47000 }] },
 ] as const
 
 const sek = (n: number) => String(n).replace(/(\d)(?=(\d{3})+$)/g, '$1\u00a0')
-const [tak, fasad, sol, vind, lidar] = PRICES
+const [tak, fasad, termo, sol, vind, lidar] = PRICES
 /** Färdiga belopp för löpande text, t.ex. "11 000 kr". */
 export const PRICE_SV = {
   takLiten: sek(tak.sizes[0].from) + '\u00a0kr',
   takStor: sek(tak.sizes[1].from) + '\u00a0kr',
   fasadLiten: sek(fasad.sizes[0].from) + '\u00a0kr',
   fasadStor: sek(fasad.sizes[1].from) + '\u00a0kr',
+  termo: sek(termo.sizes[0].from) + '\u00a0kr',
   sol: sek(sol.sizes[0].from) + '\u00a0kr',
   vind: sek(vind.sizes[0].from) + '\u00a0kr',
   lidar: sek(lidar.sizes[0].from) + '\u00a0kr',

@@ -10,8 +10,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CtaBand } from '@/components/CtaBand'
 
 export const metadata: Metadata = createMetadata({
-  title: "Eltermografering av elcentraler och ställverk",
-  description: "Eltermografering visar varmgång i elcentraler, ställverk och solcellsanläggningar medan de är i drift. Rapport med värmebilder. Hela Sverige.",
+  title: "Eltermografering – termografering av elanläggning",
+  description: "Eltermografering av elcentraler, ställverk och andra elanläggningar i drift. Värmekameran visar varmgång innan det blir stopp eller brand. Hela Sverige.",
   path: '/tjanster/eltermografering',
 })
 
@@ -55,11 +55,28 @@ const sections: ArticleSection[] = [
     ]
   },
   {
+    heading: 'Fel som syns i en elcentral',
+    blocks: [{ type: 'table', caption: 'Vad värmebilden kan tyda på', headers: ['Det som syns', 'Möjlig orsak'], rows: [
+      ['En varm anslutning bredvid svala', 'Lös skruv eller dålig kontakt'],
+      ['En fas varmare än de andra', 'Ojämn belastning mellan faserna'],
+      ['En hel kabel eller säkring är varm', 'Överlast'],
+      ['Varmt lager på en motor', 'Slitage eller brist på smörjning'],
+    ] }, { type: 'p', text: 'En värmebild visar var det är varmt, inte alltid varför. Elektrikern bekräftar orsaken på plats.' }],
+  },
+  {
+    heading: 'Skillnaden mellan eltermografering och elbesiktning',
+    blocks: [{ type: 'p', text: 'Eltermografering är en mätning av värme. En elbesiktning, även kallad revisionsbesiktning, går igenom hela anläggningens säkerhet och görs av en auktoriserad besiktningsingenjör. Termografering kan ingå i en sådan besiktning, men ersätter den inte.' }],
+  },
+  {
+    heading: 'Det som styr priset',
+    blocks: [{ type: 'p', text: 'Priset beror på antalet centraler, hur utspridda de är och om de kan nås vid ett och samma besök. Skicka en lista eller ett enlinjeschema, så räknar vi på det. Ni får priset i offerten.' }],
+  },
+  {
     "heading": "Krav från försäkringsbolaget",
     "blocks": [
       {
         "type": "p",
-        "text": "Vissa försäkringsbolag kräver att kontrollen görs av en termograför som är certifierad för elanläggningar enligt normen SBF 1031. Skriv det i förfrågan. Då bekräftar vi i offerten vem som utför mätningen och vilken certifiering personen har."
+        "text": "Vissa försäkringsbolag kräver att kontrollen görs av en termograför som är certifierad för elanläggningar enligt normen SBF 1031. Normen har klasser för låg och hög spänning. Skriv det i förfrågan. Då bekräftar vi i offerten vem som utför mätningen och vilken certifiering personen har."
       }
     ]
   },
@@ -68,7 +85,7 @@ const sections: ArticleSection[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Vi reparerar inte och ersätter inte den elbesiktning som försäkringen eller lagen kan kräva. Åtgärder görs av ett elinstallationsföretag. För kraftledningar och elnät gäller andra metoder."
+        "text": "Vi reparerar inte. Åtgärder görs av ett elinstallationsföretag. För kraftledningar och elnät gäller andra metoder."
       }
     ]
   }
@@ -98,16 +115,16 @@ export default function EltermograferingPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(serviceSchema({ name: "Eltermografering", description: "Eltermografering visar varmgång i elcentraler, ställverk och solcellsanläggningar medan de är i drift. Rapport med värmebilder. Hela Sverige.", url: '/tjanster/eltermografering' })),
+          __html: JSON.stringify(serviceSchema({ name: "Eltermografering", description: "Eltermografering av elcentraler, ställverk och andra elanläggningar i drift. Värmekameran visar varmgång innan det blir stopp eller brand. Hela Sverige.", url: '/tjanster/eltermografering' })),
         }}
       />
       <Breadcrumbs items={[{ name: 'Hem', url: '/' }, { name: "Eltermografering", url: '/tjanster/eltermografering' }]} />
       <Hero
         eyebrow="Värmekamera på elanläggningar"
-        headline="Eltermografering"
+        headline="Eltermografering av elanläggningar"
         subheadline="En lös kontakt blir varm långt innan den slutar fungera. Vi fotograferar anläggningen med värmekamera medan den är i drift, så att er elektriker kan laga rätt punkt."
-        ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=eltermografering' }}
-        ctaSecondary={{ label: 'Se priser', href: '/priser' }}
+        ctaPrimary={{ label: 'Begär offert på eltermografering', href: '/kontakt?service=eltermografering' }}
+        ctaSecondary={{ label: 'Så går det till', href: '/hur-det-gar-till' }}
       />
       <TrustBar items={[
   "Kontroll under drift",

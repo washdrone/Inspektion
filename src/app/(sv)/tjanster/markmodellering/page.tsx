@@ -231,6 +231,7 @@ export default function MarkmodelleringPage() {
 
       <RelatedServices
         services={[
+          { title: 'Situationsplan för bygglov', href: '/tjanster/situationsplan', description: 'Höjder på tomten och det nya huset inritat på kommunens karta.' },
           {
             title: 'LiDAR-skanning',
             href: '/tjanster/lidar-skanning',

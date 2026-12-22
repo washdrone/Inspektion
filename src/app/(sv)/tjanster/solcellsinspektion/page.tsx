@@ -270,6 +270,7 @@ export default function SolcellsinspektionPage() {
 
       <RelatedServices
         services={[
+          { title: 'Eltermografering av elanläggning', href: '/tjanster/eltermografering', description: 'Kontroll av central, kablar och anslutningar med värmekamera.' },
           {
             title: 'Termografering',
             href: '/tjanster/termisk-inspektion',

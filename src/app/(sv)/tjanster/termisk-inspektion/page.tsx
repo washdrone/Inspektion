@@ -25,7 +25,7 @@ const answers: ArticleSection[] = [
   {
     heading: "Vad kostar termografering?",
     blocks: [
-      { type: 'p', text: `Termografering av solceller kostar från ${PRICE_SV.sol} exklusive moms för en anläggning på cirka 500 kWp. För byggnader sätts priset efter hur stora tak- och fasadytor som ska fotograferas och vad rapporten ska svara på. Skicka adressen så får ni ett pris i offerten.` },
+      { type: 'p', text: `Termografering av en byggnad kostar från cirka ${PRICE_SV.termo} exklusive moms för cirka 1 000 m² tak och fasad. Solceller kostar från ${PRICE_SV.sol} för en anläggning på cirka 500 kWp. Priset beror på ytan, platsen och vad rapporten ska svara på.` },
     ],
   },
   {

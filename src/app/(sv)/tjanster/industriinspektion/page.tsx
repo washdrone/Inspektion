@@ -224,6 +224,7 @@ export default function IndustriinspektionPage() {
 
       <RelatedServices
         services={[
+          { title: 'Eltermografering', href: '/tjanster/eltermografering', description: 'Varmgång i elcentraler och ställverk, mätt i drift.' },
           {
             title: 'Termografering',
             href: '/tjanster/termisk-inspektion',

@@ -10,12 +10,36 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CtaBand } from '@/components/CtaBand'
 
 export const metadata: Metadata = createMetadata({
-  title: "Situationsplan, tomtkarta och nybyggnadskarta",
-  description: "Hjälp med situationsplan för bygglov. Vi mäter in tomten med drönare, tar fram höjder och ritar på kommunens nybyggnadskarta. Hela Sverige.",
+  title: "Situationsplan för bygglov – inmätning och ritning",
+  description: "Situationsplan för bygglov. Vi mäter in tomten med drönare och ritar på kommunens nybyggnadskarta. Beställ med fastighetsbeteckning. Hela Sverige.",
   path: '/tjanster/situationsplan',
 })
 
 const sections: ArticleSection[] = [
+  {
+    heading: 'Det här ska situationsplanen visa',
+    blocks: [
+      { type: 'list', items: [
+        '**Läget:** det nya huset inritat på kommunens karta, i regel i skala 1:400 eller 1:500.',
+        '**Måtten:** husets längd och bredd samt vinkelräta avstånd till tomtgränsen. Många kommuner vill ha minst tre mått.',
+        '**Höjden:** nivån på färdigt golv, skriven som plushöjd.',
+        '**Resten av tomten:** hus som finns, infart och det som ska rivas.',
+      ] },
+      { type: 'p', text: 'Kraven skiljer sig mellan kommunerna. Läs alltid kommunens egen checklista innan ansökan skickas in.' },
+    ],
+  },
+  {
+    heading: 'Vad innebär en nybyggnadskarta?',
+    blocks: [{ type: 'p', text: 'Det är en officiell karta över fastigheten med gränser, höjder och planbestämmelser. Kommunen tar fram den. Situationsplanen ritas ovanpå den.' }],
+  },
+  {
+    heading: 'När krävs en nybyggnadskarta?',
+    blocks: [{ type: 'p', text: 'Vanligtvis när ett nytt hus ska byggas inom detaljplan. Vid en mindre tillbyggnad kan ett enklare kartutdrag eller en förenklad nybyggnadskarta räcka. Det är kommunen som bestämmer, så fråga innan ni beställer.' }],
+  },
+  {
+    heading: 'Kostnad för nybyggnadskarta och situationsplan',
+    blocks: [{ type: 'p', text: 'Nybyggnadskartan betalas till kommunen enligt dess taxa, och priset skiljer sig mycket mellan kommunerna. Vårt pris gäller inmätningen och ritningen. Det beror på tomtens storlek och hur mycket som ska ritas, och ni får det i offerten.' }],
+  },
   {
     "heading": "Skillnaden mellan tomtkarta, nybyggnadskarta och situationsplan",
     "blocks": [
@@ -108,7 +132,7 @@ const sections: ArticleSection[] = [
       },
       {
         "type": "p",
-        "text": "Priset beror på tomtens storlek och hur mycket som ska ritas. Ni får det i offerten innan något bokas."
+        "text": "Större områden och byggplatser hanteras som [inmätning med drönare](/tjanster/dronarinmatning)."
       }
     ]
   }
@@ -138,16 +162,16 @@ export default function SituationsplanPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(serviceSchema({ name: "Situationsplan och inmätning av tomt", description: "Hjälp med situationsplan för bygglov. Vi mäter in tomten med drönare, tar fram höjder och ritar på kommunens nybyggnadskarta. Hela Sverige.", url: '/tjanster/situationsplan' })),
+          __html: JSON.stringify(serviceSchema({ name: "Situationsplan för bygglov", description: "Situationsplan för bygglov. Vi mäter in tomten med drönare och ritar på kommunens nybyggnadskarta. Beställ med fastighetsbeteckning. Hela Sverige.", url: '/tjanster/situationsplan' })),
         }}
       />
       <Breadcrumbs items={[{ name: 'Hem', url: '/' }, { name: "Situationsplan och tomtkarta", url: '/tjanster/situationsplan' }]} />
       <Hero
         eyebrow="Inmätning inför bygglov"
-        headline="Situationsplan och inmätt tomtkarta"
+        headline="Situationsplan för bygglov"
         subheadline="Ska ni bygga nytt, bygga till eller planera marken? Vi mäter in tomten som den ser ut i dag och ritar situationsplanen till bygglovet."
-        ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=situationsplan' }}
-        ctaSecondary={{ label: 'Se priser', href: '/priser' }}
+        ctaPrimary={{ label: 'Beställ situationsplan', href: '/kontakt?service=situationsplan' }}
+        ctaSecondary={{ label: 'Så går det till', href: '/hur-det-gar-till' }}
       />
       <TrustBar items={[
   "SWEREF 99 och RH 2000",

@@ -267,6 +267,7 @@ export default function DronarinmatningPage() {
 
       <RelatedServices
         services={[
+          { title: 'Situationsplan för bygglov', href: '/tjanster/situationsplan', description: 'Inmätt tomt och ritad situationsplan till bygglovet.' },
           {
             title: 'Volymberäkning',
             href: '/tjanster/volymberakning',

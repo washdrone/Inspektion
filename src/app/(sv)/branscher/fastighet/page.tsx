@@ -10,13 +10,18 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för fastighetsförvaltare | SurveyDrone',
+  title: 'Statusbesiktning av fastighet – tak och fasad',
   description:
     'Effektiv drönarinspektion av tak och fasader för fastighetsbolag och BRF:er. Termisk kamera avslöjar dolda skador. EASA-certifierade piloter i hela Sverige.',
   path: '/branscher/fastighet',
 })
 
 const faqItems = [
+  {
+    question: 'Vad är en statusbesiktning?',
+    answer:
+      'En genomgång av byggnadens skick som visar slitage, risker och kommande underhåll. Vi gör den utvändiga delen, tak och fasad, med drönare. Invändiga delar görs av en besiktningsman.',
+  },
   {
     question: 'Hur hjälper drönarinspektion oss att planera underhållet bättre?',
     answer:
@@ -84,7 +89,7 @@ export default function FastighetPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för fastighetsförvaltare"
+        headline="Statusbesiktning av tak och fasad"
         subheadline="Slipp ställningar och manuella takvandingar. Med termisk kamera och drönarteknik ger vi er ett komplett beslutsunderlag för planerat underhåll av tak, fasader och byggnadsdetaljer — snabbare och säkrare."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Våra tjänster', href: '/tjanster/takinspektion' }}

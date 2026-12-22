@@ -111,8 +111,8 @@ export const saGarEnTakinspektionTill: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
     { href: '/tjanster/fuktinspektion', label: 'Fuktinspektion' },
   ],
   relatedArticles: [

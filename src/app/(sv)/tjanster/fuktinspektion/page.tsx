@@ -15,9 +15,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Fuktinspektion med drönare — hitta dolda läckor',
-  description:
-    'Fuktinspektion med drönare och termisk kamera. Hitta dolda läckor och fuktskador i tak och fasad. EASA-certifierade piloter. Hela Sverige.',
+  title: "Läckande tak och fukt – hitta skadan med drönare",
+  description: "Läcker taket? Bilder och värmebilder från drönare ringar in var vattnet kan ta sig in. Underlag för takläggare och försäkringsbolag. Hela Sverige.",
   path: '/tjanster/fuktinspektion',
 })
 
@@ -34,10 +33,9 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vad gör man om taket läcker?",
+    heading: "Så ringar vi in ett takläckage",
     blocks: [
-      { type: 'p', text: "Samla upp vattnet, fotografera fläcken och skriv upp när den syns. Anmäl skadan till försäkringsbolaget om det finns en risk för följdskador. Därefter behöver orsaken hittas." },
-      { type: 'p', text: "På stora tak kan bilder och värmebilder från drönare ringa in de områden som ska undersökas. Var läckan sitter bekräftas sedan på plats, till exempel med fuktmätning." },
+      { type: 'p', text: "På stora tak kan bilder och värmebilder ringa in de områden som ska undersökas. Var läckan sitter bekräftas sedan på plats, till exempel med fuktmätning. Då behöver takläggaren inte öppna taket på fler ställen än nödvändigt." },
     ],
   },
 ]
@@ -93,7 +91,7 @@ export default function FuktinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Fuktinspektion med drönare',
+              name: 'Fuktinspektion av läckande tak',
               description:
                 'Fuktinspektion med drönare och termisk kamera. Hitta dolda läckor och fuktskador i tak och fasad.',
               url: '/tjanster/fuktinspektion',
@@ -111,13 +109,13 @@ export default function FuktinspektionPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Fuktinspektion', url: '/tjanster/fuktinspektion' },
+          { name: 'Läckage och fukt', url: '/tjanster/fuktinspektion' },
         ]}
       />
 
       <Hero
-        headline="Fuktinspektion med drönare — hitta dolda läckor"
-        subheadline="Lokalisera fuktinträngning, läckor och vattenansamlingar i tak och fasad med termisk kamera. Våra EASA-certifierade piloter kartlägger fuktproblem snabbt och utan att öppna konstruktionen."
+        headline="Läckande tak och fukt"
+        subheadline="Vattenfläcken i taket sitter sällan rakt under hålet. Vi fotograferar tak och fasad från luften, med vanlig kamera och värmekamera, och visar var skadan troligen börjar."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=fuktinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />
@@ -245,24 +243,24 @@ export default function FuktinspektionPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om fuktinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
           {
-            title: 'Takinspektion',
+            title: 'Takbesiktning',
             href: '/tjanster/takinspektion',
             description:
               'Komplett takinspektion som kombinerar visuell och termisk analys.',
           },
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Generell infraröd inspektion för att hitta energiläckage, elfel och andra dolda problem.',
           },
           {
-            title: 'Fasadinspektion',
+            title: 'Fasadbesiktning',
             href: '/tjanster/fasadinspektion',
             description:
               'Inspektion av fasader för att identifiera sprickor, putssläpp och fuktgenomslag.',

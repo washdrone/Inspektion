@@ -18,6 +18,8 @@ allteftersom ägaren levererar underlag eller fattar beslut.
 
 Plan godkänd av ägaren 2026-12-22: fem dubbla sidor är hopslagna med sina huvudsidor (omdirigering i next.config.js) och inga nya sidor byggs.
 
+Ändrat av ägaren samma dag: nytt paket med sökord, 28 orter och tjänsterna situationsplan/tomtkarta och eltermografering. Från-pris saknas för termografering av byggnader, situationsplan och eltermografering.
+
 ## Väntar på underlag från ägaren
 
 | # | Gap | Status | Vad som behövs |

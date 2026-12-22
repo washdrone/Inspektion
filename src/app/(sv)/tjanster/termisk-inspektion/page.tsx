@@ -16,9 +16,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Termisk inspektion och termografering med drönare',
-  description:
-    'Termografering av tak, fasad och solceller med drönare. Se pris, bästa årstid och vad värmebilderna kan visa för en BRF. Certifierad termograför.',
+  title: "Termografering av hus, tak och fasad med drönare",
+  description: "Termografering med drönare visar var värmen läcker ut ur tak och fasad. Certifierad termograför tolkar bilderna. För brf och fastighetsägare i hela Sverige.",
   path: '/tjanster/termisk-inspektion',
 })
 
@@ -30,10 +29,10 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Termografering för BRF",
+    heading: "Termografering av flerbostadshus",
     blocks: [
       { type: 'p', text: "Klagar boende på kalla rum eller drag? Värmebilder av fasad och tak kan visa var värmen läcker ut. Bostadsrättsföreningen kan sedan undersöka de ställena närmare innan den bestämmer sig för nya fönster eller mer isolering." },
-      { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Kontroll av elcentraler och elskåp är en annan sorts termografering och ingår inte." },
+      { type: 'p', text: "Vi termograferar byggnadens utsida och solceller från luften. Elcentraler och elskåp kontrolleras på ett annat sätt. Se [eltermografering](/tjanster/eltermografering)." },
     ],
   },
   {
@@ -43,7 +42,13 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vem tolkar bilderna?",
+    heading: "Kan man se genom väggar med värmekamera?",
+    blocks: [
+      { type: 'p', text: "Nej. Kameran ser bara ytans temperatur. En kall eller varm fläck kan ändå avslöja något bakom ytan, till exempel dålig isolering eller fukt. Orsaken måste ofta bekräftas på plats." },
+    ],
+  },
+  {
+    heading: "Certifierad termograför tolkar bilderna",
     blocks: [
       { type: 'p', text: "Vi har en certifierad termograför. Kameran lagrar ett temperaturvärde i varje bildpunkt, så att avvikelser kan mätas och jämföras i efterhand. Yta, reflexer och väder påverkar mätningen och vägs in i bedömningen." },
     ],
@@ -52,7 +57,7 @@ const answers: ArticleSection[] = [
 
 const details: ArticleSection[] = [
   {
-    heading: "Vad kan termisk inspektion upptäcka?",
+    heading: "Det här syns i en värmebild",
     blocks: [
       { type: 'list', items: [
         "**Fukt:** våta partier i tak och fasad kan avvika i temperatur mot torra.",
@@ -66,7 +71,7 @@ const details: ArticleSection[] = [
     ],
   },
   {
-    heading: "När är det värt att göra?",
+    heading: "Tillfällen då termografering lönar sig",
     blocks: [
       { type: 'list', items: [
         "Energikostnaden är hög utan känd orsak.",
@@ -130,7 +135,7 @@ export default function TermiskInspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Termisk inspektion med drönare',
+              name: 'Termografering med drönare',
               description:
                 'Termisk inspektion med drönare och infraröd kamera. Fullradiometrisk datainsamling för byggnader och industri.',
               url: '/tjanster/termisk-inspektion',
@@ -148,13 +153,13 @@ export default function TermiskInspektionPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Termisk inspektion', url: '/tjanster/termisk-inspektion' },
+          { name: 'Termografering', url: '/tjanster/termisk-inspektion' },
         ]}
       />
 
       <Hero
-        headline="Termisk inspektion med drönare och infraröd kamera"
-        subheadline="Är hörnlägenheterna kalla trots att värmen är på? Vi jämför värmebilder av fasad och tak med de platser där ni märkt problem. Bilderna visar temperaturskillnader som kan behöva följas upp inifrån."
+        headline="Termografering med drönare"
+        subheadline="Är hörnlägenheterna kalla trots att värmen är på? Värmebilder av fasad och tak visar var värmen läcker ut. Ni får bilderna, tolkningen och en lista på det som bör undersökas närmare."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=termisk-inspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />
@@ -168,7 +173,7 @@ export default function TermiskInspektionPage() {
         ]}
       />
 
-      <AnswerSections sections={answers} />
+      <AnswerSections sections={[...answers, ...details]} />
 
       <BenefitsGrid
         headline="Fördelar med termisk inspektion från luften"
@@ -282,9 +287,7 @@ export default function TermiskInspektionPage() {
         ]}
       />
 
-      <AnswerSections sections={details} />
-
-      <FaqAccordion headline="Vanliga frågor om termisk inspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
@@ -295,13 +298,13 @@ export default function TermiskInspektionPage() {
               'Specialiserad termisk fuktdetektering för att lokalisera dolda fuktproblem.',
           },
           {
-            title: 'Takinspektion',
+            title: 'Takbesiktning',
             href: '/tjanster/takinspektion',
             description:
               'Kombinerad visuell och termisk takinspektion med drönare.',
           },
           {
-            title: 'Solcellsinspektion',
+            title: 'Besiktning av solceller',
             href: '/tjanster/solcellsinspektion',
             description:
               'Termisk inspektion av solcellsanläggningar för att identifiera hotspots och defekta paneler.',

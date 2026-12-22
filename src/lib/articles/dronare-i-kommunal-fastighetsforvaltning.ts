@@ -34,9 +34,9 @@ export const dronareIKommunalForvaltning: Article = {
         {
           type: 'list',
           items: [
-            '**Statusinspektion av tak** över beståndet — läckagebenägna skoltak och idrottshallar med stora, låglutande takytor är typiska kandidater. Se [takinspektion](/tjanster/takinspektion).',
+            '**Statusinspektion av tak** över beståndet — läckagebenägna skoltak och idrottshallar med stora, låglutande takytor är typiska kandidater. Se [takbesiktning](/tjanster/takinspektion).',
             '**Termisk kontroll** av klimatskal inför energiåtgärder — kartlägg [köldbryggor och värmeläckage](/kunskapsbank/koldbryggor-och-varmelackage) innan investeringsbeslut.',
-            '**Solcellsanläggningar** — kommunala tak får allt oftare solceller; regelbunden [solcellsinspektion](/tjanster/solcellsinspektion) skyddar investeringen.',
+            '**Solcellsanläggningar** — kommunala tak får allt oftare solceller; regelbunden [besiktning av solceller](/tjanster/solcellsinspektion) skyddar investeringen.',
             '**Fasad- och balkongkontroll** — säkerhetsbesiktning av äldre bestånd där nedfallande material vore en allvarlig risk. Se [vanliga fasadskador](/kunskapsbank/vanliga-fasadskador-och-hur-de-upptacks).',
             '**Skadedokumentation** — snabb bedömning efter storm, brand eller skadegörelse som underlag för [försäkringsärenden](/kunskapsbank/dronardokumentation-vid-forsakringsarenden).',
             '**Underlag till underhållsplaner** — inspektionsdata som grund för planering, se [Underhållsplan med drönarinspektion](/kunskapsbank/underhallsplan-med-dronarinspektion).',
@@ -92,7 +92,7 @@ export const dronareIKommunalForvaltning: Article = {
   ],
   relatedServices: [
     { href: '/branscher/kommuner', label: 'Kommuner' },
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/forvaltningsavtal', label: 'Förvaltningsavtal' },
   ],
   relatedArticles: [

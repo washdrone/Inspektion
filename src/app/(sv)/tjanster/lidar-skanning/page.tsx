@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'LiDAR-skanning med drönare — punktmoln och terrängmodell',
+  title: 'LiDAR-skanning med drönare – mark under träd',
   description:
     'LiDAR-skanning med drönare mäter markhöjder även i bevuxen terräng. Beställ klassificerade punktmoln, DTM och DSM i hela Sverige.',
   path: '/tjanster/lidar-skanning',
@@ -227,7 +227,7 @@ export default function LidarSkanningPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om LiDAR-skanning" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[

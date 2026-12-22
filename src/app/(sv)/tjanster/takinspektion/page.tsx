@@ -4,7 +4,6 @@ import { serviceSchema, faqSchema } from '@/lib/schema'
 import { Hero } from '@/components/Hero'
 import type { ArticleSection } from '@/lib/articles/types'
 import { AnswerSections } from '@/components/AnswerSections'
-import { PRICE_SV } from '@/components/FromPrices'
 import { TrustBar } from '@/components/TrustBar'
 import { BenefitsGrid } from '@/components/BenefitsGrid'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -16,34 +15,34 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Takinspektion och takbesiktning för BRF – pris",
-  description:
-    'Takinspektion med drönare från 11 000 kr exkl. moms. Se vad som syns, vad rapporten ger styrelsen och när ni behöver en besiktningsman.',
+  title: "Takbesiktning med drönare för brf – pris",
+  description: "Takbesiktning med drönare från 11 000 kr exkl. moms. Hela taket på bild, markerade skador och en rapport för underhållsplanen. Hela Sverige.",
   path: '/tjanster/takinspektion',
 })
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad kostar en besiktning av tak med drönare?",
-    blocks: [
-      { type: 'p', text: `Inspektion av ett tak på cirka 1 000 m² kostar från ${PRICE_SV.takLiten} och av ett tak på cirka 10 000 m² från ${PRICE_SV.takStor}, exklusive moms. Slutpriset beror på takets storlek och form, var fastigheten ligger och vad rapporten ska innehålla. Se [alla från-priser](/priser).` },
-    ],
-  },
-  {
     heading: "Vem kan inspektera ett tak?",
     blocks: [
-      { type: 'p', text: "Det beror på vad ni behöver veta. Vill ni ha ett dokumenterat läge inför underhållsplanen räcker ofta en drönarinspektion. Bilderna visar hela taket, skadorna märks ut och ni ser vad som är bråttom." },
-      { type: 'p', text: "Ska ett takarbete godkännas mot avtalet behöver ni en besiktningsman. Det gör inte vi, men besiktningsmannen kan ha nytta av bilderna. Misstänker ni fukt under tätskiktet behövs dessutom en kontroll på plats." },
+      { type: 'p', text: "En drönaroperatör, en takläggare eller en besiktningsman. Drönaren visar hela takets skick utan att någon klättrar. Ska ett utfört takarbete godkännas mot avtal behövs en besiktningsman, och det är inte vi. Misstänks fukt under tätskiktet behövs också en kontroll på plats." },
     ],
   },
   {
-    heading: "Vad behöver styrelsen få svar på?",
+    heading: "Hur vet man om man måste byta tak?",
     blocks: [
-      { type: 'list', items: [
-        "**Skicket i dag:** vilka skador finns och var sitter de?",
-        "**Prioriteringen:** vad behöver åtgärdas nu och vad kan vänta?",
-        "**Nästa steg:** vilka delar behöver undersökas på plats innan ni begär in priser?",
-      ] },
+      { type: 'p', text: "Tecken är många trasiga pannor, sprickor i tätskiktet, rost i plåten och läckage som kommer tillbaka. Sitter skadorna på några få ställen räcker ofta en lagning. En genomgång av hela taket visar vilket som gäller." },
+    ],
+  },
+  {
+    heading: "Måste man byta tak efter 50 år?",
+    blocks: [
+      { type: 'p', text: "Nej. Skicket avgör, inte åldern. Material, läge och underhåll gör att två lika gamla tak kan vara i helt olika skick. Dokumentera taket innan ni bestämmer er." },
+    ],
+  },
+  {
+    heading: "Det styrelsen får ut av rapporten",
+    blocks: [
+      { type: 'list', items: ["**Skicket i dag:** vilka skador som finns och var de sitter.", "**Ordningen:** vad som behöver åtgärdas nu och vad som kan vänta.", "**Nästa steg:** vad som ska undersökas på plats innan ni begär in priser."] },
       { type: 'p', text: "Läs mer i [guiden för bostadsrättsföreningar](/kunskapsbank/dronarinspektion-for-bostadsrattsforeningar)." },
     ],
   },
@@ -51,7 +50,7 @@ const answers: ArticleSection[] = [
 
 const details: ArticleSection[] = [
   {
-    heading: "Vad syns vid en takinspektion med drönare?",
+    heading: "Skador som syns från luften",
     blocks: [
       { type: 'p', text: "Vanliga bilder visar det som går att se på ytan:" },
       { type: 'list', items: [
@@ -110,7 +109,7 @@ export default function TakinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Takinspektion med drönare',
+              name: 'Takbesiktning med drönare',
               description:
                 "Få en dokumenterad överblick över takets synliga skick och områden som behöver undersökas närmare. Vi samlar in högupplösta bilder och, när uppdrag och förhållanden medger det, termiska data. Ni får en rapport med markerade avvikelser och rekommendationer för fortsatt uppföljning.",
               url: '/tjanster/takinspektion',
@@ -128,14 +127,14 @@ export default function TakinspektionPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Takinspektion', url: '/tjanster/takinspektion' },
+          { name: 'Takbesiktning', url: '/tjanster/takinspektion' },
         ]}
       />
 
       <Hero
-        headline="Takinspektion för BRF och fastighetsägare"
-        subheadline="Planerar ni takunderhåll eller följer ni upp en stormskada? Med drönare dokumenterar vi synliga skador. Ni får en rapport med markerade avvikelser och förslag på vad som behöver undersökas närmare."
-        ctaPrimary={{ label: "Begär offert på takinspektion", href: '/kontakt?service=takinspektion' }}
+        headline="Takbesiktning med drönare"
+        subheadline="Har ni hittat trasiga takpannor och undrar om det finns fler? Vi fotograferar hela taket och märker ut varje skada. Ni får en rapport som går att använda i underhållsplanen och när ni begär in priser."
+        ctaPrimary={{ label: "Begär offert på takbesiktning", href: '/kontakt?service=takinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />
 
@@ -148,7 +147,7 @@ export default function TakinspektionPage() {
         ]}
       />
 
-      <AnswerSections sections={answers} />
+      <AnswerSections sections={[...details, ...answers]} />
 
       <Deliverables
         image="takinspektion"
@@ -261,17 +260,12 @@ export default function TakinspektionPage() {
         ]}
       />
 
-
-
-
-      <AnswerSections sections={details} />
-
-      <FaqAccordion headline="Vanliga frågor om takinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
           {
-            title: 'Fasadinspektion',
+            title: 'Fasadbesiktning',
             href: '/tjanster/fasadinspektion',
             description:
               'Inspektion av fasader och byggnadsskal med högupplöst kamera och termisk analys.',
@@ -283,7 +277,7 @@ export default function TakinspektionPage() {
               'Termisk undersökning av avvikelser som kan indikera fukt och behöva följas upp.',
           },
           {
-            title: 'Solcellsinspektion',
+            title: 'Besiktning av solceller',
             href: '/tjanster/solcellsinspektion',
             description:
               'Termisk inspektion av solcellsanläggningar för att identifiera defekta paneler.',

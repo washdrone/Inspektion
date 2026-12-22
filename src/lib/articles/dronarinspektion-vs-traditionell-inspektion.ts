@@ -66,7 +66,7 @@ export const dronarinspektionVsTraditionell: Article = {
         {
           type: 'list',
           items: [
-            '**Regelbunden statuskontroll** — årlig översyn av tak och fasader utan kostnad för ställning. Se [takinspektion](/tjanster/takinspektion) och [fasadinspektion](/tjanster/fasadinspektion).',
+            '**Regelbunden statuskontroll** — årlig översyn av tak och fasader utan kostnad för ställning. Se [takbesiktning](/tjanster/takinspektion) och [fasadbesiktning](/tjanster/fasadinspektion).',
             '**Svåråtkomliga objekt** — höga byggnader, branta tak, skorstenar, master och [industrianläggningar](/tjanster/industriinspektion).',
             '**Stora ytor** — solcellsparker, stora takytor och fastighetsbestånd där manuell inspektion tar orimligt lång tid.',
             '**Inför upphandling** — ett dokumenterat nuläge gör att entreprenörer kan offerera på samma underlag.',
@@ -117,8 +117,8 @@ export const dronarinspektionVsTraditionell: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
     { href: '/hur-det-gar-till', label: 'Hur det går till' },
   ],
   relatedArticles: [

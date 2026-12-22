@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'BIM-underlag från drönardata — inmätt verklighet för projektering',
+  title: 'BIM-underlag med drönare – inmätt för projektering',
   description:
     'Beställ BIM-underlag för projektering i hela Sverige. Få georefererade punktmoln, mesh, ortofoton och terrängmodeller i vanliga utbytesformat.',
   path: '/tjanster/bim-underlag',
@@ -227,7 +227,7 @@ export default function BimUnderlagPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om BIM-underlag" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[

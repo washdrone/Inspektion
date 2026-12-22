@@ -3,16 +3,34 @@ import type { Article } from './types'
 export const reglerForDronarflygning: Article = {
   slug: 'regler-for-dronarflygning-i-sverige',
   title: 'Regler för drönarflygning i Sverige — det här gäller',
-  metaTitle: 'Regler för drönarflygning i Sverige',
-  metaDescription: 'Vilka regler gäller för drönarflygning i Sverige? Läs om operatörsregistrering, drönarkort och vad som påverkar var du får flyga.',
+  metaTitle: 'Drönarkort, drönarkarta och regler 2026',
+  metaDescription: 'Vad krävs för att ta drönarkort och var får man flyga? Läs om drönarkort, drönarkartan och reglerna 2026, och när det är enklare att anlita ett företag.',
   description:
     'EU:s drönarregler gäller i Sverige: operatörsregistrering, drönarkort, maxhöjd 120 meter och krav på synkontakt. Guide till kategorier, kamerabilder och vad som gäller vid professionell flygning.',
   category: 'Regler & säkerhet',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Drönarflygning i Sverige regleras av EU:s gemensamma drönarregelverk (förordning (EU) 2019/947) med Transportstyrelsen som ansvarig myndighet. I korthet: de flesta drönaroperatörer måste registrera sig, fjärrpiloten behöver drönarkort, flyghöjden är normalt begränsad till 120 meter och drönaren ska hållas inom synhåll. Vid professionell flygning i tätbebyggda områden eller nära människor tillkommer ytterligare krav.',
   sections: [
+    {
+      heading: 'Vad krävs för att ta drönarkort?',
+      blocks: [
+        { type: 'p', text: 'Kortet A1/A3 tar du med ett prov på nätet hos Transportstyrelsen: 40 flervalsfrågor, minst 75 procent rätt. För A2 krävs dessutom ett övervakat prov med 30 frågor hos en auktoriserad drönarskola. Kortet gäller i fem år. Åldersgränsen för att flyga på egen hand är 15 år.' },
+      ],
+    },
+    {
+      heading: 'Måste man ha drönarkort för alla drönare?',
+      blocks: [
+        { type: 'p', text: 'Nej. Kravet gäller drönare som väger 250 gram eller mer. Sedan den 1 januari 2026 är det straffbart att flyga utan drönarkort när kravet gäller.' },
+      ],
+    },
+    {
+      heading: 'Drönarkarta: se var du får flyga',
+      blocks: [
+        { type: 'p', text: 'Luftfartsverkets drönarkarta visar kontrollzoner och restriktionsområden. Kontrollera den före varje flygning, eftersom zonerna kan ändras. Anlitar du ett företag för jobbet behöver du inget eget drönarkort. Då kontrollerar vi kartan, luftrummet och de tillstånd som behövs.' },
+      ],
+    },
     {
       heading: 'Tre kategorier av drönarflygning',
       blocks: [
@@ -127,7 +145,7 @@ export const reglerForDronarflygning: Article = {
   ],
   relatedServices: [
     { href: '/hur-det-gar-till', label: 'Hur det går till' },
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/tjanster/industriinspektion', label: 'Industriinspektion' },
   ],
   relatedArticles: [

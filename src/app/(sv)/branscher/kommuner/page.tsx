@@ -10,7 +10,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för kommuner | SurveyDrone',
+  title: 'Tak och fasader på skolor och kommunala hus',
   description:
     'Drönarinspektion av kommunala fastigheter, skolor, idrottshallar och infrastruktur. Termisk kamera och dokumentation. EASA-certifierade piloter.',
   path: '/branscher/kommuner',
@@ -84,7 +84,7 @@ export default function KommunerPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för kommuner"
+        headline="Tak och fasader på kommunala fastigheter"
         subheadline="Få kontroll över skicket på era kommunala fastigheter och anläggningar. Med termisk kamera och drönarteknik kartlägger vi underhållsbehov på skolor, idrottshallar och offentliga byggnader — effektivt och utan störning i verksamheten."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Våra tjänster', href: '/tjanster/takinspektion' }}

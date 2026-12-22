@@ -43,8 +43,8 @@ export const vadArDronarinspektion: Article = {
           type: 'list',
           items: [
             '**Tak** — takpannor, plåttak, papptak, skorstenar, hängrännor och taksäkerhet. Läs mer om [takinspektion med drönare](/tjanster/takinspektion).',
-            '**Fasader** — puts, tegel, fogar, balkonger och infästningar. Se [fasadinspektion](/tjanster/fasadinspektion).',
-            '**Solcellsanläggningar** — defekta celler, strängfel och hotspots identifieras med termisk kamera. Se [solcellsinspektion](/tjanster/solcellsinspektion).',
+            '**Fasader** — puts, tegel, fogar, balkonger och infästningar. Se [fasadbesiktning](/tjanster/fasadinspektion).',
+            '**Solcellsanläggningar** — defekta celler, strängfel och hotspots identifieras med termisk kamera. Se [besiktning av solceller](/tjanster/solcellsinspektion).',
             '**Industrianläggningar** — skorstenar, cisterner, rörbryggor och andra svåråtkomliga konstruktioner. Se [industriinspektion](/tjanster/industriinspektion).',
             '**Vindkraftverk** — rotorblad och torn. Se [vindkraftinspektion](/tjanster/vindkraftinspektion).',
             '**Mark och volymer** — upplag, täkter och byggarbetsplatser mäts in med [drönarinmätning](/tjanster/dronarinmatning) och [volymberäkning](/tjanster/volymberakning).',
@@ -113,10 +113,10 @@ export const vadArDronarinspektion: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
-    { href: '/tjanster/solcellsinspektion', label: 'Solcellsinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
+    { href: '/tjanster/solcellsinspektion', label: 'Besiktning av solceller' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
   ],
   relatedArticles: [
     'dronarinspektion-vs-traditionell-inspektion',

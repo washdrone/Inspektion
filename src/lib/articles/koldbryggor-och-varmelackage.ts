@@ -57,7 +57,7 @@ export const koldbryggorOchVarmelackage: Article = {
         },
         {
           type: 'p',
-          text: 'Termografering av klimatskalet beställs som [termisk inspektion](/tjanster/termisk-inspektion) och kombineras ofta med [takinspektion](/tjanster/takinspektion) vid samma tillfälle.',
+          text: 'Termografering av klimatskalet beställs som [termografering](/tjanster/termisk-inspektion) och kombineras ofta med [takbesiktning](/tjanster/takinspektion) vid samma tillfälle.',
         },
       ],
     },
@@ -89,8 +89,8 @@ export const koldbryggorOchVarmelackage: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
     { href: '/branscher/fastighet', label: 'Fastighetsbranschen' },
   ],
   relatedArticles: [

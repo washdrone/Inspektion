@@ -13,9 +13,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: '3D-kartläggning med drönare — fotogrammetri och ortofoto',
-  description:
-    '3D-kartläggning med drönare. Fotogrammetri, ortofoto och punktmoln med RTK/GNSS-positionering. EASA-certifierade piloter. Hela Sverige.',
+  title: "Ortofoto med drönare och uppföljning av byggen",
+  description: "Ortofoto med drönare över mark, tomt och byggplats. Skalriktiga flygbilder att mäta i och jämföra mellan etapper. Hela Sverige.",
   path: '/tjanster/3d-kartlaggning',
 })
 
@@ -70,7 +69,7 @@ export default function KartlaggningPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: '3D-kartläggning med drönare',
+              name: 'Ortofoto och kartläggning med drönare',
               description:
                 '3D-kartläggning med drönare. Fotogrammetri, ortofoto och punktmoln med RTK/GNSS-positionering.',
               url: '/tjanster/3d-kartlaggning',
@@ -88,14 +87,14 @@ export default function KartlaggningPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: '3D-kartläggning', url: '/tjanster/3d-kartlaggning' },
+          { name: 'Ortofoto och kartläggning', url: '/tjanster/3d-kartlaggning' },
         ]}
       />
 
       <Hero
         eyebrow="Kartläggning & 3D för företag"
-        headline="3D-kartläggning med drönare — fotogrammetri och ortofoto"
-        subheadline="Skapa mätbara 3D-modeller, ortofoto och punktmoln med RTK/GNSS-positionering med centimeternoggrannhet. Våra EASA-certifierade piloter levererar mätbara digitala underlag för projektering, byggdokumentation och förvaltning."
+        headline="Ortofoto och kartläggning med drönare"
+        subheadline="En skalriktig flygbild över hela området, tagen den dag ni behöver den. Flyg samma yta igen nästa månad och se vad som har hänt på bygget."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=3d-kartlaggning' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />
@@ -221,7 +220,7 @@ export default function KartlaggningPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om 3D-kartläggning" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
@@ -237,7 +236,7 @@ export default function KartlaggningPage() {
               'Inspektion av industrianläggningar med visuell och termisk analys.',
           },
           {
-            title: 'Fasadinspektion',
+            title: 'Fasadbesiktning',
             href: '/tjanster/fasadinspektion',
             description:
               'Detaljerad inspektion av fasader med högupplöst kamera och termisk analys.',

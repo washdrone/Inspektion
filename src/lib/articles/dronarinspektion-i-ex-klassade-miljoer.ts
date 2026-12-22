@@ -106,7 +106,7 @@ export const dronarinspektionExMiljoer: Article = {
   ],
   relatedServices: [
     { href: '/tjanster/industriinspektion', label: 'Industriinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
     { href: '/branscher/industri', label: 'Industribranschen' },
   ],
   relatedArticles: [

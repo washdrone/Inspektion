@@ -44,7 +44,7 @@ export const hittaFuktskador: Article = {
         },
         {
           type: 'p',
-          text: 'Drönaren gör det möjligt att termografera hela tak- och fasadytor på kort tid — även på byggnader där det annars krävts ställning eller skylift. Läs mer om [fuktinspektion](/tjanster/fuktinspektion) och [takinspektion](/tjanster/takinspektion).',
+          text: 'Drönaren gör det möjligt att termografera hela tak- och fasadytor på kort tid — även på byggnader där det annars krävts ställning eller skylift. Läs mer om [fuktinspektion](/tjanster/fuktinspektion) och [takbesiktning](/tjanster/takinspektion).',
         },
       ],
     },
@@ -119,8 +119,8 @@ export const hittaFuktskador: Article = {
   ],
   relatedServices: [
     { href: '/tjanster/fuktinspektion', label: 'Fuktinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
   ],
   relatedArticles: [
     'sa-fungerar-termografi-med-dronare',

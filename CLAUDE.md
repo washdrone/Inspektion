@@ -29,6 +29,9 @@ Följande är verifierat och kan användas fritt:
 - **Certifieringar**: EASA-certifierade fjärrpiloter
 - **Termografi**: Certifierad termograför finns (ägaren 2026-12-22). Ange inte nivå eller norm, det är inte bekräftat
 - **Gränser mot systersajterna** (ägaren 2026-12-22): SurveyDrone har mark, massor, inmätning, vindkraft och inspektion med rapport. OrthoDrone har 3D av byggnader. GridDrone har elnät och järnväg. washdrone.se har tak som ska tvättas. Skriv inte att takinspektionen är "oberoende"
+- **Tjänster tillagda av ägaren 2026-12-22**: situationsplan och inmätt tomtkarta, eltermografering, digital tvilling. Nybyggnadskarta utfärdas av kommunen, skriv aldrig att vi gör den. SBF 1031 får bara nämnas som något som bekräftas i offerten
+- **Sökord**: en huvudsida per sökord. Startsidan äger drönarinspektion, takinspektion äger takbesiktning, ortssidorna äger takbesiktning + ort. Frågor på sajten ska vara riktiga frågor från Google, aldrig egna påhitt
+- **Ortssidor**: 28 orter i `src/lib/cities.ts`, tre upplägg i `CityPage.tsx`. Ortsfakta ska ha källa. Två ortssidor får dela högst 40 % text
 - **Försäkring**: Ansvarsförsäkrade
 - **Erfarenhet**: Ex-klassade zoner (bekräftat)
 - **Täckning**: Hela Sverige
@@ -38,5 +41,5 @@ Följande är verifierat och kan användas fritt:
 
 - Next.js-sajt (App Router) med TypeScript och Tailwind CSS
 - Innehåller tjänstesidor för drönarinspektioner: tak, fasad, solceller, industri, byggdokumentation
-- Regionala SEO-sidor: Stockholm, Göteborg, Malmö, Uppsala, Linköping, Örebro, Västerås, Umeå, Luleå
+- Regionala SEO-sidor: 28 orter, listan finns i `src/lib/cities.ts`
 - Målgrupp: B2B-kunder i hela Sverige (fastighetsförvaltare, byggföretag, energibolag, industri)

@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { createMetadata } from '@/lib/metadata'
 import { faqSchema } from '@/lib/schema'
-import { REGION_LINKS, SERVICE_LINKS } from '@/lib/constants'
+import { INSPECTION_LINKS, REGION_LINKS, SURVEY_LINKS } from '@/lib/constants'
 import { Hero } from '@/components/Hero'
 import { TrustBar } from '@/components/TrustBar'
 import { ProcessSteps } from '@/components/ProcessSteps'
@@ -13,8 +13,8 @@ import { CtaBand } from '@/components/CtaBand'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion och inmätning i hela Sverige',
-  description: 'Drönarinspektion av tak, fasader, solceller och industri, samt inmätning och volymberäkning. Ni får bilder och en tydlig rapport. Begär offert.',
+  title: 'Drönarinspektion i hela Sverige – tak och fasad',
+  description: 'Drönarinspektion av tak, fasad och solceller, termografering och inmätning. Takbesiktning från 11 000 kr exkl. moms. Hela Sverige. Begär offert.',
   path: '/',
 })
 
@@ -26,27 +26,25 @@ const homeFaqItems = [
   { question: 'Arbetar ni i hela Sverige?', answer: 'Ja, SurveyDrone tar uppdrag i hela Sverige. Vi stämmer av platsens tillgänglighet, luftrum, väder och planering innan uppdraget genomförs.' },
   { question: 'Kan vi följa samma objekt över tid?', answer: 'Ja, återkommande inspektion eller inmätning kan användas för att följa förändringar. Omfattning, intervall och jämförelseunderlag bestäms för objektet. Läs mer om förvaltningsavtal eller beskriv behovet i förfrågan.' },
 ]
-const inspection = SERVICE_LINKS.filter(link => /inspektion$/.test(link.href))
-const surveying = SERVICE_LINKS.filter(link => !/inspektion$/.test(link.href))
 
 export default function HomePage() {
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(homeFaqItems)) }} />
     <Hero
       eyebrow="Drönartjänster för företag och fastighetsägare"
-      headline="Drönarinspektion och inmätning i hela Sverige"
-      subheadline="Vi inspekterar tak, fasader, solceller och industrianläggningar med drönare, och mäter in mark, upplag och byggområden. Ni får bilder, analys och en rapport att fatta beslut på."
+      headline="Drönarinspektion i hela Sverige"
+      subheadline="Takbesiktning, termografering och fasadbesiktning utan ställning. Vi mäter också in mark, upplag och byggen. Ni får bilder, markerade skador och en rapport att fatta beslut på."
       ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
       ctaSecondary={{ label: 'Hitta rätt tjänst', href: '#tjanster' }}
     />
     <TrustBar items={['EASA-certifierade fjärrpiloter', 'Ansvarsförsäkrade', 'Visuell och termisk inspektion', 'Inmätning och 3D-underlag']} />
     <section id="tjanster" className="section-padding">
       <div className="container-content">
-        <h2 className="text-heading-lg sm:text-display">Vad behöver ni få svar på?</h2><Gallery />
+        <h2 className="text-heading-lg sm:text-display">Våra tjänster</h2><Gallery />
         <div className="mt-8 grid gap-6 lg:grid-cols-2">
           {[
-            { title: 'Inspektion', intro: 'För fastighetsägare, förvaltare och driftansvariga som behöver dokumentera skick och prioritera fortsatt undersökning eller underhåll.', result: 'Bilder, markerade avvikelser och en rapport att använda vid uppföljning.', links: inspection },
-            { title: 'Inmätning och 3D', intro: 'För entreprenörer, projektörer och upplagsansvariga som behöver aktuella mätdata för planering, beräkning eller jämförelse.', result: 'Mätunderlag, volymrapport eller modell i överenskommet format.', links: surveying },
+            { title: 'Inspektion', intro: 'För fastighetsägare, förvaltare och driftansvariga som behöver dokumentera skick och prioritera fortsatt undersökning eller underhåll.', result: 'Bilder, markerade avvikelser och en rapport att använda vid uppföljning.', links: INSPECTION_LINKS },
+            { title: 'Inmätning och 3D', intro: 'För entreprenörer, projektörer och upplagsansvariga som behöver aktuella mätdata för planering, beräkning eller jämförelse.', result: 'Mätunderlag, volymrapport eller modell i överenskommet format.', links: SURVEY_LINKS },
           ].map(group => <div key={group.title} className="rounded-2xl border border-dark-200 bg-dark-50 p-6 sm:p-8">
             <h3 className="text-2xl font-bold text-dark-900">{group.title}</h3>
             <p className="mt-4 text-base leading-relaxed text-dark-600">{group.intro}</p>
@@ -61,8 +59,8 @@ export default function HomePage() {
     <div className="section-padding"><div className="container-content max-w-3xl">
       <h2 className="text-heading-lg sm:text-display">Vad är en drönarinspektion?</h2>
       <p className="mt-6 text-base leading-relaxed text-dark-600">Vid en drönarinspektion, ibland kallad drönarbesiktning, fotograferar en drönare tak, fasader eller anläggningar på nära håll, utan ställning eller skylift. En värmekamera kan också visa temperaturskillnader som behöver följas upp. Ni får bilderna och en rapport med det vi har hittat.</p>
-      <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takinspektion</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadinspektion</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">solcellsinspektion</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termisk inspektion</Link>. Vill ni veta mer om metoden? Läs guiden <Link href="/kunskapsbank/vad-ar-dronarinspektion" className="link-inline">Vad är drönarinspektion?</Link></p>
-      <h3 className="mt-8 text-xl font-semibold text-dark-900">Drönarinspektion nära er</h3>
+      <p className="mt-4 text-base leading-relaxed text-dark-600">Vanliga uppdrag är <Link href="/tjanster/takinspektion" className="link-inline">takbesiktning</Link>, <Link href="/tjanster/fasadinspektion" className="link-inline">fasadbesiktning</Link>, <Link href="/tjanster/solcellsinspektion" className="link-inline">besiktning av solceller</Link> och <Link href="/tjanster/termisk-inspektion" className="link-inline">termografering</Link>. Vill ni veta mer om metoden? Läs guiden <Link href="/kunskapsbank/vad-ar-dronarinspektion" className="link-inline">Vad är drönarinspektion?</Link></p>
+      <h3 id="orter" className="mt-8 scroll-mt-28 text-xl font-semibold text-dark-900">Takbesiktning och drönarinspektion på er ort</h3>
       <p className="mt-3 text-base text-dark-600">Vi tar uppdrag i hela Sverige. Läs mer om orterna:</p>
       <ul className="mt-4 flex flex-wrap gap-2">
         {REGION_LINKS.map(link => <li key={link.href}><Link href={link.href} className="block rounded-lg border border-dark-200 bg-white px-4 py-2 text-sm font-semibold text-brand-700 hover:border-brand-500">{link.label}</Link></li>)}
@@ -73,8 +71,8 @@ export default function HomePage() {
         <h2 className="text-heading-lg sm:text-display">Från bilder och mätdata till nästa beslut</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {[
-            { title: 'Planera underhåll', text: 'Dokumentera synliga skador och avvikelser. Använd rapporten för att planera fortsatt kontroll och diskutera åtgärder med förvaltare eller entreprenör.', href: '/tjanster/takinspektion', label: 'Läs om takinspektion' },
-            { title: 'Lokalisera avvikelser', text: 'Koppla termiska och visuella fynd till platsen i solcellsanläggningen. Ge driftorganisationen underlag för fortsatt felsökning.', href: '/tjanster/solcellsinspektion', label: 'Läs om solcellsinspektion' },
+            { title: 'Planera underhåll', text: 'Dokumentera synliga skador och avvikelser. Använd rapporten för att planera fortsatt kontroll och diskutera åtgärder med förvaltare eller entreprenör.', href: '/tjanster/takinspektion', label: 'Läs om takbesiktning' },
+            { title: 'Lokalisera avvikelser', text: 'Koppla termiska och visuella fynd till platsen i solcellsanläggningen. Ge driftorganisationen underlag för fortsatt felsökning.', href: '/tjanster/solcellsinspektion', label: 'Läs om besiktning av solceller' },
             { title: 'Följ volymer', text: 'Få volymen redovisad i kubikmeter med referensyta och metod. Jämför mättillfällen för att följa förändringar i upplag eller schakt.', href: '/tjanster/volymberakning', label: 'Läs om volymberäkning' },
           ].map(item => <div key={item.title} className="card flex flex-col"><h3 className="text-xl font-semibold">{item.title}</h3><p className="mt-3 flex-1 text-base leading-relaxed text-dark-600">{item.text}</p><Link href={item.href} className="link-inline mt-5 font-medium">{item.label}</Link></div>)}
         </div>

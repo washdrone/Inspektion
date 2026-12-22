@@ -1,7 +1,11 @@
 import { PRIVACY_PATH, PRIVACY_VISIBLE } from '@/lib/privacy'
 import {FooterTitle} from './FooterTitle'
 import Link from 'next/link'
-import { SERVICE_LINKS, INDUSTRY_LINKS, REGION_LINKS, COMPANY_LINKS, CONTACT } from '@/lib/constants'
+import { INSPECTION_LINKS, SURVEY_LINKS, REGION_LINKS, COMPANY_LINKS, CONTACT } from '@/lib/constants'
+
+/** Korta listor: hela menyn på varje sida gör sidorna onödigt lika. Alla tjänster och orter finns på startsidan. */
+const FOOTER_SERVICES = [...INSPECTION_LINKS.slice(0, 3), ...SURVEY_LINKS.slice(0, 2), { href: '/#tjanster', label: 'Alla tjänster' }]
+const FOOTER_REGIONS = [...REGION_LINKS.slice(0, 3), { href: '/#orter', label: 'Alla orter' }]
 
 export function Footer() {
   return (
@@ -12,31 +16,17 @@ export function Footer() {
           <div className="sm:col-span-2 lg:col-span-3">
             <Link href="/" className="sdBrand"><img src="/survey/logo-v.svg" alt="SurveyDrone" width="458" height="88" />
             </Link>
-            <p className="mt-4 text-sm leading-relaxed text-dark-300">
-              Drönarinspektion, inmätning och 3D-underlag i hela Sverige. EASA-certifierade piloter och metoder anpassade efter uppdraget.
-            </p>
+            <p className="mt-4 text-sm leading-relaxed text-dark-300">Drönarinspektion och inmätning i hela Sverige.</p>
             <div className="mt-4 text-sm text-dark-300">
               <a href={`mailto:${CONTACT.email}`} className="transition-colors hover:text-accent-400">{CONTACT.email}</a>
             </div>
           </div>
 
           {/* Tjänster */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <FooterTitle title="Tjänster" />
             <ul className="mt-4 space-y-2.5">
-              {SERVICE_LINKS.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-sm text-dark-300 transition-colors hover:text-accent-400">{link.label}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Branscher */}
-          <div className="lg:col-span-2">
-            <FooterTitle title="Branscher" />
-            <ul className="mt-4 space-y-2.5">
-              {INDUSTRY_LINKS.map((link) => (
+              {FOOTER_SERVICES.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-dark-300 transition-colors hover:text-accent-400">{link.label}</Link>
                 </li>
@@ -45,7 +35,7 @@ export function Footer() {
           </div>
 
           {/* Företag */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <FooterTitle title="Företag" />
             <ul className="mt-4 space-y-2.5">
               {COMPANY_LINKS.map((link) => (
@@ -58,9 +48,9 @@ export function Footer() {
 
           {/* Regioner — wide right */}
           <div className="sm:col-span-2 lg:col-span-3">
-            <FooterTitle title="Regioner" />
+            <FooterTitle title="Orter" />
             <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5">
-              {REGION_LINKS.map((link) => (
+              {FOOTER_REGIONS.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-dark-300 transition-colors hover:text-accent-400">{link.label}</Link>
                 </li>

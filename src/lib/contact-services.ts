@@ -2,32 +2,38 @@ export const CONTACT_SERVICES = [
   {
     "sv": "takinspektion",
     "en": "roof-inspection",
-    "labelSv": "Takinspektion",
+    "labelSv": "Takbesiktning",
     "labelEn": "Roof inspection"
+  },
+  {
+    "sv": "termisk-inspektion",
+    "en": "thermal-inspection",
+    "labelSv": "Termografering",
+    "labelEn": "Thermal inspection"
   },
   {
     "sv": "fasadinspektion",
     "en": "facade-inspection",
-    "labelSv": "Fasadinspektion",
+    "labelSv": "Fasadbesiktning",
     "labelEn": "Facade inspection"
   },
   {
     "sv": "solcellsinspektion",
     "en": "solar-panel-inspection",
-    "labelSv": "Solcellsinspektion",
+    "labelSv": "Solceller",
     "labelEn": "Solar panel inspection"
-  },
-  {
-    "sv": "termisk-inspektion",
-    "en": "thermal-inspection",
-    "labelSv": "Termisk inspektion",
-    "labelEn": "Thermal inspection"
   },
   {
     "sv": "fuktinspektion",
     "en": "moisture-inspection",
-    "labelSv": "Fuktinspektion",
+    "labelSv": "Läckage och fukt",
     "labelEn": "Moisture inspection"
+  },
+  {
+    "sv": "eltermografering",
+    "en": "electrical-thermography",
+    "labelSv": "Eltermografering",
+    "labelEn": "Electrical thermography"
   },
   {
     "sv": "industriinspektion",
@@ -38,14 +44,20 @@ export const CONTACT_SERVICES = [
   {
     "sv": "vindkraftinspektion",
     "en": "wind-turbine-inspection",
-    "labelSv": "Vindkraftinspektion",
+    "labelSv": "Vindkraft",
     "labelEn": "Wind turbine inspection"
   },
   {
     "sv": "dronarinmatning",
     "en": "drone-surveying",
-    "labelSv": "Drönarinmätning",
+    "labelSv": "Inmätning",
     "labelEn": "Drone surveying"
+  },
+  {
+    "sv": "situationsplan",
+    "en": "site-plan",
+    "labelSv": "Situationsplan och tomtkarta",
+    "labelEn": "Site plan and plot map"
   },
   {
     "sv": "volymberakning",
@@ -56,13 +68,13 @@ export const CONTACT_SERVICES = [
   {
     "sv": "fotogrammetri-3d-modell",
     "en": "photogrammetry-3d-model",
-    "labelSv": "Fotogrammetri och 3D-modell",
+    "labelSv": "Punktmoln och 3D-modell",
     "labelEn": "Photogrammetry and 3D model"
   },
   {
     "sv": "3d-kartlaggning",
     "en": "3d-mapping",
-    "labelSv": "3D-kartläggning",
+    "labelSv": "Ortofoto",
     "labelEn": "3D mapping"
   },
   {
@@ -70,6 +82,12 @@ export const CONTACT_SERVICES = [
     "en": "lidar-scanning",
     "labelSv": "LiDAR-skanning",
     "labelEn": "LiDAR scanning"
+  },
+  {
+    "sv": "markmodellering",
+    "en": "terrain-modeling",
+    "labelSv": "Terrängmodell",
+    "labelEn": "Terrain modeling"
   },
   {
     "sv": "bim-underlag",
@@ -82,12 +100,6 @@ export const CONTACT_SERVICES = [
     "en": "digital-twin",
     "labelSv": "Digital tvilling",
     "labelEn": "Digital twin"
-  },
-  {
-    "sv": "markmodellering",
-    "en": "terrain-modeling",
-    "labelSv": "Markmodellering",
-    "labelEn": "Terrain modeling"
   },
   {
     "sv": "forvaltningsavtal",

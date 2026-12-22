@@ -9,10 +9,16 @@ export const vadArEttOrtofoto: Article = {
     'Ett ortofoto är en flygbild som korrigerats geometriskt så att den har enhetlig skala och kan användas som karta. Så skapas ortofoton med drönare och så används de i bygg och förvaltning.',
   category: 'Mätning & 3D',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Ett ortofoto är en flygbild som korrigerats geometriskt — ortorektifierats — så att den får enhetlig skala över hela bilden och kan användas som en karta. I ett vanligt flygfoto lutar byggnader och skalan varierar med avståndet från kameran; i ett ortofoto är varje punkt återgiven rakt uppifrån, vilket gör att avstånd och ytor kan mätas direkt i bilden.',
   sections: [
+    {
+      heading: 'Vad är ortofoto?',
+      blocks: [
+        { type: 'p', text: 'Ett ortofoto är en flygbild som rättats så att skalan är densamma överallt. Därför går det att mäta i bilden som i en karta.' },
+      ],
+    },
     {
       heading: 'Skillnaden mellan flygfoto och ortofoto',
       blocks: [

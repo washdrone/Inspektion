@@ -53,7 +53,7 @@ export const besiktningSolcellsanlaggning: Article = {
         {
           type: 'list',
           items: [
-            '**Termisk inspektion av panelerna** — hittar [hotspots](/kunskapsbank/hotspots-i-solceller), diodfel, strängfel och PID som inte syns för ögat. Utförs effektivast med drönare över hela anläggningen, se [solcellsinspektion](/tjanster/solcellsinspektion).',
+            '**Termisk inspektion av panelerna** — hittar [hotspots](/kunskapsbank/hotspots-i-solceller), diodfel, strängfel och PID som inte syns för ögat. Utförs effektivast med drönare över hela anläggningen, se [besiktning av solceller](/tjanster/solcellsinspektion).',
             '**Detaljerad visuell kontroll** — mikrosprickor, delaminering, snail trails och skador på kablage och kontaktdon dokumenteras på nära håll.',
             '**Elektrisk kontroll** — mätningar på strängnivå och kontroll av skyddsfunktioner, utförs av behörig elinstallatör.',
             '**Infästningar och montage** — kontroll av att montagesystemet sitter fast och att genomföringar i taket är täta, särskilt efter storm.',
@@ -114,8 +114,8 @@ export const besiktningSolcellsanlaggning: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/solcellsinspektion', label: 'Solcellsinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/solcellsinspektion', label: 'Besiktning av solceller' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
     { href: '/branscher/energi', label: 'Energibranschen' },
   ],
   relatedArticles: [

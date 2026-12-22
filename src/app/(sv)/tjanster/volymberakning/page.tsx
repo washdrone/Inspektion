@@ -49,7 +49,7 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vad kostar det och vad behöver ni skicka?",
+    heading: "Pris och underlag",
     blocks: [
       { type: 'p', text: "Priset beror på antal upplag, områdets storlek, plats och vad som ska levereras. Skicka adress eller karta, ungefär hur många högar det gäller och när siffran ska vara klar. Har ni en äldre inmätning av marken kan den användas som bottenyta." },
     ],
@@ -263,7 +263,7 @@ export default function VolymberakningPage() {
 
 
 
-      <FaqAccordion headline="Vanliga frågor om volymberäkning" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[

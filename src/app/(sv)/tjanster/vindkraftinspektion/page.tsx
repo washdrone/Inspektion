@@ -24,13 +24,13 @@ export const metadata: Metadata = createMetadata({
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad kostar inspektion av rotorblad?",
+    heading: "Pris på inspektion av rotorblad",
     blocks: [
       { type: 'p', text: `Inspektion av rotorbladen på två vindkraftverk kostar från ${PRICE_SV.vind} exklusive moms. Antal verk, plats och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
     ],
   },
   {
-    heading: "När bör rotorbladen inspekteras?",
+    heading: "Tidpunkt för kontroll av rotorblad",
     blocks: [
       { type: 'list', items: [
         "Före garantitidens slut, så att skador kan reklameras i tid.",
@@ -41,7 +41,7 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vad behöver ni ordna?",
+    heading: "Det ni ordnar före flygningen",
     blocks: [
       { type: 'p', text: "Verket måste stå stilla medan bladen fotograferas. Ni ger oss tillträde, en kontaktperson i driften och verkets typ och höjd. Har ni en tidigare rapport kan den användas som jämförelse." },
       { type: 'p', text: "Rapporten visar vilket blad skadan sitter på och hur allvarlig den bedöms vara. Reparationer görs av en bladtekniker." },
@@ -252,7 +252,7 @@ export default function VindkraftinspektionPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om vindkraftinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
@@ -263,7 +263,7 @@ export default function VindkraftinspektionPage() {
               'Inspektion av industrianläggningar, skorstenar, cisterner och annan infrastruktur.',
           },
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Generell infraröd inspektion för att identifiera värmeavvikelser och dolda problem.',

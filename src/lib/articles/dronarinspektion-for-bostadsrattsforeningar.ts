@@ -17,7 +17,7 @@ export const dronarinspektionForBrf: Article = {
       heading: "Takbesiktning för BRF: vad behöver styrelsen veta inför underhållsplanen?",
       blocks: [
         { type: 'p', text: "Tre saker: vilket skick taket har, vad som är akut och vad som kan vänta. Med det underlaget kan ni lägga rätt år och rätt summa i planen, och ni slipper byta ett tak som håller längre." },
-        { type: 'p', text: "En [takinspektion](/tjanster/takinspektion) med drönare visar synliga skador på hela taket. Ska ett utfört takarbete godkännas behöver ni i stället en besiktningsman." },
+        { type: 'p', text: "En [takbesiktning](/tjanster/takinspektion) med drönare visar synliga skador på hela taket. Ska ett utfört takarbete godkännas behöver ni i stället en besiktningsman." },
       ],
     },
     {
@@ -41,10 +41,10 @@ export const dronarinspektionForBrf: Article = {
         {
           type: 'list',
           items: [
-            '**Tak** — takbeläggning, skorstenar, genomföringar, hängrännor och taksäkerhet. Se [takinspektion](/tjanster/takinspektion) och guiden [Så går en takinspektion till](/kunskapsbank/sa-gar-en-takinspektion-till).',
-            '**Fasader och balkonger** — puts, fogar, balkongplattor och infästningar. Se [fasadinspektion](/tjanster/fasadinspektion).',
-            '**Termisk kontroll** — värmeläckage och misstänkta fuktområden i klimatskalet. Se [termisk inspektion](/tjanster/termisk-inspektion).',
-            '**Solceller** — allt fler föreningar har solceller på taken; regelbunden [solcellsinspektion](/tjanster/solcellsinspektion) skyddar investeringen.',
+            '**Tak** — takbeläggning, skorstenar, genomföringar, hängrännor och taksäkerhet. Se [takbesiktning](/tjanster/takinspektion) och guiden [Så går en takinspektion till](/kunskapsbank/sa-gar-en-takinspektion-till).',
+            '**Fasader och balkonger** — puts, fogar, balkongplattor och infästningar. Se [fasadbesiktning](/tjanster/fasadinspektion).',
+            '**Termisk kontroll** — värmeläckage och misstänkta fuktområden i klimatskalet. Se [termografering](/tjanster/termisk-inspektion).',
+            '**Solceller** — allt fler föreningar har solceller på taken; regelbunden [besiktning av solceller](/tjanster/solcellsinspektion) skyddar investeringen.',
           ],
         },
       ],
@@ -111,8 +111,8 @@ export const dronarinspektionForBrf: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
     { href: '/forvaltningsavtal', label: 'Förvaltningsavtal' },
     { href: '/branscher/fastighet', label: 'Fastighetsbranschen' },
   ],

@@ -3,6 +3,7 @@ import { BASE_URL } from '@/lib/metadata'
 import { languagePairFor } from '@/lib/i18n'
 import { ARTICLES } from '@/lib/articles'
 import { ARTICLES_EN } from '@/lib/articles-en'
+import { CITIES, cityPath } from '@/lib/cities'
 
 function urlFor(path: string): string {
   return path === '/' ? BASE_URL : `${BASE_URL}${path}`
@@ -44,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/tjanster/fasadinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/solcellsinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/termisk-inspektion', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/tjanster/eltermografering', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/tjanster/situationsplan', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/fuktinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/industriinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/tjanster/vindkraftinspektion', priority: 0.8, changeFrequency: 'monthly' as const },
@@ -60,17 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/branscher/forsakring', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/branscher/bygg', priority: 0.7, changeFrequency: 'monthly' as const },
     // Cities
-    { path: '/platser/inspektion-stockholm', priority: 0.7, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-goteborg', priority: 0.7, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-malmo', priority: 0.7, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-uppsala', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-linkoping', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-orebro', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-vasteras', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-helsingborg', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-norrkoping', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-umea', priority: 0.6, changeFrequency: 'monthly' as const },
-    { path: '/platser/inspektion-lulea', priority: 0.6, changeFrequency: 'monthly' as const },
+    ...CITIES.map((c) => ({ path: cityPath(c.slug), priority: c.layout === 'storstad' ? 0.8 : 0.6, changeFrequency: 'monthly' as const })),
   ]
 
   const enRoutes = [

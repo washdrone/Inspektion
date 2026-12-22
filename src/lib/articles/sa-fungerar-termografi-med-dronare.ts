@@ -97,7 +97,7 @@ export const saFungerarTermografi: Article = {
         },
         {
           type: 'p',
-          text: 'Vill du veta mer om tjänsten? Se [termisk inspektion](/tjanster/termisk-inspektion).',
+          text: 'Vill du veta mer om tjänsten? Se [termografering](/tjanster/termisk-inspektion).',
         },
       ],
     },
@@ -120,8 +120,8 @@ export const saFungerarTermografi: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
-    { href: '/tjanster/solcellsinspektion', label: 'Solcellsinspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
+    { href: '/tjanster/solcellsinspektion', label: 'Besiktning av solceller' },
     { href: '/tjanster/fuktinspektion', label: 'Fuktinspektion' },
   ],
   relatedArticles: [

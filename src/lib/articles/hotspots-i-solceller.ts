@@ -83,7 +83,7 @@ export const hotspotsISolceller: Article = {
       blocks: [
         {
           type: 'p',
-          text: 'Åtgärden beror på orsaken: rengöring vid nedsmutsning, beskärning vid skuggande vegetation, byte av diod eller kontaktdon vid komponentfel, och panelbyte vid cellskador. Inspektionsrapporten pekar ut exakt vilka paneler som är drabbade och klassificerar allvarlighetsgraden, så att solcellsinstallatören kan åtgärda rätt saker utan eget felsökningsarbete. Regelbunden [solcellsinspektion](/tjanster/solcellsinspektion) gör att fel upptäcks innan de hunnit sprida sig eller orsaka följdskador.',
+          text: 'Åtgärden beror på orsaken: rengöring vid nedsmutsning, beskärning vid skuggande vegetation, byte av diod eller kontaktdon vid komponentfel, och panelbyte vid cellskador. Inspektionsrapporten pekar ut exakt vilka paneler som är drabbade och klassificerar allvarlighetsgraden, så att solcellsinstallatören kan åtgärda rätt saker utan eget felsökningsarbete. Regelbunden [besiktning av solceller](/tjanster/solcellsinspektion) gör att fel upptäcks innan de hunnit sprida sig eller orsaka följdskador.',
         },
       ],
     },
@@ -111,8 +111,8 @@ export const hotspotsISolceller: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/solcellsinspektion', label: 'Solcellsinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/solcellsinspektion', label: 'Besiktning av solceller' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
     { href: '/branscher/energi', label: 'Energibranschen' },
   ],
   relatedArticles: [

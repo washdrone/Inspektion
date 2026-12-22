@@ -89,7 +89,7 @@ export const dronardokumentationForsakring: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/branscher/forsakring', label: 'Försäkringsbranschen' },
     { href: '/forvaltningsavtal', label: 'Förvaltningsavtal' },
   ],

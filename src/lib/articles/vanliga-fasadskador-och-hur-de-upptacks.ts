@@ -82,7 +82,7 @@ export const vanligaFasadskador: Article = {
         {
           type: 'list',
           items: [
-            '**Heltäckande fotodokumentation** — hela fasaden fotograferas på nära håll i hög upplösning, även partier som aldrig nås vid okulär kontroll från marken. Se [fasadinspektion](/tjanster/fasadinspektion).',
+            '**Heltäckande fotodokumentation** — hela fasaden fotograferas på nära håll i hög upplösning, även partier som aldrig nås vid okulär kontroll från marken. Se [fasadbesiktning](/tjanster/fasadinspektion).',
             '**Termisk analys** — [värmekameran](/kunskapsbank/sa-fungerar-termografi-med-dronare) kan avslöja fukt bakom ytan och områden med avvikande temperaturmönster som motiverar närmare undersökning.',
             '**Jämförelse över tid** — återkommande inspektioner visar om en spricka växer eller ligger stilla, vilket styr prioriteringen i [underhållsplanen](/kunskapsbank/underhallsplan-med-dronarinspektion).',
             '**Riktad fysisk uppföljning** — fynd som kräver knackning eller provtagning pekas ut, så att ställning bara byggs där den behövs.',
@@ -109,8 +109,8 @@ export const vanligaFasadskador: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
     { href: '/branscher/fastighet', label: 'Fastighetsbranschen' },
   ],
   relatedArticles: [

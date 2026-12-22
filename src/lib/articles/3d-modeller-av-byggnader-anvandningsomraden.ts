@@ -74,7 +74,7 @@ export const tredimensionellaModeller: Article = {
       blocks: [
         {
           type: 'p',
-          text: 'En 3D-modell är motiverad när måtten och helheten behövs: projektering, mängdning, komplex skadebild eller dokumentation som ska återanvändas över tid. För en enklare statuskontroll räcker ofta en systematisk bildleverans från en vanlig [takinspektion](/tjanster/takinspektion) — till lägre kostnad. En seriös leverantör hjälper dig välja nivå efter behovet, inte efter vad som är mest avancerat.',
+          text: 'En 3D-modell är motiverad när måtten och helheten behövs: projektering, mängdning, komplex skadebild eller dokumentation som ska återanvändas över tid. För en enklare statuskontroll räcker ofta en systematisk bildleverans från en vanlig [takbesiktning](/tjanster/takinspektion) — till lägre kostnad. En seriös leverantör hjälper dig välja nivå efter behovet, inte efter vad som är mest avancerat.',
         },
       ],
     },

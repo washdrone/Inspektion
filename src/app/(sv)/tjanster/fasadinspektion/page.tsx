@@ -16,22 +16,21 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Fasadinspektion och fasadbesiktning med drönare',
-  description:
-    'Fasadinspektion med drönare från 14 000 kr exkl. moms. Se vad som kontrolleras, vilka skador som syns och när fasaden behöver knackas på plats.',
+  title: "Fasadbesiktning med drönare – pris och skador",
+  description: "Fasadbesiktning med drönare från 14 000 kr exkl. moms. Se sprickor, lös puts och fogskador på nära håll, utan ställning. Rapport för brf och förvaltare.",
   path: '/tjanster/fasadinspektion',
 })
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad kontrolleras vid en fasadbesiktning?",
+    heading: "Det här kontrolleras vid en fasadbesiktning",
     blocks: [
       { type: 'p', text: "Ytskikt, fogar, sprickor, balkonger, infästningar och anslutningar mot fönster och tak. Dessutom letar man efter tecken på fukt. Med drönare fotograferas hela fasaden på nära håll, även de delar som inte syns från marken." },
       { type: 'p', text: "Misstänkt lös puts behöver knackas på plats. Rapporten visar var det behövs, så att ni slipper bygga ställning runt hela huset." },
     ],
   },
   {
-    heading: "Vad kostar en fasadinspektion?",
+    heading: "Pris på fasadbesiktning",
     blocks: [
       { type: 'p', text: `En fasad på cirka 3 000 m² kostar från ${PRICE_SV.fasadLiten} och en fasad på cirka 7 000 m² från ${PRICE_SV.fasadStor}, exklusive moms. Höjd, läge och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
     ],
@@ -40,7 +39,7 @@ const answers: ArticleSection[] = [
 
 const details: ArticleSection[] = [
   {
-    heading: "Vilka fasadskador går att upptäcka?",
+    heading: "Fasadskador som går att upptäcka",
     blocks: [
       { type: 'list', items: [
         "**Sprickor i puts och betong** kan bero på sättningar, temperaturrörelser eller åldrat material.",
@@ -107,7 +106,7 @@ export default function FasadinspektionPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
             serviceSchema({
-              name: 'Fasadinspektion med drönare',
+              name: 'Fasadbesiktning med drönare',
               description:
                 'Professionell fasadinspektion med drönare. Identifiera sprickor, fuktskador och putssläpp utan ställning.',
               url: '/tjanster/fasadinspektion',
@@ -125,13 +124,13 @@ export default function FasadinspektionPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Fasadinspektion', url: '/tjanster/fasadinspektion' },
+          { name: 'Fasadbesiktning', url: '/tjanster/fasadinspektion' },
         ]}
       />
 
       <Hero
-        headline="Fasadinspektion med drönare — utan ställning"
-        subheadline="Upptäck sprickor, putssläpp, fuktskador och köldbryggor på byggnaders fasader. Våra EASA-certifierade piloter dokumenterar hela fasaden med högupplösta bilder och termisk analys — snabbt och utan kostsam ställning."
+        headline="Fasadbesiktning med drönare"
+        subheadline="Sprickor högt upp syns sällan från marken. Vi fotograferar hela fasaden på nära håll och märker ut skadorna. Ställning behöver bara byggas där något ska lagas."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=fasadinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
       />
@@ -145,7 +144,7 @@ export default function FasadinspektionPage() {
         ]}
       />
 
-      <AnswerSections sections={answers} />
+      <AnswerSections sections={[...details, ...answers]} />
 
       <BenefitsGrid
         headline="Varför fasadinspektion med drönare?"
@@ -259,20 +258,18 @@ export default function FasadinspektionPage() {
         ]}
       />
 
-      <AnswerSections sections={details} />
-
-      <FaqAccordion headline="Vanliga frågor om fasadinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
           {
-            title: 'Takinspektion',
+            title: 'Takbesiktning',
             href: '/tjanster/takinspektion',
             description:
               'Komplettera fasadinspektionen med en noggrann takinspektion för komplett klimatskalskontroll.',
           },
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Generell termisk inspektion med infraröd kamera för byggnader och anläggningar.',

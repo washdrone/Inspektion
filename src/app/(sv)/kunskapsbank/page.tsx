@@ -6,7 +6,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { CtaBand } from '@/components/CtaBand'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Kunskapsbank — Guider om drönarinspektion, termografi och mätning',
+  title: 'Kunskapsbank – tak, termografering och mätning',
   description:
     'Guider om drönarinspektion för fastighetsägare. Läs om regler, termografi, fukt, tak, solceller, fotogrammetri och volymberäkning.',
   path: '/kunskapsbank',

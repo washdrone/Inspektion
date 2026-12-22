@@ -10,7 +10,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för industri | SurveyDrone',
+  title: 'Cisterner, skorstenar och tak i processindustrin',
   description:
     'Industriell drönarinspektion av tankar, torn och rörledningar. Planera arbetet med piloter som har erfarenhet av ex-klassade miljöer.',
   path: '/branscher/industri',
@@ -84,7 +84,7 @@ export default function IndustriPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för processindustrin"
+        headline="Cisterner, skorstenar och tak i processindustrin"
         subheadline="Inspektera cisterner, skorstenar, rörbryggor och svåråtkomliga konstruktioner med planering efter tillträde och verksamhetens drift. Vi har erfarenhet av ex-klassade zoner och arbetar efter era säkerhetsrutiner."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Industriell inspektion', href: '/tjanster/industriinspektion' }}

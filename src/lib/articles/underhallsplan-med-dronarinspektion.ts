@@ -3,16 +3,22 @@ import type { Article } from './types'
 export const underhallsplanMedDronarinspektion: Article = {
   slug: 'underhallsplan-med-dronarinspektion',
   title: 'Underhållsplan med drönarinspektion — från antaganden till fakta',
-  metaTitle: 'Underhållsplan med drönarinspektion',
-  metaDescription: 'Så använder du bilder och rapporter från drönarinspektion för att uppdatera en underhållsplan och prioritera åtgärder på tak och fasader.',
+  metaTitle: 'Underhållsplan för brf – krav och underlag',
+  metaDescription: 'Måste en brf ha en underhållsplan? Se vad som gäller sedan 2024 och hur bilder av tak och fasad ger ett säkrare underlag än schabloner.',
   description:
     'En underhållsplan blir bara så bra som sitt underlag. Så används återkommande drönarinspektioner för att bygga underhållsplanen på dokumenterat skick i stället för schabloner.',
   category: 'Tak & fastighet',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'En underhållsplan beskriver vilka åtgärder en fastighet behöver och när — men planer byggda på schablonintervall och okulära bedömningar från marken blir ofta antingen för försiktiga (åtgärder görs i onödan) eller för optimistiska (skador hinner utvecklas). Genom att bygga planen på återkommande drönarinspektioner ersätts antaganden med dokumenterat skick: åtgärder tidsätts efter verklig försämringstakt, och budgeten läggs där behovet faktiskt finns.',
   sections: [
+    {
+      heading: 'Måste en brf ha en underhållsplan?',
+      blocks: [
+        { type: 'p', text: 'Föreningar som startats efter den 1 januari 2024 ska ha en teknisk underhållsplan för 50 år i sin ekonomiska plan. Äldre föreningar omfattas i regel inte av kravet, men stadgarna kan kräva en plan. Boverket rekommenderar en underhållsplan även för den som inte omfattas.' },
+      ],
+    },
     {
       heading: 'Problemet med schablonbaserade planer',
       blocks: [
@@ -57,10 +63,10 @@ export const underhallsplanMedDronarinspektion: Article = {
           caption: 'Byggdelar som lämpar sig för drönarbaserad statuskontroll',
           headers: ['Byggdel', 'Vad som följs', 'Läs mer'],
           rows: [
-            ['Tak', 'Takmaterial, plåtdetaljer, genomföringar, avvattning, taksäkerhet', '[Takinspektion](/tjanster/takinspektion)'],
-            ['Fasader', 'Puts, fogar, balkonger, infästningar', '[Fasadinspektion](/tjanster/fasadinspektion)'],
-            ['Klimatskal (termiskt)', 'Värmeläckage, misstänkt fukt', '[Termisk inspektion](/tjanster/termisk-inspektion)'],
-            ['Solceller', 'Hotspots, strängfel, nedsmutsning', '[Solcellsinspektion](/tjanster/solcellsinspektion)'],
+            ['Tak', 'Takmaterial, plåtdetaljer, genomföringar, avvattning, taksäkerhet', '[Takbesiktning](/tjanster/takinspektion)'],
+            ['Fasader', 'Puts, fogar, balkonger, infästningar', '[Fasadbesiktning](/tjanster/fasadinspektion)'],
+            ['Klimatskal (termiskt)', 'Värmeläckage, misstänkt fukt', '[Termografering](/tjanster/termisk-inspektion)'],
+            ['Solceller', 'Hotspots, strängfel, nedsmutsning', '[Besiktning av solceller](/tjanster/solcellsinspektion)'],
           ],
         },
         {
@@ -108,7 +114,7 @@ export const underhallsplanMedDronarinspektion: Article = {
   ],
   relatedServices: [
     { href: '/forvaltningsavtal', label: 'Förvaltningsavtal' },
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/branscher/fastighet', label: 'Fastighetsbranschen' },
   ],
   relatedArticles: [

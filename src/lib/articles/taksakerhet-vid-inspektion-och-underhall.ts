@@ -89,7 +89,7 @@ export const taksakerhetVidInspektion: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/forvaltningsavtal', label: 'Förvaltningsavtal' },
     { href: '/branscher/fastighet', label: 'Fastighetsbranschen' },
   ],

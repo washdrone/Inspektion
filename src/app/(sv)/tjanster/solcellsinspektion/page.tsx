@@ -17,15 +17,14 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: "Solcellsinspektion med drönare och termografi",
-  description:
-    "Termiska och visuella bilder av solcellsanläggningar. Få markerade avvikelser och underlag för fortsatt felsökning. Begär offert från SurveyDrone.",
+  title: "Besiktning av solceller med värmekamera – pris",
+  description: "Besiktning av solceller med drönare och värmekamera från 25 000 kr exkl. moms för cirka 500 kWp. Se vilka paneler som avviker. Hela Sverige.",
   path: '/tjanster/solcellsinspektion',
 })
 
 const answers: ArticleSection[] = [
   {
-    heading: "När lönar det sig att termografera solceller?",
+    heading: "Tillfällen då en kontroll lönar sig",
     blocks: [
       { type: 'list', items: [
         "Produktionen har sjunkit utan att vädret förklarar det.",
@@ -37,13 +36,13 @@ const answers: ArticleSection[] = [
     ],
   },
   {
-    heading: "Vad kostar det?",
+    heading: "Pris på besiktning av solceller",
     blocks: [
       { type: 'p', text: `Termografering av en anläggning på cirka 500 kWp kostar från ${PRICE_SV.sol} exklusive moms. Storlek, läge och rapportens innehåll påverkar slutpriset. Se [alla från-priser](/priser).` },
     ],
   },
   {
-    heading: "Vem tolkar värmebilderna?",
+    heading: "Certifierad termograför tolkar bilderna",
     blocks: [
       { type: 'p', text: "Vi har en certifierad termograför. En varm panel kan bero på ett fel, men också på smuts, skugga eller reflexer. Därför bedöms värmebilden tillsammans med en vanlig bild av samma panel." },
     ],
@@ -52,7 +51,7 @@ const answers: ArticleSection[] = [
 
 const details: ArticleSection[] = [
   {
-    heading: "Vilka fel kan synas i värmebilden?",
+    heading: "Fel som syns i värmebilden",
     blocks: [
       { type: 'list', items: [
         "**Hotspots:** celler som blir varmare än resten av panelen.",
@@ -129,12 +128,12 @@ export default function SolcellsinspektionPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Solcellsinspektion', url: '/tjanster/solcellsinspektion' },
+          { name: 'Solceller', url: '/tjanster/solcellsinspektion' },
         ]}
       />
 
       <Hero
-        headline="Solcellsinspektion med drönare – lokalisera avvikelser i anläggningen"
+        headline="Besiktning av solceller med värmekamera"
         subheadline="Vi kombinerar termiska och visuella bilder för att dokumentera temperaturavvikelser och synliga brister i solcellsanläggningar. Ni får en rapport med markerade fynd och rekommenderad uppföljning som hjälper driftorganisationen att prioritera fortsatt felsökning."
         ctaPrimary={{ label: "Begär offert på solcellsinspektion", href: '/kontakt?service=solcellsinspektion' }}
         ctaSecondary={{ label: 'Se hur det fungerar', href: '#process' }}
@@ -267,18 +266,18 @@ export default function SolcellsinspektionPage() {
 
       <AnswerSections sections={details} />
 
-      <FaqAccordion headline="Vanliga frågor om solcellsinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Generell infraröd inspektion för byggnader, anläggningar och teknisk infrastruktur.',
           },
           {
-            title: 'Takinspektion',
+            title: 'Takbesiktning',
             href: '/tjanster/takinspektion',
             description:
               'Kombinera solcellsinspektion med takinspektion för en komplett kontroll av takytan.',

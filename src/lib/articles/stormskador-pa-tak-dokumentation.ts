@@ -78,7 +78,7 @@ export const stormskadorPaTak: Article = {
         },
         {
           type: 'p',
-          text: 'Ett proaktivt alternativ: med en aktuell [takinspektion](/tjanster/takinspektion) i arkivet finns redan ett dokumenterat före-läge den dag stormen kommer — läs mer om regelbunden kontroll i [Så går en takinspektion till](/kunskapsbank/sa-gar-en-takinspektion-till).',
+          text: 'Ett proaktivt alternativ: med en aktuell [takbesiktning](/tjanster/takinspektion) i arkivet finns redan ett dokumenterat före-läge den dag stormen kommer — läs mer om regelbunden kontroll i [Så går en takinspektion till](/kunskapsbank/sa-gar-en-takinspektion-till).',
         },
       ],
     },
@@ -101,7 +101,7 @@ export const stormskadorPaTak: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
     { href: '/tjanster/fuktinspektion', label: 'Fuktinspektion' },
     { href: '/branscher/forsakring', label: 'Försäkringsbranschen' },
   ],

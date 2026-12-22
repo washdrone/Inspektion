@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Markmodellering med drönare — digital terrängmodell och ytmodell',
+  title: 'Terrängmodell med drönare – höjdkurvor och ytmodell',
   description:
     'Markmodellering med drönare för projektering. Få DTM, DSM, höjdkurvor och sektioner från LiDAR eller fotogrammetri för analys av lutning och avrinning.',
   path: '/tjanster/markmodellering',
@@ -227,7 +227,7 @@ export default function MarkmodelleringPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om markmodellering" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[

@@ -112,9 +112,9 @@ export const dronarinspektionPaVintern: Article = {
     },
   ],
   relatedServices: [
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
-    { href: '/tjanster/takinspektion', label: 'Takinspektion' },
-    { href: '/tjanster/fasadinspektion', label: 'Fasadinspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
+    { href: '/tjanster/takinspektion', label: 'Takbesiktning' },
+    { href: '/tjanster/fasadinspektion', label: 'Fasadbesiktning' },
   ],
   relatedArticles: [
     'sa-fungerar-termografi-med-dronare',

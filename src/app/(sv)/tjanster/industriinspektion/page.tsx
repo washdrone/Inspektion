@@ -13,7 +13,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Industriinspektion med drönare — anläggningar säkert',
+  title: 'Industriinspektion med drönare – skorsten och silo',
   description:
     'Professionell industriinspektion med drönare. Inspektera anläggningar, skorstenar, cisterner och rörledningar utan produktionsstopp. EASA-certifierade piloter.',
   path: '/tjanster/industriinspektion',
@@ -220,12 +220,12 @@ export default function IndustriinspektionPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om industriinspektion" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Infraröd inspektion för att hitta värmeavvikelser i anläggningar och byggnader.',

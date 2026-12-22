@@ -10,7 +10,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för byggföretag | SurveyDrone',
+  title: 'Fotodokumentation och uppföljning av byggen',
   description:
     'Byggplatsdokumentation och inspektion med drönare. Flygbilder, termisk kamera och fortlöpande dokumentation av byggprojekt. EASA-certifierade piloter.',
   path: '/branscher/bygg',
@@ -84,7 +84,7 @@ export default function ByggPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för byggbranschen"
+        headline="Fotodokumentation av byggprojekt"
         subheadline="Dokumentera byggprojektets framdrift, inspektera nybyggda tak och verifiera utförande med termisk kamera. Vi ger er flygbilder, ortofoto och inspektionsrapporter som stärker er projektdokumentation."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Byggplatsdokumentation', href: '/tjanster/3d-kartlaggning' }}

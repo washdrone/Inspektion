@@ -70,7 +70,8 @@
     "/en/industries/industrial": "sectorsilos",
     "/en/industries/municipalities": "sectorschool",
     "/en/industries/insurance": "sectordamage",
-    "/en/industries/construction": "sectorconstruction"
+    "/en/industries/construction": "sectorconstruction",
+    "/tjanster/situationsplan": "/images/tjanster/markmodellering.webp"
   },
   "sets": [
     {
@@ -81,34 +82,40 @@
       ],
       "list": [
         {
-          "name": "Takinspektion",
-          "desc": "Få en dokumenterad överblick över takets synliga skick och områden som behöver undersökas närmare.",
+          "name": "Takbesiktning",
+          "desc": "Hela taket på bild, markerade skador och en rapport för underhållsplanen.",
           "key": "roofplant",
           "href": "/tjanster/takinspektion"
         },
         {
-          "name": "Fasadinspektion",
-          "desc": "Upptäck sprickor, putssläpp, fuktskador och köldbryggor på byggnaders fasader.",
-          "key": "facade",
-          "href": "/tjanster/fasadinspektion"
-        },
-        {
-          "name": "Solcellsinspektion",
-          "desc": "Vi kombinerar termiska och visuella bilder för att dokumentera temperaturavvikelser och synliga brister i solcellsanläggningar.",
-          "key": "/images/tjanster/solcellsinspektion.webp",
-          "href": "/tjanster/solcellsinspektion"
-        },
-        {
-          "name": "Termisk inspektion",
-          "desc": "Avslöja dolda problem med fullradiometrisk infraröd datainsamling.",
+          "name": "Termografering",
+          "desc": "Värmebilder av tak och fasad visar var värmen läcker ut.",
           "key": "/images/tjanster/termisk-inspektion.webp",
           "href": "/tjanster/termisk-inspektion"
         },
         {
-          "name": "Fuktinspektion",
-          "desc": "Lokalisera fuktinträngning, läckor och vattenansamlingar i tak och fasad med termisk kamera.",
+          "name": "Fasadbesiktning",
+          "desc": "Sprickor, lös puts och fogskador på nära håll, utan ställning.",
+          "key": "facade",
+          "href": "/tjanster/fasadinspektion"
+        },
+        {
+          "name": "Solceller",
+          "desc": "Värmebilder visar vilka paneler som avviker.",
+          "key": "/images/tjanster/solcellsinspektion.webp",
+          "href": "/tjanster/solcellsinspektion"
+        },
+        {
+          "name": "Läckage och fukt",
+          "desc": "Ringa in var vattnet kan ta sig in i tak och fasad.",
           "key": "/images/tjanster/fuktinspektion.webp",
           "href": "/tjanster/fuktinspektion"
+        },
+        {
+          "name": "Eltermografering",
+          "desc": "Värmebilder av elcentraler och kopplingar visar varmgång innan det blir ett fel.",
+          "key": "irB",
+          "href": "/tjanster/eltermografering"
         },
         {
           "name": "Industriinspektion",
@@ -117,7 +124,7 @@
           "href": "/tjanster/industriinspektion"
         },
         {
-          "name": "Vindkraftinspektion",
+          "name": "Vindkraft",
           "desc": "Inspektera rotorblad, torn och nacelle utan reparbete eller klättring.",
           "key": "/images/tjanster/vindkraftinspektion.webp",
           "href": "/tjanster/vindkraftinspektion"
@@ -132,10 +139,16 @@
       ],
       "list": [
         {
-          "name": "Drönarinmätning",
-          "desc": "Drönarinmätning ger ett heltäckande mätunderlag på centimeternivå med RTK/GNSS och markstödpunkter.",
+          "name": "Inmätning",
+          "desc": "Mark, schakt och byggplatser inmätta i SWEREF 99 och RH 2000.",
           "key": "/images/tjanster/dronarinmatning.webp",
           "href": "/tjanster/dronarinmatning"
+        },
+        {
+          "name": "Situationsplan och tomtkarta",
+          "desc": "Inmätt underlag och situationsplan för bygglov.",
+          "key": "/images/tjanster/markmodellering.webp",
+          "href": "/tjanster/situationsplan"
         },
         {
           "name": "Volymberäkning",
@@ -144,14 +157,14 @@
           "href": "/tjanster/volymberakning"
         },
         {
-          "name": "Fotogrammetri & 3D-modell",
-          "desc": "Fotogrammetri med drönare omvandlar överlappande flygbilder till mätbara 3D-modeller och punktmoln av byggnader och områden.",
+          "name": "Punktmoln och 3D-modell",
+          "desc": "Mätbara punktmoln och 3D-modeller av byggnader och mark.",
           "key": "/images/tjanster/fotogrammetri-3d-modell.webp",
           "href": "/tjanster/fotogrammetri-3d-modell"
         },
         {
-          "name": "3D-kartläggning",
-          "desc": "Skapa mätbara 3D-modeller, ortofoto och punktmoln med RTK/GNSS-positionering med centimeternoggrannhet.",
+          "name": "Ortofoto",
+          "desc": "Skalriktiga flygbilder att mäta i och jämföra mellan etapper.",
           "key": "/images/tjanster/3d-kartlaggning.webp",
           "href": "/tjanster/3d-kartlaggning"
         },
@@ -162,6 +175,12 @@
           "href": "/tjanster/lidar-skanning"
         },
         {
+          "name": "Terrängmodell",
+          "desc": "Vi tar fram digital terrängmodell (DTM) över den rena marken och digital ytmodell (DSM) med vegetation och byggnader, ur fotogrammetri eller LiDAR beroende på markförhållandena.",
+          "key": "/images/tjanster/markmodellering.webp",
+          "href": "/tjanster/markmodellering"
+        },
+        {
           "name": "BIM-underlag",
           "desc": "Vi mäter in verkligheten från luften och levererar georefererade punktmoln, mesh-modeller, ortofoto och terrängmodeller som era projektörer kan läsa in direkt i CAD- och BIM-miljö.",
           "key": "/images/tjanster/bim-underlag.webp",
@@ -169,15 +188,9 @@
         },
         {
           "name": "Digital tvilling",
-          "desc": "En digital tvilling är en måttriktig kopia av ert objekt som byggs om vid återkommande flygningar och därmed speglar nuläget.",
+          "desc": "En måttriktig modell av fastigheten som uppdateras över tid.",
           "key": "/images/tjanster/digital-tvilling.webp",
           "href": "/tjanster/digital-tvilling"
-        },
-        {
-          "name": "Markmodellering",
-          "desc": "Vi tar fram digital terrängmodell (DTM) över den rena marken och digital ytmodell (DSM) med vegetation och byggnader, ur fotogrammetri eller LiDAR beroende på markförhållandena.",
-          "key": "/images/tjanster/markmodellering.webp",
-          "href": "/tjanster/markmodellering"
         }
       ]
     },

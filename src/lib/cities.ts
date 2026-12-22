@@ -1,0 +1,406 @@
+/**
+ * Ortssidor. All text om orten ligger här, ramen i components/CityPage.tsx.
+ * Tre upplägg: storstad, kust och inland. Ortsfakta är källkontrollerade; lägg inte till nya utan källa.
+ * Rubrikerna är sökord + ort. Lägg inte till egna påhittade frågor.
+ */
+export type CityLayout = 'storstad' | 'kust' | 'inland'
+
+export interface City {
+  slug: string
+  name: string
+  layout: CityLayout
+  /** Sökresultatets beskrivning */
+  desc: string
+  sub: string
+  tak: string[]
+  fasad: string[]
+  extra: { h: string; t: string[] }
+  termo: string
+  /** Två egna avsnitt till, så att sidan har något att säga om just orten */
+  mer: { h: string; t: string[] }[]
+  /** Bara inland: byggnad och vad som kontrolleras */
+  rows?: [string, string][]
+  /** Fråga som Google visar för orten */
+  faq?: { question: string; answer: string }[]
+  near: string
+}
+
+export const CITIES: City[] = [
+  {
+    slug: 'stockholm', name: 'Stockholm', layout: 'storstad',
+    desc: 'Takbesiktning i Stockholm med drönare. Tak på 1 000 m² från 11 000 kr exkl. moms. Rapport med bilder och skador för brf och fastighetsägare.',
+    sub: 'Vi fotograferar hela taket från luften, även bakom skorstenar och takkupor. Ni får en rapport med markerade skador, utan ställning mot gatan.',
+    tak: [
+      'Innerstadens plåttak är svåra att överblicka. Takkupor, skorstenar och gårdshus skymmer varandra, och trånga innergårdar gör det dyrt att resa ställning. Från luften syns hela taket på samma gång.',
+      'I Bromma och andra villaområden är det i stället träden som sliter. Barr och löv samlas i ränndalar och hängrännor, och vatten som blir stående letar sig in under pannorna.',
+    ],
+    fasad: [
+      'Hammarbyhöjden har rader av putsade trevåningshus från 1930-talet. Där letar vi efter sprickor och puts som har släppt. I Tensta och Rinkeby är huslängorna långa och har många balkonger, så där lönar det sig att ta flera hus vid samma besök.',
+    ],
+    extra: {
+      h: 'Drönartillstånd i Stockholms innerstad',
+      t: ['Stora delar av centrala Stockholm ligger i ett restriktionsområde, och Bromma flygplats har en kontrollzon över staden. Därför krävs ofta tillstånd. Vi kontrollerar er adress och söker det som behövs. Räkna med längre framförhållning innanför tullarna än i ytterstaden.'],
+    },
+    termo: 'Klagar boende på drag i hörnlägenheterna? En kall kväll visar värmebilder av fasaden var värmen går ut.',
+    faq: [{ question: 'Vem kan inspektera ett tak?', answer: 'I Stockholm finns både takfirmor, besiktningsmän och drönarföretag som gör det. Vi dokumenterar takets skick från luften. Ska ett nytt tak godkännas mot avtalet anlitar ni en besiktningsman.' }],
+    mer: [{ h: "Brf i Stockholm: tak och fasad före en stor renovering", t: ["En stambyteskonsult eller takentreprenör räknar bättre på ett underlag med bilder än på en gissning. Skicka rapporten med förfrågan, så får ni priser som går att jämföra. Ni slipper också bygga ställning bara för att ta reda på vad som är trasigt."] }, { h: "Inmätning och 3D i Stockholmsområdet", t: ["Runt staden byggs det tätt, och marken är kuperad. Vi mäter in tomter, schakt och byggplatser och levererar punktmoln och terrängmodell i SWEREF 99 och RH 2000. För ett bygglov i Nacka eller på Lidingö kan vi även rita [situationsplanen](/tjanster/situationsplan) på kommunens karta."] }],
+    near: 'Solna, Sundbyberg, Nacka, Lidingö, Huddinge och Täby',
+  },
+  {
+    slug: 'goteborg', name: 'Göteborg', layout: 'storstad',
+    desc: 'Takbesiktning i Göteborg med drönare för brf, fastighetsägare och industri. Från 11 000 kr exkl. moms. Se trasiga pannor och skador utan ställning.',
+    sub: 'Regn och västanvind hittar varje svag punkt i ett tak. Vi visar var pannor har spruckit, plåt har släppt och vatten blir stående.',
+    tak: [
+      'Göteborg är mild och blöt stora delar av året. Tak i Askim, Frölunda, Torslanda och på Hisingen hinner sällan torka helt mellan regnen. En sprucken panna gör därför skada snabbare här än i inlandet.',
+      'Västsidan tar emot vinden och östsidan ligger i lä och skugga. Därför redovisar vi varje takfall för sig i rapporten.',
+    ],
+    fasad: [
+      'Landshövdingehusen i Majorna och Kungsladugård har sten i bottenvåningen och trä ovanför. Skarven mellan materialen, fönsterblecken och takfoten är ställen att titta extra noga på. I Bergsjön och Frölunda är det i stället höga gavlar som inte går att bedöma från marken.',
+    ],
+    extra: {
+      h: 'Industritak på Hisingen',
+      t: ['Stora, låglutande tak har andra problem än villatak. Frågan är oftast var vattnet stannar, vilka brunnar som är igensatta och om tätskiktet har gått upp i skarvarna. Ett tak på cirka 10 000 m² kan fotograferas utan att verksamheten under stoppas.'],
+    },
+    termo: 'Fasaden måste vara torr för att värmebilden ska gå att lita på. I Göteborg betyder det att vi håller flera möjliga dagar öppna.',
+    faq: [{ question: 'Vem kan inspektera ett tak?', answer: 'En takläggare, en besiktningsman eller en drönaroperatör. Har ni hittat några trasiga pannor och undrar om det finns fler räcker det ofta med drönarbilder av hela taket.' }],
+    mer: [{ h: "Brf i Majorna, Linné och Vasastan", t: ["I en vindsvåning märks ett takläckage direkt, men orsaken kan sitta flera meter bort. Har föreningen byggt takvåningar är anslutningen mellan gammalt och nytt tak det första vi tittar på. Takfönster, skorstenar och terrasser är andra vanliga svaga punkter."] }, { h: "Hamn, mark och upplag", t: ["Göteborg har stora ytor som förändras vecka för vecka. Vi mäter upplag av kross, jord och skrot i kubikmeter, och kan mäta samma hög igen när ni behöver en avstämning. Se [volymberäkning](/tjanster/volymberakning)."] }],
+    near: 'Mölndal, Partille, Kungsbacka, Kungälv och Stenungsund',
+  },
+  {
+    slug: 'malmo', name: 'Malmö', layout: 'storstad',
+    desc: 'Takbesiktning i Malmö och Skåne med drönare. Hela bostadsområden i ett svep. Tak från 11 000 kr exkl. moms, rapport med markerade skador.',
+    sub: 'Många hus med samma ålder och samma tak? Vi går igenom hela området och visar vilka tak som behöver åtgärdas först.',
+    tak: [
+      'Rosengård byggdes till största delen mellan 1967 och 1972 och har både platta tak, sadeltak och pulpettak. Lindängen är från samma tid. När hela beståndet dokumenteras på en gång går det att lägga underhållet i rätt ordning.',
+      'I Limhamn och Husie är det tegelpannor som gäller. Där letar vi efter pannor som har glidit, spruckit eller fryst sönder i kanten.',
+    ],
+    fasad: [
+      'Tegel dominerar från Möllevången till femtiotalets lamellhus. På tegel är det fogarna som avslöjar skicket: när de blir sandiga eller faller ur tränger vattnet in. I Västra Hamnen och Hyllie är fasaderna av puts, skivor och glas och står öppet mot Öresund.',
+    ],
+    extra: {
+      h: 'Före garantitidens slut i Hyllie och Västra Hamnen',
+      t: ['Nyare hus behöver också kontrolleras. Bilder av tak och fasad innan garantitiden går ut gör det lättare att visa vad som har hänt sedan huset stod klart. Garantibesiktningen görs av en besiktningsman, som kan ha nytta av bilderna.'],
+    },
+    termo: 'Skånes vintrar är milda. Vi väljer en kall morgon, så att skillnaden mellan inne och ute räcker för en tydlig värmebild.',
+    faq: [{ question: 'Hur vet man om man måste byta tak?', answer: 'Se på hela taket, inte på ett enda läckage. Är många pannor trasiga och läget likadant på båda takfallen är ett byte rimligt. Sitter felen samlat räcker ofta en lagning.' }],
+    mer: [{ h: "Solceller på Malmös platta tak", t: ["Skåne har många soltimmar och stora tak. Har anläggningen tappat i produktion visar värmebilder vilka paneler som avviker. En anläggning på cirka 500 kWp kostar från 25 000 kr exklusive moms. Se [besiktning av solceller](/tjanster/solcellsinspektion)."] }, { h: "Så läggs underhållet i ordning", t: ["När flera hus granskas samtidigt går det att jämföra dem. Förvaltaren ser vilket tak som behöver pengar nu och vilket som kan vänta, i stället för att byta alla tak samtidigt. Bilderna är också ett utgångsläge att jämföra med nästa gång."] }],
+    near: 'Lund, Staffanstorp, Burlöv, Vellinge och Trelleborg',
+  },
+  {
+    slug: 'uppsala', name: 'Uppsala', layout: 'storstad',
+    desc: 'Takbesiktning i Uppsala med drönare. Bilder av hela taket och rapport med skador för brf och fastighetsbolag. Från 11 000 kr exkl. moms.',
+    sub: 'Från hundraåriga putshus vid Fyrisån till stora flerbostadshus i Gottsunda. Vi dokumenterar tak och fasad så att styrelsen vet vad som ska göras när.',
+    tak: [
+      'Kalla vintrar med omväxlande frost och tö lyfter pannor och öppnar skarvar lite i taget. Skadorna syns först när snön är borta. Boka därför kontrollen på våren, så hinner ni laga före nästa vinter.',
+      'I Kåbo och Sunnersta står många hus under stora träd. Grenar som slår mot taket och löv i rännorna är vanligare problem där än ute på slätten.',
+    ],
+    fasad: [
+      'Den äldre putsen kring domkyrkan kan vara kalkbaserad och mjukare än modern puts. Då är det en fördel att kunna titta nära utan att luta en stege mot väggen. Flogsta och Gottsunda har stora flerbostadshus från sjuttio- och åttiotalen, där balkonger och elementskarvar är det viktigaste att gå igenom.',
+    ],
+    extra: {
+      h: 'Nya bostadsrättsföreningar i Rosendal',
+      t: ['Föreningar som startats 2024 eller senare ska ha en teknisk underhållsplan för 50 år i sin ekonomiska plan. Bilder av tak och fasad de första åren ger ett utgångsläge att jämföra med senare.'],
+    },
+    termo: 'Slätten ger många klara, kalla nätter. Då syns värmeläckage i tak och fasad tydligt.',
+    mer: [{ h: "Universitet, vård och kontor", t: ["Stora fastighetsägare i Uppsala har byggnader från flera sekler. Vi dokumenterar dem med samma vinklar och samma skala, även när de ser helt olika ut. Det gör det lättare att motivera varför ett visst tak ska gå före i budgeten."] }, { h: "Tomter och bygglov runt Uppsala", t: ["Slätten ser platt ut, men några decimeter kan avgöra vart vattnet rinner. Vi mäter in höjderna på tomten och tar fram höjdkurvor. Underlaget kan användas av arkitekten eller till en [situationsplan](/tjanster/situationsplan) för bygglovet."] }],
+    near: 'Knivsta, Sigtuna och Enköping',
+  },
+  {
+    slug: 'linkoping', name: 'Linköping', layout: 'storstad',
+    desc: 'Takbesiktning i Linköping med drönare. Tak och fasad på flerbostadshus, kontor och hallar. Från 11 000 kr exkl. moms med bildrapport.',
+    sub: 'Kontor i Mjärdevi, hallar i Tornby och flerbostadshus i Ryd har helt olika tak. Vi anpassar flygningen och rapporten efter huset.',
+    tak: [
+      'Östgötaslätten får mer sol och mindre regn än västra Sverige. Tätskikt på platta tak åldras av solljuset och kan spricka i skarvarna. På hallarna i Tornby är taken så stora att en skada lätt missas till fots.',
+    ],
+    fasad: [
+      'Ryd och Skäggetorp har stora flerbostadshus där skarvar, balkonger och fönsterbleck gås igenom våning för våning. I Mjärdevi sitter fasadskivor och fönsterband i samma liv. Där är det infästningar och tätningar som avgör skicket.',
+    ],
+    extra: {
+      h: 'Takbesiktning i Linköping och Norrköping vid samma besök',
+      t: ['Har ni fastigheter i båda städerna planerar vi dem tillsammans. Ni får en rapport per byggnad med samma skala för skadorna, så att husen går att jämföra med varandra.'],
+    },
+    termo: 'Kontorshus med stora glasytor ger reflexer i värmekameran. Därför tolkas bilderna alltid tillsammans med en vanlig bild från samma vinkel.',
+    mer: [{ h: "Solceller på hallar och kontor", t: ["Slätten runt Linköping ger gott om sol. På en hall med hundratals paneler märks det inte att några få har slutat producera. En flygning med värmekamera en solig dag visar vilka det är, och elektrikern kan gå raka vägen till dem."] }, { h: "Åkermark, schakt och byggplatser", t: ["Vi mäter in öppen mark snabbt eftersom inget skymmer. Punktmolnet visar höjder, diken och slänter. När bygget är i gång kan samma yta mätas igen för att se hur mycket jord som har flyttats. Se [inmätning](/tjanster/dronarinmatning)."] }],
+    near: 'Mjölby, Motala och Åtvidaberg',
+  },
+  {
+    slug: 'orebro', name: 'Örebro', layout: 'storstad',
+    desc: 'Takbesiktning i Örebro med drönare. Lagertak, brf-tak och fasader. Tak på 10 000 m² från 45 000 kr exkl. moms. Rapport med skador och bilder.',
+    sub: 'Stora lagertak i Bista-Pilängen och femtiotalets tegelhus i Baronbackarna. Båda går att kontrollera utan att någon går på taket.',
+    tak: [
+      'På ett stort lagertak är en skada på några centimeter nästan omöjlig att hitta till fots. Vi fotograferar taket i ett rutmönster och märker ut varje fynd på en översiktsbild, så att takläggaren går direkt till rätt ställe.',
+      'I Adolfsberg och Lillån är betongpannor vanliga. Många har tappat sin ytbehandling och blivit sträva. Då är det dags att bedöma hur länge taket håller.',
+    ],
+    fasad: [
+      'Baronbackarna är byggt i tegel på femtiotalet, Vivalla och Brickebacken under miljonprogrammet. Tegelfogar och betongelement åldras på olika sätt, och rapporten skiljer på dem.',
+    ],
+    extra: {
+      h: 'Lagerfasader utan lift',
+      t: ['Mellan vägg och staket är det ofta för trångt för en lift. Drönaren behöver bara fri luft. Portar och lastkajer kan användas medan vi fotograferar, om ni och vi har stämt av körvägarna först.'],
+    },
+    termo: 'Läcker värmen ut genom taket på ett uppvärmt lager syns det som ljusa fält i värmebilden.',
+    mer: [{ h: "Brf och hyreshus i Vivalla och Brickebacken", t: ["Områden från miljonprogrammet har ofta låglutande tak med invändiga brunnar. Sätts en brunn igen står vattnet kvar och belastar taket. Vi kontrollerar varje brunn och visar var takpappen har börjat släppa i kanterna."] }, { h: "Mark och logistik", t: ["Ska ett nytt lager byggas behövs aktuella höjder över en stor yta. Vi flyger området och levererar terrängmodell och ortofoto. Under bygget kan nya flygbilder jämföras med de gamla. Se [ortofoto](/tjanster/3d-kartlaggning)."] }],
+    near: 'Kumla, Hallsberg och Lindesberg',
+  },
+  {
+    slug: 'vasteras', name: 'Västerås', layout: 'storstad',
+    desc: 'Takbesiktning i Västerås med drönare för brf, radhusföreningar och industri. Från 11 000 kr exkl. moms. Bilder, markerade skador och rapport.',
+    sub: 'Radhuslängor i Skallberget och Rönnby har ofta tak av samma årgång. När ett börjar bli dåligt är det klokt att se på alla.',
+    tak: [
+      'Västerås byggdes ut kraftigt under rekordåren. Många radhusföreningar har därför tak som blir gamla samtidigt. En genomgång av hela längan visar om det räcker att byta pannor på några hus eller om ni ska planera för allt.',
+    ],
+    fasad: [
+      'Kring Kopparlunden står stora tegelbyggnader från industritiden. I Erikslund och Hälla är det plåt och sandwichelement. På plåtfasader letar vi efter rost i klippkanter, bucklor och skruvar som har släppt.',
+    ],
+    extra: {
+      h: 'Tak och fasad nära Mälaren',
+      t: ['Dimma och fukt från sjön drar in över Viksäng och Hamre. Skuggsidor torkar långsamt där. Ser ni fläckar på vinden bör taket och genomföringarna kontrolleras innan ni byter något inne i huset.'],
+    },
+    termo: 'Tak och fasad kan termograferas samma kväll. Då ser föreningen om värmen läcker uppåt eller utåt.',
+    mer: [{ h: "Radhusföreningar: ett underlag alla kan läsa", t: ["I en radhusförening ska många tycka till. Bilder av varje hus, numrerade från gavel till gavel, gör mötet enklare. Var och en ser sitt eget tak bredvid grannens, och styrelsen kan visa varför vissa hus behöver åtgärdas först."] }, { h: "Elcentraler och energianläggningar", t: ["Västerås har mycket industri med stor elförbrukning. Vi fotograferar elcentraler och ställverk med värmekamera medan de är i drift. En varm anslutning syns långt innan den orsakar stopp. Se [eltermografering](/tjanster/eltermografering)."] }],
+    near: 'Hallstahammar, Köping och Sala',
+  },
+  {
+    slug: 'helsingborg', name: 'Helsingborg', layout: 'kust',
+    desc: 'Takbesiktning i Helsingborg med drönare. Kontroll av tak, plåt och fasad efter blåst. Från 11 000 kr exkl. moms, rapport med bilder.',
+    sub: 'Västanvinden från Öresund prövar plåt, pannor och infästningar. Vi visar vad som har släppt innan nästa storm.',
+    tak: ['Nedanför landborgen, i Råå och längs Strandvägen tar taken emot mest väder. Uppe på Tågaborg och Olympia ligger husen mer skyddade. Därför räcker det sällan att bedöma ett hus efter grannens.'],
+    fasad: ['Söder och Norr har putsade sekelskifteshus med listverk och burspråk. I Drottninghög och Dalhem är det lamellhus från efterkrigstiden. Salt från sundet angriper plåt och beslag i båda.'],
+    extra: { h: 'Oceanhamnen och kajerna', t: ['Hus som står med ena sidan mot vattnet går inte att nå med lift från kajen. Den sidan kan fotograferas från luften, och ni får samma detaljnivå som på gatusidan.'] },
+    termo: 'Blåst kyler fasaden och suddar ut värmebilden. Vi väntar in en lugn kväll.',
+    mer: [{ h: "Lager och logistik längs E4 och E6", t: ["Stora tak mot öppna fält får full vind. Kantplåtar och takpapp lossnar oftast i hörnen, där sugkraften är störst. Vi börjar därför alltid i hörnen och längs takfoten, och tar mitten sist. Rapporten visar vad som måste fästas om före hösten."] }, { h: "Tomter i sluttningen vid landborgen", t: ["Nivåskillnaden mellan övre och nedre staden gör varje tomt speciell. En inmätning visar slänter, murar och höjder. Den som ska bygga till får ett säkrare underlag än en karta utan höjder. Se [situationsplan och tomtkarta](/tjanster/situationsplan)."] }],
+    near: 'Landskrona, Höganäs och Ängelholm',
+  },
+  {
+    slug: 'halmstad', name: 'Halmstad', layout: 'kust',
+    desc: 'Takbesiktning i Halmstad med drönare. Se skador på tak och fasad efter salt, sand och slagregn. Från 11 000 kr exkl. moms.',
+    sub: 'Fin sand, salt och slagregn sliter på hus nära Laholmsbukten. Vi dokumenterar tak och fasad från alla sidor.',
+    tak: ['I Tylösand, Frösakull och Grötvik står husen bland tallar på sandmark. Barren fyller hängrännor och takfot, och vattnet hittar andra vägar. I Söndrum, Vallås och Fyllinge är betongpannor vanliga, och där är det sprickor och glidna pannor vi letar efter.'],
+    fasad: ['Västsidan får slagregn medan östsidan ligger i lä. Två sidor av samma hus kan därför vara i helt olika skick. Rapporten redovisar varje väderstreck för sig.'],
+    extra: { h: 'Handel och lager i Flygstaden och Stenalyckan', t: ['Stora butikstak har många genomföringar: ventilation, brunnar och ljusinsläpp. Det är där vatten brukar ta sig in. Vi fotograferar varje genomföring på nära håll medan kundparkeringen är öppen.'] },
+    termo: 'Milda vintrar gör att de bra dagarna är få. Hör av er i god tid om ni vill ha värmebilder.',
+    mer: [{ h: "Fritidshus som står tomma på vintern", t: ["Ett läckage i ett fritidshus kan pågå i månader innan någon märker det. En kontroll på hösten visar om nock, skorsten och rännor klarar vintern. Bor ni långt bort får ni bilderna digitalt och kan visa dem för en lokal hantverkare."] }, { h: "Solceller nära kusten", t: ["Salt och sand lägger sig på panelerna och kan påverka kontakterna. Värmebilder på sommaren visar om någon panel eller rad avviker. Anläggningens ålder spelar mindre roll än hur den är monterad och vilket läge den har."] }],
+    near: 'Falkenberg, Laholm och Varberg',
+  },
+  {
+    slug: 'kalmar', name: 'Kalmar', layout: 'kust',
+    desc: 'Takbesiktning i Kalmar och på Öland med drönare. Bilder av tak, skorsten och fasad utan ställning. Från 11 000 kr exkl. moms.',
+    sub: 'Från Kvarnholmens gamla stenhus till villorna i Lindsdal. Vi kontrollerar taket utan att gå på det.',
+    tak: ['Småhusen i Lindsdal är byggda i etapper under lång tid. Taken har olika ålder även på samma gata. På Kvarnholmen är taken gamla och känsliga, och där är det en tydlig fördel att ingen behöver kliva på dem.'],
+    fasad: ['Vinden från Kalmarsund driver in fukt i väggar mot öster och söder. Titta efter puts som bågnar, färg som flagnar och träpanel som mjuknar i nederkant. Norrliden är från slutet av sextiotalet, och där är balkonger och skarvar viktigast.'],
+    extra: { h: 'Varvsholmen och Ängöleden', t: ['Husen står öppet mot vattnet. Efter en hård höststorm är det bra att kontrollera plåtbeslag, nock och vindskivor innan vintern. Vi kan ta flera hus i samma förening på en dag om vinden tillåter.'] },
+    termo: 'Värmebilder visar om vinden trycker in kall luft vid takfot och fönster.',
+    mer: [{ h: "Uppdrag på Öland", t: ["På Öland blåser det ofta från båda hållen. Lantbruk, hotell och fritidshus ligger öppet och långt ifrån varandra. Samla gärna flera hus till samma dag. Ladugårdar och maskinhallar med stora plåttak är exempel på byggnader som är svåra att kontrollera från stege."] }, { h: "Handelstaken i Hansa City", t: ["Platta tak med många ventilationsaggregat har många möjliga läckor. Vi fotograferar varje aggregat, brunn och skarv och numrerar dem. Då kan takläggare och fastighetsägare prata om samma punkt utan att gå upp på taket."] }],
+    near: 'Nybro, Borgholm och Mörbylånga',
+  },
+  {
+    slug: 'karlskrona', name: 'Karlskrona', layout: 'kust',
+    desc: 'Takbesiktning i Karlskrona med drönare. Tak och fasad på öar och i trånga lägen, utan ställning. Från 11 000 kr exkl. moms.',
+    sub: 'En stad på öar har hav åt alla håll. Vi kontrollerar tak och fasader som är svåra att nå med lift och ställning.',
+    tak: ['På Trossö, Saltö och Hästö är luften salt året om. Spik, beslag och plåtskarvar rostar tidigare än i inlandet. I Lyckeby och Spandelstorp är det stora ekar och bokar som ställer till det, med löv i rännorna och grenar mot taket.'],
+    fasad: ['Trossö har breda gator med putsade stenhus, och på Björkholmen står små trähus tätt. För äldre hus är det viktigt att dokumentera innan något ändras. Kontrollera alltid med kommunen vad som gäller i världsarvsmiljön.'],
+    extra: { h: 'Skärgårdstomter och berg i dagen', t: ['Berg och trånga infarter gör ställning dyr. Till en drönarinspektion behövs en liten plan yta att starta från. Beskriv hur man tar sig fram till huset när ni ber om pris.'] },
+    termo: 'Havet håller vintern mild. Värmebilder tas när det är minst tio grader kallare ute än inne.',
+    mer: [{ h: "Föreningar i Kungsmarken", t: ["Flerbostadshus med låglutande tak kontrolleras bäst efter regn, när kvarstående vatten syns som mörka fält. Vi visar vilka brunnar som inte tar undan och var takpappen har rest sig. Balkonger och gavlar kan tas samma dag."] }, { h: "Kajer, varv och marina byggnader", t: ["Flygning kan vara begränsad runt militära anläggningar, även om huset i sig inte är militärt. Skicka därför adressen tidigt. Krävs det tillstånd tar det tid, och ibland går det inte att flyga alls."] }],
+    near: 'Ronneby, Nättraby och Jämjö',
+  },
+  {
+    slug: 'visby', name: 'Visby', layout: 'kust',
+    desc: 'Takbesiktning i Visby och på Gotland med drönare. Kontroll av tegeltak och kalkputs utan att röra ytan. Från 11 000 kr exkl. moms.',
+    sub: 'Innanför ringmuren ligger tegeltaken tätt och gränderna är smala. Från luften syns hela taket utan att någon behöver kliva på det.',
+    tak: ['Taken i innerstaden har olika ålder och ligger kant i kant. En trasig panna kan leda vatten in i grannhuset. Vi fotograferar skarvarna mellan husen och skorstenarna särskilt noga. Utanför muren är betongpannor vanligare.'],
+    fasad: ['Husen är av gotländsk kalksten, ofta kalkputsade. Kalkputs är mjuk och ska inte belastas med stegar. Bilderna visar sprickor och bortfall, och hjälper hantverkaren att räkna på rätt yta.'],
+    extra: { h: 'Före eller efter säsongen', t: ['Hotell, restauranger och butiker har fullt på sommaren. Vår och höst är bättre för både tak och gäster. Har flera fastighetsägare behov samtidigt kan resan delas.'] },
+    termo: 'Tjocka stenväggar beter sig annorlunda än isolerade väggar i värmekameran. Därför är taket och fönstren oftast mest intressanta.',
+    mer: [{ h: "Hus utanför muren", t: ["I de nyare områdena är husen lika varandra och byggda under samma år. Där går det att ta många tak på en dag. Föreningen ser vilka hus som behöver en takläggare och vilka som klarar sig."] }, { h: "Dokumentation inför bygglov", t: ["Inom världsarvet prövas ändringar noga. En måttriktig bild av taket och fasaden visar hur det ser ut i dag. Den kan bifogas ansökan och användas av arkitekten. Vi mäter även in tomten om det behövs en [situationsplan](/tjanster/situationsplan)."] }],
+    near: 'Hemse, Slite och övriga Gotland',
+  },
+  {
+    slug: 'uddevalla', name: 'Uddevalla', layout: 'kust',
+    desc: 'Takbesiktning i Uddevalla med drönare. Tak och höga fasader i sluttning. Vi inspekterar även vindkraft. Tak från 11 000 kr exkl. moms.',
+    sub: 'Hus i sluttning har ofta en sida som är våningar högre än den andra. Den sidan når vi från luften.',
+    tak: ['Uddevalla ligger längst in i Byfjorden med berg på båda sidor. Tak mot norr och öst skuggas av berget och torkar långsamt. Frostskador i pannor och murkna läkt är vanligare där än på solsidan.'],
+    fasad: ['Längs Bäveån står putsade hus från tiden efter branden 1806. I Dalaberg och Tureborg är det flerbostadshus. Mot dalen kan fasaden vara flera våningar högre än mot gatan, och just den delen brukar vara dåligt dokumenterad.'],
+    extra: { h: 'Rotorblad på vindkraftverk', t: ['Vi har inspekterat rotorblad på två vindkraftverk i Uddevalla. Bilderna granskas efter sprickor, erosion och åsknedslag. Två verk kostar från 13 000 kr exklusive moms. Läs mer om [vindkraftinspektion](/tjanster/vindkraftinspektion).'] },
+    termo: 'Kall luft lägger sig i dalen under klara nätter, vilket ger bra skillnad mellan ute och inne.',
+    mer: [{ h: "Berg, schakt och slänter", t: ["I kuperad terräng är det svårt att mäta för hand. Vi flyger området och levererar en terrängmodell med höjdkurvor. Den visar hur mycket berg som måste bort och var vattnet rinner. Är marken bevuxen används [LiDAR](/tjanster/lidar-skanning)."] }, { h: "Handelstaken vid Torp", t: ["Snö, löv och smuts samlas mot sarger och runt ventilationen. Vi går igenom brunnar och skarvar och tittar extra på delar som har byggts till, eftersom skarven mellan två tak ofta är den svaga punkten."] }],
+    near: 'Trollhättan, Lysekil och Munkedal',
+  },
+  {
+    slug: 'sundsvall', name: 'Sundsvall', layout: 'kust',
+    desc: 'Takbesiktning i Sundsvall med drönare. Torn, burspråk och snötyngda tak i Stenstaden och Alnö. Från 11 000 kr exkl. moms.',
+    sub: 'Stenstadens torn och ornament går inte att bedöma från gatan. Vi fotograferar dem på nära håll.',
+    tak: ['Snön ligger länge på bergens norrsidor. När den smälter visar sig bucklad plåt, trasiga snörasskydd och rännor som har dragits loss. I Haga står många hus i sluttning nära skogen. I Alnö och Njurunda är det havsvinden som sliter.'],
+    fasad: ['Efter branden 1888 byggdes centrum upp i sten med listverk, burspråk och torn. Lösa delar högt upp är en risk för dem som går nedanför. Bilderna visar vad som behöver knackas på plats, så att ställning bara byggs där den behövs.'],
+    extra: { h: 'Handelstak i Birsta', t: ['Platta tak samlar snö och smältvatten. På våren kontrollerar vi brunnar, skarvar och genomföringar. Vill ni se hur taket klarade vintern är april och maj en bra tid.'] },
+    termo: 'Lång uppvärmningssäsong ger många dagar som passar för värmebilder.',
+    mer: [{ h: "Tak under snö", t: ["Vi kan fotografera ett snötäckt tak för att visa hur snön har lagt sig. Det hjälper er att avgöra var skottning behövs. Skicket under snön går inte att bedöma förrän den är borta. Boka därför två tillfällen om ni vill veta båda delarna."] }, { h: "Industri och hamn", t: ["Sundsvall har en lång industrihistoria med höga byggnader och skorstenar. Utsidan fotograferas från luften i stället för från korg. Vi går igenom tillträde och skyddsregler med er först. Se [industriinspektion](/tjanster/industriinspektion)."] }],
+    near: 'Timrå, Härnösand och Ånge',
+  },
+  {
+    slug: 'gavle', name: 'Gävle', layout: 'kust',
+    desc: 'Takbesiktning i Gävle med drönare. Kontroll av tak efter snö och storm för brf, villor och industri. Från 11 000 kr exkl. moms.',
+    sub: 'Bottenhavet kan ge mycket snö på kort tid. Vi visar hur taket klarade vintern.',
+    tak: ['Stora snömängder belastar rännor, snörasskydd och plåt. I Bomhus, på Norrlandet och i Furuvik står många hus nära tallskog, och kottar och barr täpper till avrinningen. Efter snösmältningen är det rätt tid att kontrollera allt på en gång.'],
+    fasad: ['Söder om Gavleån ligger Gamla Gefle med låga trähus. Norr om ån är det putsade stenhus, och i Sätra och Andersberg stora flerbostadshus. Trä, puts och betong får skador på olika ställen, och vi utgår från det när flygningen planeras.'],
+    extra: { h: 'Hamn och industri', t: ['Hallar, silor och skorstenar nära hamnen kan fotograferas utan klättring. Vilka områden som får överflygas stäms av med er innan. Se [industriinspektion](/tjanster/industriinspektion).'] },
+    termo: 'Istappar vid takfoten är ofta ett tecken på värmeläckage. En värmebild visar var det sitter.',
+    mer: [{ h: "Brf i Sätra, Andersberg och Brynäs", t: ["Äldre arbetarbostäder i trä och stora flerbostadshus behöver olika slags underhåll. I trähusen är det takfot och vindskivor som ruttnar först. På de stora husen är det takbrunnar och skarvar."] }, { h: "Lager och terminaler", t: ["Ett stort tak nära vattnet utsätts för både vind och snö. Vi tar översiktsbilder av hela ytan och närbilder i hörn, runt brunnar och vid ljusinsläpp. Tak på cirka 10 000 m² kostar från 45 000 kr exklusive moms."] }],
+    near: 'Sandviken, Hofors och Ockelbo',
+  },
+  {
+    slug: 'norrkoping', name: 'Norrköping', layout: 'kust',
+    desc: 'Takbesiktning i Norrköping med drönare. Höga fabrikshus, stenstad och brf-tak. Från 11 000 kr exkl. moms, rapport med bilder.',
+    sub: 'Industrilandskapets fabriker är höga och står tätt, ibland med strömmen på ena sidan. Där är drönaren enklare än ställning.',
+    tak: ['På villorna i Kneippen är taken branta och har många vinklar. Ränndalar och takkupor är de svaga punkterna. I Lindö, Smedby och Krokek står husen nära skogen, och där är det rännor och takfot som behöver tillsyn.'],
+    fasad: ['Fasader intill Motala ström står i ständig fukt från forsarna. Puts kan släppa bakom en yta som ser hel ut. Hageby och Navestad har miljonprogrammets betong och tegel, där skarvar och armering är viktigast.'],
+    extra: { h: 'Fabrikshus vid Motala ström', t: ['Sidan mot vattnet saknar ofta mark att ställa en lift på. Vi fotograferar den från luften och redovisar skadorna på en fasadbild, så att en entreprenör kan räkna på arbetet utan att först bygga ställning.'] },
+    termo: 'Ombyggda industrihus har ofta oväntade köldbryggor där gammalt möter nytt.',
+    mer: [{ h: "Nya kvarter i Inre hamnen", t: ["I nyproduktion är det värt att dokumentera tak och fasad innan garantitiden går ut. Bilderna visar vad som har ändrats sedan inflyttningen. Föreningen kan sedan ta upp punkterna med byggaren tillsammans med sin besiktningsman."] }, { h: "Lager och handel i Ingelsta", t: ["Stora butiks- och lagertak kan kontrolleras innan verksamheten öppnar. Vi flyger i ett rutmönster, så att ingen yta missas. Varje fynd får ett nummer på en översiktsbild, och en takläggare hittar rätt utan att leta."] }],
+    near: 'Finspång, Söderköping och Linköping',
+  },
+  {
+    slug: 'umea', name: 'Umeå', layout: 'kust',
+    desc: 'Takbesiktning och termografering i Umeå med drönare. Se vad snön har gjort med taket. Från 11 000 kr exkl. moms.',
+    sub: 'Taket ligger under snö i månader. På våren visar vi vad som har hänt, och på vintern var värmen läcker ut.',
+    tak: ['När snön har smält letar vi efter förskjutna plåtar, skadade snörasskydd, trasiga hängrännor och ställen där vatten har stått. Gör kontrollen på våren, så hinner ni laga under den korta sommaren.'],
+    fasad: ['Ålidhem byggdes i slutet av 1960-talet och början av 1970-talet. När delar av området renoverades ersattes platta tak med valmade och husen fick mer isolering. Bilder före och efter visar vad en sådan renovering gav.'],
+    extra: { h: 'Resa till Västerbotten', t: ['Flera fastigheter på samma resa ger ett lägre pris per hus. Säg till om ni kan samordna er med en annan förening eller fastighetsägare.'] },
+    termo: 'I Umeå är det kallt länge. Det ger gott om tillfällen att välja en torr och lugn kväll.',
+    mer: [{ h: "Solceller i Västerbotten", t: ["Snötäckta paneler producerar inget och går inte att termografera. Boka från våren till hösten, i solsken. På sommaren är dagarna långa, och en stor anläggning hinns ofta med på en dag. Snö och is kan ha rubbat fästen, så vi fotograferar även dem."] }, { h: "Förskolor, skolor och sjukvård", t: ["Offentliga byggnader har ofta stora, låga tak med mycket snö. Efter smältningen kontrollerar vi brunnar och skarvar utan att någon går över lokaler som används. Det gör det lättare att välja vilken byggnad som ska gå före."] }],
+    near: 'Holmsund, Vännäs, Skellefteå och Örnsköldsvik',
+  },
+  {
+    slug: 'lulea', name: 'Luleå', layout: 'kust',
+    desc: 'Takbesiktning i Luleå med drönare. Tillsyn av tak och avvattning på flera fastigheter samtidigt. Rapport per byggnad. Begär offert.',
+    sub: 'Har ni fastigheter på flera adresser? Vi går igenom tak, brunnar och hängrännor på alla under samma resa.',
+    tak: ['Tillsyn av tak handlar ofta om enkla saker: är brunnarna öppna, sitter rännorna fast och har plåten rört sig? I Storheden och kring hamnen är taken stora. Ni får en kort sammanställning per byggnad med bilder på det som behöver göras.'],
+    fasad: ['Vintern sliter med smältvatten som rinner och fryser. På våren syns det som sprickor, flagor och rostrinningar under takfoten. Porsön har höghus där den övre halvan sällan har kontrollerats på nära håll.'],
+    extra: { h: 'Flygplatsen och industrin', t: ['Luleå flygplats används av både civilt flyg och Försvarsmakten. Det påverkar var och när drönare får flyga i Bergnäset, centrum och vid hamnen. Vi kontrollerar luftrummet för er adress innan vi bestämmer dag.'] },
+    termo: 'Värmebilder går bra att ta i vintermörker. Vanliga bilder kräver dagsljus och planeras från mars till oktober.',
+    mer: [{ h: "Upplag i kubikmeter", t: ["Malm, kol, flis och kross kan mätas från luften. Ni får volymen per hög och kan räkna om den till ton med er egen densitet. Ta mätningen när högarna är fria från snö, annars räknas snön med. Se [volymberäkning](/tjanster/volymberakning)."] }, { h: "Varsam dokumentation i Gammelstad", t: ["Gammelstads kyrkstad är ett världsarv med omkring 400 kyrkstugor runt en medeltida kyrka. Känsliga tak och skorstenar kan fotograferas utan att någon går på dem. Kontrollera alltid med kommunen och länsstyrelsen vad som gäller innan arbete planeras."] }],
+    near: 'Boden, Piteå och Kalix',
+  },
+  {
+    slug: 'jonkoping', name: 'Jönköping', layout: 'inland',
+    desc: 'Takbesiktning i Jönköping med drönare. Lagertak vid Torsvik, flerbostadshus och villor i sluttning. Från 11 000 kr exkl. moms.',
+    sub: 'Här finns några av landets största lagerbyggnader och villor som klättrar uppför branta sluttningar. Båda är lättare att kontrollera från luften.',
+    tak: ['Staden ligger i en gryta vid Vättern, med hus på många olika höjder. Tak i Bankeryd, Torpa och Ekhagen ligger ofta i skugga under vintern. På höglandet mot Tenhult och Taberg är vintrarna snörikare, och där är snörasskydd och rännor värda en extra titt.'],
+    fasad: ['Tändsticksområdet är i tegel, Öster och Väster har träkvarter och Råslätt och Österängen stora flerbostadshus. Tre material, tre sätt att åldras.'],
+    extra: { h: 'Lagertak vid Torsvik', t: ['Ett läckage på ett lager kostar mer än taket, eftersom det är varorna som skadas. Vi fotograferar takytan i rutor, så att varje fynd får en plats på ritningen. Ett tak på cirka 10 000 m² kostar från 45 000 kr exklusive moms.'] },
+    rows: [['Lager vid Torsvik', 'Skarvar, brunnar, genomföringar och ljusinsläpp'], ['Flerbostadshus i Råslätt och Österängen', 'Takpapp, balkonger och elementskarvar'], ['Villor i sluttning', 'Nock, skorsten, rännor och den höga fasadsidan']],
+    termo: 'Kall luft samlas nere vid sjön. Uppe på höjderna kan samma kväll vara flera grader varmare.',
+    mer: [{ h: "Tomter med stor höjdskillnad", t: ["På en brant tomt räcker inte en vanlig karta. Vi mäter in marken och tar fram höjdkurvor och sektioner. Då ser ni hur högt ett nytt hus hamnar och var en stödmur behövs. Underlaget kan ritas vidare till en [situationsplan](/tjanster/situationsplan)."] }, { h: "Elcentraler på lager", t: ["Automation, kyla och laddning av truckar belastar elen hårt. En varm anslutning kan stoppa hela flödet. Vi fotograferar centraler med värmekamera under drift, och er elektriker får en lista i ordning efter hur bråttom det är. Se [eltermografering](/tjanster/eltermografering)."] }],
+    near: 'Huskvarna, Nässjö och Vetlanda',
+  },
+  {
+    slug: 'lund', name: 'Lund', layout: 'inland',
+    desc: 'Takbesiktning i Lund med drönare. Handslaget tegel, branta villatak och nya hus i Brunnshög. Från 11 000 kr exkl. moms.',
+    sub: 'Samma förvaltare äger ofta både hundraåriga hus och nybyggda laboratorier. Vi ger dem en gemensam bild av skicket.',
+    tak: ['I stadskärnan ligger låga hus med handslaget tegel tätt längs smala gator. Pannorna är oregelbundna och tål inte att man går på dem. I Professorsstaden är taken branta med valv och kupor, och det är i anslutningarna som felen brukar sitta.'],
+    fasad: ['Korsvirke, kalkputs och universitetets tegelbyggnader kräver varsam hantering. Klostergården och Linero har lamellhus i tegel, där fogarna är viktigast.'],
+    extra: { h: 'Hela fastighetsbestånd i Lund', t: ['Byggnader från olika århundraden går att jämföra om de bedöms på samma sätt. Vi använder samma skala för skadorna på alla hus. Då ser ni direkt vilket tak som ska prioriteras i budgeten.'] },
+    rows: [['Hus i stadskärnan', 'Tegelpannor, skorstenar och anslutning mot grannhus'], ['Villor i Professorsstaden', 'Valv, kupor, ränndalar och plåt'], ['Kontor på Ideon och i Brunnshög', 'Tätskikt, takbrunnar och fasadtätningar']],
+    termo: 'Äldre hus kan inte alltid tilläggsisoleras. Värmebilden visar om det räcker att täta.',
+    mer: [{ h: "Forskningsanläggningar och känslig verksamhet", t: ["Nära laboratorier och forskningsanläggningar kan det finnas särskilda regler för flygning och fotografering. Berätta därför tidigt vilka verksamheter som ligger intill, så att det kan redas ut före besöket."] }, { h: "Ny mark i Brunnshög", t: ["När åkermark blir kvarter behövs nya höjder flera gånger under bygget. Vi flyger samma område med jämna mellanrum och jämför ytorna. Skillnaden visar hur mycket som har schaktats och fyllts. Se [inmätning](/tjanster/dronarinmatning)."] }],
+    near: 'Eslöv, Staffanstorp och Malmö',
+  },
+  {
+    slug: 'boras', name: 'Borås', layout: 'inland',
+    desc: 'Takbesiktning i Borås med drönare. Hitta sprickor och dålig avrinning innan regnet gör det. Från 11 000 kr exkl. moms.',
+    sub: 'I en stad som är känd för sitt regn får små takskador snabbt stora följder. Vi hittar dem i tid.',
+    tak: ['Höjderna runt Viskans dalgång fångar upp regnet från väster. I Sjöbo, Brämhult och Dalsjöfors går skogen ofta ända fram till tomten. Barr i rännorna och pannor som ligger under mossa döljer sprickor. Är taket helt övervuxet kan det behöva göras rent innan skadorna syns.'],
+    fasad: ['Längs Viskan står stora fabriksbyggnader i tegel, i dag kontor, högskola och butiker. Vatten som tränger in i fogarna spränger sönder teglet när det fryser. Närbilder av fogarna visar var det har börjat.'],
+    extra: { h: 'Textilindustrins byggnader', t: ['Gamla fabrikstak har ofta byggts om flera gånger. Sågtandstak, lanterniner och nya ventilationsaggregat ger många skarvar. Vi går igenom en skarv i taget och numrerar dem i rapporten.'] },
+    rows: [['Fabriksbyggnader vid Viskan', 'Tegelfogar, lanterniner och plåtskarvar'], ['Flerbostadshus på Hässleholmen', 'Tätskikt, takbrunnar och balkonger'], ['Villor nära skogen', 'Pannor, takfot och hängrännor']],
+    termo: 'Ytan måste vara torr. I Borås håller vi därför flera reservdagar för värmebilder.',
+    mer: [{ h: "Lager och e-handel", t: ["Borås har många stora lager. Vatten på ett pappemballage kostar snabbt mer än en takreparation. Vi kontrollerar brunnar, skarvar och ljusinsläpp före hösten, när det mesta regnet kommer. Ni får en lista som takläggaren kan offerera på direkt."] }, { h: "Dagvatten på tomt och gård", t: ["Med mycket nederbörd är det viktigt att vattnet rinner bort från huset. En terrängmodell visar lutningar och lågpunkter på tomten eller parkeringen. Den används när ni ska dränera, asfaltera om eller bygga nytt. Se [terrängmodell](/tjanster/markmodellering)."] }],
+    near: 'Ulricehamn, Mark och Bollebygd',
+  },
+  {
+    slug: 'vaxjo', name: 'Växjö', layout: 'inland',
+    desc: 'Takbesiktning i Växjö med drönare. Höga trähus, brf-tak och villor i skogen. Från 11 000 kr exkl. moms med bildrapport.',
+    sub: 'Höga hus med träfasad behöver följas upp oftare än tegel. Vi dokumenterar dem utan ställning framför balkongerna.',
+    tak: ['Runt staden har husen ofta gran och tall som närmaste granne. Barr faller året runt och håller takytan fuktig. Under mossan kan pannor ha spruckit. Efter blåst är det också värt att se om grenar har skadat nock eller skorsten.'],
+    fasad: ['I Välle Broar har många flerbostadshus träfasad i flera våningar. Sprickor, öppna skarvar och missfärgning syns bäst på nära håll. Upprepar ni flygningen efter några år går det att se hur snabbt träet åldras.'],
+    extra: { h: 'Återkommande kontroll av träfasader', t: ['Vi fotograferar från samma vinklar varje gång. Då kan föreningen jämföra bilderna och planera målning eller byte sida för sida. Se [förvaltningsavtal](/forvaltningsavtal).'] },
+    rows: [['Höga trähus i Välle Broar', 'Skarvar, sprickor, takfot och balkonginfästningar'], ['Flerbostadshus i Teleborg', 'Tätskikt, brunnar och fönsterbleck'], ['Villor vid skogen', 'Pannor, skorsten och hängrännor']],
+    termo: 'Trä isolerar bra i sig. Avvikelser i värmebilden sitter därför oftast vid fönster och bjälklag.',
+    mer: [{ h: "Upplag av flis och timmer", t: ["Skogslandet runt Växjö har många upplag. Vi mäter högar av flis och kross från luften och redovisar volymen i kubikmeter. Mätningen görs utan att någon klättrar på högen, och samma metod kan användas vid nästa inventering."] }, { h: "Mark i skog", t: ["Ska ni bygga väg eller hus där det i dag står träd räcker inte vanliga flygbilder. Laserskanning når marken mellan stammarna och ger en terrängmodell utan att skogen först behöver fällas. Se [LiDAR-skanning](/tjanster/lidar-skanning)."] }],
+    near: 'Alvesta, Lessebo och Tingsryd',
+  },
+  {
+    slug: 'karlstad', name: 'Karlstad', layout: 'inland',
+    desc: 'Takbesiktning i Karlstad med drönare. Tak och fasad vid vattnet, i centrum och på handelsområden. Från 11 000 kr exkl. moms.',
+    sub: 'På Klarälvens delta står många hus med ena sidan mot vattnet. Vi når även den sidan.',
+    tak: ['På Hammarö, i Skåre och Skattkärr ligger villorna nära skog eller vatten. Norrsidan torkar långsamt medan södersidan håller sig torr. Bedöm därför aldrig taket bara från gatan, för ofta är det baksidan som är sämst.'],
+    fasad: ['Efter branden 1865 byggdes centrum upp med breda gator och putsade stenhus. Fukten från älvarmarna ger mörka fält och lös puts längst ner. Högre upp är det listverk och fönsterbleck som behöver kontrolleras.'],
+    extra: { h: 'Bergvik och Välsviken', t: ['Stora handelstak kontrolleras bäst innan öppning. Vi stämmer av tider med centrumledningen, så att kunder inte går under flygområdet. Rapporten delas upp per hyresgäst om ni vill.'] },
+    rows: [['Stenhus kring Stora torget', 'Listverk, fönsterbleck, puts och plåttak'], ['Flerbostadshus på Kronoparken', 'Tätskikt, balkonger och skarvar'], ['Handel i Bergvik och Välsviken', 'Brunnar, genomföringar och skyltinfästningar']],
+    termo: 'Morgondimma från älven kan störa bilden. Kvällar är ofta bättre än gryning här.',
+    mer: [{ h: "Vatten på fel ställe", t: ["På ett delta är marken låg och grundvattnet högt. En inmätning med höjder visar hur tomten ligger i förhållande till gatan och älven. Det är bra att veta innan ni planerar en tillbyggnad eller en ny parkering. Se [situationsplan](/tjanster/situationsplan)."] }, { h: "Solceller i en solig stad", t: ["Karlstad är känt för många soltimmar. Det gör att ett fel i anläggningen kostar mer under sommaren. Vi flyger när solen står högt och panelerna arbetar. Rapporten visar rad och panel, så att felsökningen går fort."] }],
+    near: 'Hammarö, Kil och Grums',
+  },
+  {
+    slug: 'eskilstuna', name: 'Eskilstuna', layout: 'inland',
+    desc: 'Takbesiktning i Eskilstuna med drönare. Industritegel, brf-tak och småhus. Bilder och rapport från 11 000 kr exkl. moms.',
+    sub: 'Gamla fabriker har blivit kontor, skola och bostäder. Taken är ofta en blandning av gammalt och nytt, och skarvarna behöver ses över.',
+    tak: ['Småhusområdena byggdes ut i omgångar efter kriget. Många tak har nått den ålder då frågan är lagning eller byte. Bilderna visar hur stor del av pannorna som är trasiga, och det ger ett bättre svar än takets ålder.'],
+    fasad: ['Tegel är stadens material. Mörkt tegel kan vara patina, sot eller fukt, och det ser likadant ut på håll. Närbilder skiljer dem åt. I Årby och Skiftinge är det balkonger och skarvar som brukar komma först på listan.'],
+    extra: { h: 'Munktellstaden och husen längs ån', t: ['När en verkstad byggs om till kontor får taket nya aggregat, fönster och hål. Varje ny genomföring är en möjlig läcka. Vi fotograferar dem en och en och visar vilka som behöver tätas om.'] },
+    rows: [['Ombyggda fabriker vid ån', 'Skarvar mellan gammalt och nytt, genomföringar och fogar'], ['Flerbostadshus i Årby och Skiftinge', 'Balkonger, takbrunnar och tätskikt'], ['Småhus från efterkrigstiden', 'Andel trasiga pannor, nock och skorsten']],
+    termo: 'Tilläggsisolering i omgångar lämnar ofta glipor. De syns som raka, varma linjer.',
+    mer: [{ h: "Lager och logistik", t: ["Runt Eskilstuna finns stora lagerbyggnader med tak som mäts i hektar. Vi flyger dem i rutor och sätter ihop en karta över hela taket. Kartan går att återanvända. Vid nästa kontroll ser ni om en skada har vuxit eller är lagad."] }, { h: "Före ombyggnad: modell av huset", t: ["Ritningar till gamla fabriker stämmer sällan med verkligheten. En [3D-modell](/tjanster/fotogrammetri-3d-modell) av tak och fasad ger arkitekten mått att utgå från. Modellen visar utsidan, inte rummen."] }],
+    near: 'Torshälla, Strängnäs och Katrineholm',
+  },
+  {
+    slug: 'trollhattan', name: 'Trollhättan', layout: 'inland',
+    desc: 'Takbesiktning i Trollhättan med drönare. Verkstadstak, flerbostadshus och äldre villor. Från 11 000 kr exkl. moms, rapport ingår.',
+    sub: 'Verkstäder med trafik dygnet runt kan inte stängas för en takkontroll. Från luften behövs det sällan.',
+    tak: ['I Strömslund har de äldre egnahemmen branta tak som är farliga att gå på. Vid älven ligger dimman ofta tät på höst och vinter, och taken närmast vattnet torkar långsamt. Vi flyger när sikten är god och ytan har torkat.'],
+    fasad: ['Innovatumområdet har stora verkstadsbyggnader i tegel. Kronogården och Sylte har flerbostadshus. På höga gavlar är det sprickor kring fönsterband och portar som är vanligast att vilja kontrollera.'],
+    extra: { h: 'Industri på Stallbacka', t: ['Höga hallar med glasband och portar kräver planering. Vi går igenom körvägar, skyddsregler och känsliga områden med er innan. Behöver ni även mäta upplag eller mark kan det göras vid samma tillfälle. Se [volymberäkning](/tjanster/volymberakning).'] },
+    rows: [['Hallar på Stallbacka', 'Takplåt, glasband, brunnar och skorstenar'], ['Tegelbyggnader vid Innovatum', 'Fogar, sprickor och plåtbeslag'], ['Egnahem i Strömslund', 'Pannor, nock och skorsten på branta tak']],
+    termo: 'Portar och glasband läcker mest värme på en hall. Värmebilden visar vilka som är värst.',
+    mer: [{ h: "Elcentraler och drift dygnet runt", t: ["I en verkstad som aldrig står still är det bra att fel syns i förväg. Vi fotograferar elcentraler, motorer och kopplingar med värmekamera medan de arbetar. Er elektriker får rapporten sorterad efter prioritet. Se [eltermografering](/tjanster/eltermografering)."] }, { h: "Slänter längs älven", t: ["Marken i älvdalen är känslig, och förändringar behöver följas. Vi kan mäta in en slänt eller strandkant och göra om det senare för att jämföra. Bedömningen av skredrisk görs av en geotekniker, som får våra höjddata som underlag."] }],
+    near: 'Vänersborg, Lilla Edet och Uddevalla',
+  },
+  {
+    slug: 'ostersund', name: 'Östersund', layout: 'inland',
+    desc: 'Takbesiktning i Östersund med drönare. Kontroll av tak och träfasad efter vintern. Från 11 000 kr exkl. moms. Jämtland.',
+    sub: 'Långa vintrar och korta somrar ger liten tid för reparationer. Vet ni redan i maj vad som behöver göras hinner ni före snön.',
+    tak: ['I Odensala har många hus betongpannor med grå, skrovlig yta. Lav i sig är sällan problemet, men den döljer sprickor. Smältvatten rinner länge vid takfoten på våren, och det är där trä och läkt ruttnar först.'],
+    fasad: ['Många hus har träfasad, från äldre gårdar i centrum till nya kvarter vid Storsjö strand. Sidan mot sjön tar mest väder. Jämför gärna den med gårdssidan innan ni bestämmer om allt ska målas.'],
+    extra: { h: 'Hotell och handel före säsong', t: ['Östersund har besökare både vinter och sommar. Perioden mellan säsongerna passar bäst för kontroll av tak och fasad. Har ni flera hus i Jämtland samordnar vi dem på samma resa.'] },
+    rows: [['Trähus vid Storsjön', 'Sprickor, färgsläpp, takfot och fönsterbleck'], ['Flerbostadshus i Körfältet', 'Tätskikt, brunnar och balkonger'], ['Handel i Lillänge och Odenskog', 'Snölastade plåttak, skarvar och genomföringar']],
+    termo: 'Stor skillnad mellan inne och ute ger tydliga värmebilder. Utrustningen har dock en lägsta temperatur.',
+    mer: [{ h: "Snölast och rasrisk", t: ["Efter ett stort snöfall kan drönarbilder visa var snön ligger tjockast och var drivor hänger ut. Det hjälper er att välja var skottning ska börja. Hur mycket taket tål avgörs av en konstruktör, inte av bilderna."] }, { h: "Fjällanläggningar och fritidshus", t: ["Hus i Jämtland ligger ofta långt ifrån varandra. Beskriv läget och hur vägen är, så planerar vi en slinga. Skorsten, nock och vindskivor är det som oftast behöver kontroll efter en vinter med hård vind."] }],
+    near: 'Krokom, Brunflo och Åre',
+  },
+  {
+    slug: 'borlange', name: 'Borlänge', layout: 'inland',
+    desc: 'Takbesiktning i Borlänge med drönare. Stora butikstak, industri och småhus. Tak på 10 000 m² från 45 000 kr exkl. moms.',
+    sub: 'Handelsområden och industri har stora tak med många genomföringar. Vi går igenom dem utan att störa kunder och drift.',
+    tak: ['I Kvarnsveden, Domnarvet och Ornäs är husen från olika årtionden. Ett tak kan vara nytt och grannens femtio år. Skicket avgör, inte åldern, och därför börjar vi alltid med bilder av hela ytan.'],
+    fasad: ['Butiksbyggnader har plåt, skivor och glas. Titta efter rost under skyltar, lösa kassetter och fogar som har torkat. En lös fasadskiva ovanför en entré ska åtgärdas direkt.'],
+    extra: { h: 'Butikstak vid Kupolen', t: ['På ett handelstak samsas ventilation, kyla, brunnar och ibland solceller. Vi levererar en översikt där varje sak är utmärkt. Har ni solceller kan de termograferas samma dag om solen skiner. Se [solcellsinspektion](/tjanster/solcellsinspektion).'] },
+    rows: [['Butikshus vid Kupolen', 'Brunnar, kylaggregat, skarvar och skyltar'], ['Industri vid älven', 'Skorstenar, takplåt och höga väggar'], ['Småhus i Domnarvet och Ornäs', 'Pannor, nock, skorsten och rännor']],
+    termo: 'Kyldiskar och ventilation ger varma fläckar på taket som inte är fel. Därför behövs en ritning när bilderna tolkas.',
+    mer: [{ h: "Industri med höga konstruktioner", t: ["Skorstenar, transportband och silor kan fotograferas utan att någon lyfts upp i korg. Vi går igenom era skyddsregler och bestämmer avstånd tillsammans. Vissa delar kan behöva stå stilla en stund. Se [industriinspektion](/tjanster/industriinspektion)."] }, { h: "Högar och upplag", t: ["Slagg, flis och kross förändras hela tiden. Vi mäter dem från luften och ger er volymen per hög. Görs mätningen vid varje bokslut blir siffrorna jämförbara från år till år. Se [volymberäkning](/tjanster/volymberakning)."] }],
+    near: 'Falun, Ludvika och Säter',
+  },
+  {
+    slug: 'falun', name: 'Falun', layout: 'inland',
+    desc: 'Takbesiktning i Falun med drönare. Varsam kontroll av gamla tegeltak och träfasader i världsarvet. Från 11 000 kr exkl. moms.',
+    sub: 'De gamla trästadsdelarna har tegeltak som inte tål att man går på dem. Vi dokumenterar dem utan att röra dem.',
+    tak: ['Elsborg, Gamla Herrgården och Östanfors har låga trähus med tegeltak. Gamla pannor är spröda, och en genomgång till fots kan göra mer skada än nytta. I Slätta och Hosjö är taken nyare, och där går det att jämföra många lika hus.'],
+    fasad: ['Slamfärgade träfasader finns i hela staden. Rött trä kan se friskt ut på håll och ändå vara mjukt i nederkant och vid knutar. Bilderna visar var någon bör känna efter med en syl.'],
+    extra: { h: 'Dokumentation före renovering i världsarvet', t: ['Äldre hus kan omfattas av särskilda regler. Bilder av hur taket och fasaden ser ut i dag är en bra början när ni pratar med kommunen och antikvarien. Kontrollera alltid vad som gäller för ert hus innan ni ändrar något.'] },
+    rows: [['Trähus i Elsborg och Östanfors', 'Tegelpannor, skorsten, vindskivor och knutar'], ['Putsade stenhus i centrum', 'Sprickor, listverk och plåttak'], ['Villor i Slätta och Hosjö', 'Betongpannor, nock och rännor']],
+    termo: 'Timrade väggar läcker sällan jämnt. Värmebilden visar vilka stockvarv och fönster som drar.',
+    mer: [{ h: "Mark med gruvhistoria", t: ["Kring Falun är marken ojämn och präglad av gruvan. En terrängmodell visar slänter, varp och sänkor över ett stort område. Den används som underlag när någon ska bygga, sanera eller planera vägar. Se [terrängmodell](/tjanster/markmodellering)."] }, { h: "Föreningar med spridda hus", t: ["Många föreningar i Falun har hus på flera adresser. Vi samlar dem i samma flygplan och samma rapport. Då kan styrelsen jämföra husen och fördela arbetet över några år."] }],
+    near: 'Borlänge, Rättvik och Säter',
+  },
+]
+
+export const cityPath = (slug: string) => `/platser/inspektion-${slug}`

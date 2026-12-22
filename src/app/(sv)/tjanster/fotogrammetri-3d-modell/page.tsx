@@ -15,22 +15,21 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Fotogrammetri med drönare — 3D-modell och punktmoln',
-  description:
-    'Fotogrammetri med drönare för mätbara 3D-modeller och punktmoln i SWEREF 99. Begär offert på underlag för CAD och BIM i hela Sverige.',
+  title: "Punktmoln och 3D-modell med drönare – offert",
+  description: "Punktmoln och 3D-modell med drönare i SWEREF 99, för CAD och BIM. Byggnader, mark och upplag i hela Sverige. Begär offert.",
   path: '/tjanster/fotogrammetri-3d-modell',
 })
 
 const answers: ArticleSection[] = [
   {
-    heading: "Vad är ett punktmoln från drönare?",
+    heading: "Punktmoln från drönare",
     blocks: [
       { type: 'p', text: "Ett punktmoln är en tredimensionell karta som består av miljontals mätpunkter. Varje punkt har ett läge, en höjd och en färg. I punktmolnet kan ni mäta avstånd, höjder och volymer utan att åka tillbaka till platsen." },
       { type: 'p', text: "Med drönare skapas punktmolnet ur överlappande bilder. Metoden kallas fotogrammetri och passar öppen mark, upplag, täkter och arbetsplatser. Skyms marken av träd eller sly behövs [LiDAR](/tjanster/lidar-skanning)." },
     ],
   },
   {
-    heading: "Vilken leverans behöver ni?",
+    heading: "Välj leverans efter användning",
     blocks: [
       { type: 'list', items: [
         "**Punktmoln (LAS/LAZ):** när ni ska mäta och projektera i egna program.",
@@ -108,14 +107,14 @@ export default function FotogrammetriPage() {
       <Breadcrumbs
         items={[
           { name: 'Hem', url: '/' },
-          { name: 'Fotogrammetri & 3D-modell', url: '/tjanster/fotogrammetri-3d-modell' },
+          { name: 'Punktmoln och 3D-modell', url: '/tjanster/fotogrammetri-3d-modell' },
         ]}
       />
 
       <Hero
         eyebrow="Kartläggning & 3D för företag"
-        headline="Fotogrammetri med drönare — mätbara 3D-modeller och punktmoln"
-        subheadline="Fotogrammetri med drönare omvandlar överlappande flygbilder till mätbara 3D-modeller och punktmoln av byggnader och områden. Du får ett beslutsunderlag i SWEREF 99 där avstånd, ytor och volymer kan mätas direkt — rikstäckande i hela Sverige."
+        headline="Punktmoln och 3D-modell med drönare"
+        subheadline="Överlappande flygbilder blir ett punktmoln att mäta i och en 3D-modell att visa upp. Metoden heter fotogrammetri och passar byggnader, öppen mark och upplag."
         ctaPrimary={{ label: 'Begär offert på punktmoln', href: '/kontakt?service=fotogrammetri-3d-modell' }}
         ctaSecondary={{ label: 'Så skapas modellen', href: '#process' }}
       />
@@ -248,7 +247,7 @@ export default function FotogrammetriPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om fotogrammetri och 3D-modell" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[

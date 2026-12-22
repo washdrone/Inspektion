@@ -10,7 +10,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för energibolag | SurveyDrone',
+  title: 'Kontroll av solparker och energianläggningar',
   description:
     'Termisk drönarinspektion av solcellsparker, elnät och energianläggningar. Identifiera hotspots och driftstörningar. EASA-certifierade piloter i hela Sverige.',
   path: '/branscher/energi',
@@ -84,7 +84,7 @@ export default function EnergiPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för energibranschen"
+        headline="Kontroll av solparker och energianläggningar"
         subheadline="Maximera drifttiden och minimera energiförluster. Med fullradiometrisk termisk inspektion identifierar vi defekta paneler, hotspots och skador på era energianläggningar — utan avbrott i produktionen."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Solcellsinspektion', href: '/tjanster/solcellsinspektion' }}

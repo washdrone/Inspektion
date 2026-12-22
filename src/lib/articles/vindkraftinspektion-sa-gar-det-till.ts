@@ -9,10 +9,16 @@ export const vindkraftinspektionSaGarDetTill: Article = {
     'Rotorblad slits av erosion, blixtnedslag och sprickbildning. Så inspekteras vindkraftverk med drönare: vanliga skadetyper, hur flygningen går till och varför tidig upptäckt lönar sig.',
   category: 'Solceller & energi',
   datePublished: '2026-08-02',
-  dateModified: '2026-08-02',
+  dateModified: '2026-12-22',
   intro:
     'Vindkraftinspektion med drönare innebär att rotorblad, nacell och torn fotograferas systematiskt i hög upplösning medan verket står stilla. Metoden ersätter i de flesta fall repklättring och skylift för den återkommande statuskontrollen: hela verket dokumenteras på en bråkdel av tiden, utan personal på höjd, och med bilder som gör det möjligt att följa skadeutvecklingen över tid.',
   sections: [
+    {
+      heading: 'Hur inspekterar man rotorblad och torn på vindkraftverk?',
+      blocks: [
+        { type: 'p', text: 'Verket stoppas och drönaren fotograferar bladen och tornet på nära håll. Bilderna granskas efter sprickor, erosion och åsknedslag. Skador som misstänks inne i bladet kräver andra metoder.' },
+      ],
+    },
     {
       heading: 'Vanliga skador på rotorblad',
       blocks: [
@@ -98,7 +104,7 @@ export const vindkraftinspektionSaGarDetTill: Article = {
   relatedServices: [
     { href: '/tjanster/vindkraftinspektion', label: 'Vindkraftinspektion' },
     { href: '/branscher/energi', label: 'Energibranschen' },
-    { href: '/tjanster/termisk-inspektion', label: 'Termisk inspektion' },
+    { href: '/tjanster/termisk-inspektion', label: 'Termografering' },
   ],
   relatedArticles: [
     'dronarinspektion-vs-traditionell-inspektion',

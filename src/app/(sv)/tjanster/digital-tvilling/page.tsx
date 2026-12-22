@@ -13,9 +13,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { KnowledgeLinks } from '@/components/KnowledgeLinks'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Digital tvilling av byggnader och anläggningar med drönare',
-  description:
-    'Följ byggproduktionen med en digital tvilling. Jämför måttriktiga modeller från återkommande drönarflygningar och dokumentera förändringar.',
+  title: "Digital tvilling av fastighet och anläggning",
+  description: "Digital tvilling av fastighet: en måttriktig 3D-modell av tak, fasad och mark som mäts om över tid. Underlag för förvaltning och bygg. Hela Sverige.",
   path: '/tjanster/digital-tvilling',
 })
 
@@ -95,8 +94,8 @@ export default function DigitalTvillingPage() {
 
       <Hero
         eyebrow="Kartläggning & 3D för företag"
-        headline="Digital tvilling av byggnader och anläggningar"
-        subheadline="En digital tvilling är en måttriktig kopia av ert objekt som byggs om vid återkommande flygningar och därmed speglar nuläget. Genom att jämföra mättillfällena kan ni följa dokumenterade förändringar — underlag för förvaltning, produktionsuppföljning och gemensam bild mellan parter. Rikstäckande i hela Sverige."
+        headline="Digital tvilling av fastigheter och anläggningar"
+        subheadline="Vi mäter in byggnaden från luften och levererar en måttriktig modell. Modellen uppdateras när ni behöver det, så att förvaltning, projektörer och entreprenörer ser samma sak."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt?service=digital-tvilling' }}
         ctaSecondary={{ label: 'Så byggs tvillingen', href: '#process' }}
       />
@@ -227,7 +226,7 @@ export default function DigitalTvillingPage() {
         ]}
       />
 
-      <FaqAccordion headline="Vanliga frågor om digitala tvillingar" items={faqItems} />
+      <FaqAccordion headline="Bra att veta innan ni beställer" items={faqItems} />
 
       <RelatedServices
         services={[
@@ -238,7 +237,7 @@ export default function DigitalTvillingPage() {
               'Modelltekniken som utgör tvillingens grund — punktmoln och texturerade 3D-modeller.',
           },
           {
-            title: 'Termisk inspektion',
+            title: 'Termografering',
             href: '/tjanster/termisk-inspektion',
             description:
               'Termisk data som komplement när värmerelaterade förhållanden ska dokumenteras över tid.',

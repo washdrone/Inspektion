@@ -10,7 +10,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs'
 import Link from 'next/link'
 
 export const metadata: Metadata = createMetadata({
-  title: 'Drönarinspektion för försäkringsbolag | SurveyDrone',
+  title: 'Skadedokumentation för försäkringsbolag',
   description:
     'Snabb och objektiv skadedokumentation med drönare för försäkringsbolag. Termisk kamera och högupplösta bilder. EASA-certifierade piloter i hela Sverige.',
   path: '/branscher/forsakring',
@@ -84,7 +84,7 @@ export default function ForsakringPage() {
       />
 
       <Hero
-        headline="Drönarinspektion för försäkringsbolag"
+        headline="Skadedokumentation efter storm och läckage"
         subheadline="Snabbare skadebedömning, objektiv dokumentation och bättre beslutsunderlag. Med drönare och termisk kamera kartlägger vi skadeomfattningen på tak och fasader — även dolda skador som inte syns vid markbesiktning."
         ctaPrimary={{ label: 'Begär offert', href: '/kontakt' }}
         ctaSecondary={{ label: 'Våra tjänster', href: '/tjanster/takinspektion' }}

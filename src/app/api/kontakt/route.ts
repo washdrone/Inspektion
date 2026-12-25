@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { deliverLead } from '@/lib/mailer'
 
 export const runtime = 'nodejs'
-export const maxDuration = 30
+export const maxDuration = 60
 
 const CONTACT_EMAIL = process.env.CONTACT_EMAIL || 'info@surveydrone.se'
 
